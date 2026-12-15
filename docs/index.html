@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="选股助手" />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="manifest" href="./manifest.json" />
+  <title>A股选股助手 · 硬公告 + 低价转债</title>
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --header: #0f172a;
+      --text: #0f172a;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --primary: #2563eb;
+      --primary-soft: #eff6ff;
+      --up: #dc2626;
+      --up-soft: #fef2f2;
+      --down: #16a34a;
+      --down-soft: #f0fdf4;
+      --warn: #d97706;
+      --warn-soft: #fffbeb;
+      --purple: #7c3aed;
+      --purple-soft: #f5f3ff;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding-bottom: calc(74px + env(safe-area-inset-bottom));
+      line-height: 1.45;
+    }
+
+    /* Top Header */
+    .topbar {
+      position: sticky; top: 0; z-index: 50;
+      background: var(--header); color: #fff;
+      padding: calc(12px + env(safe-area-inset-top)) 14px 10px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.18);
+    }
+    .topbar-row { display: flex; justify-content: space-between; align-items: center; }
+    .app-title { font-size: 16px; font-weight: 700; letter-spacing: 0.3px; }
+    .update-time { font-size: 11px; color: #94a3b8; }
+    .idx-strip {
+      display: flex; gap: 8px; margin-top: 8px; overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .idx-strip::-webkit-scrollbar { display: none; }
+    .idx-pill {
+      flex: 1; min-width: 96px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 8px; padding: 5px 8px;
+      font-size: 11px; display: flex; justify-content: space-between; align-items: center;
+    }
+    .idx-name { color: #cbd5e1; }
+    .idx-pct.up { color: #f87171; font-weight: 600; }
+    .idx-pct.down { color: #4ade80; font-weight: 600; }
+
+    /* Container */
+    .container { max-width: 680px; margin: 0 auto; padding: 12px 12px 16px; }
+    .page { display: none; }
+    .page.active { display: block; }
+
+    /* Summary Grid */
+    .kpi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 12px; }
+    .kpi-card {
+      background: var(--card); border-radius: 12px; padding: 10px 10px;
+      border: 1px solid var(--border); text-align: center;
+    }
+    .kpi-val { font-size: 18px; font-weight: 700; color: var(--text); }
+    .kpi-val.accent { color: var(--primary); }
+    .kpi-lbl { font-size: 11px; color: var(--muted); margin-top: 2px; }
+
+    /* Filter Bars */
+    .filter-box {
+      background: var(--card); border-radius: var(--radius); padding: 10px 12px;
+      border: 1px solid var(--border); margin-bottom: 12px;
+    }
+    .filter-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .filter-row + .filter-row { margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--border); }
+    .chip {
+      border: 1px solid var(--border); background: #f8fafc; color: #334155;
+      border-radius: 999px; padding: 4px 10px; font-size: 12px; cursor: pointer;
+      transition: all 0.15s;
+    }
+    .chip.active { background: var(--primary); color: #fff; border-color: var(--primary); font-weight: 600; }
+    .chip.toggle-on { background: #ecfdf5; color: #047857; border-color: #6ee7b7; font-weight: 600; }
+    .search-input {
+      width: 100%; border: 1px solid var(--border); border-radius: 10px;
+      padding: 7px 11px; font-size: 13px; background: #f8fafc; outline: none;
+    }
+    .search-input:focus { border-color: var(--primary); background: #fff; }
+
+    /* Stock & CB Cards */
+    .card {
+      background: var(--card); border-radius: var(--radius); padding: 12px 13px;
+      border: 1px solid var(--border); margin-bottom: 10px;
+      box-shadow: 0 1px 2px rgba(15,23,42,0.03);
+    }
+    .card.resonance { border-left: 4px solid var(--warn); background: linear-gradient(to right, #fffbeb 0%, #ffffff 28%); }
+    .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .stk-title { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+    .stk-name { font-size: 15px; font-weight: 700; }
+    .stk-code {
+      font-size: 12px; color: var(--primary); background: var(--primary-soft);
+      padding: 1px 6px; border-radius: 6px; cursor: pointer; font-family: ui-monospace, monospace;
+    }
+    .price-box { text-align: right; flex-shrink: 0; }
+    .price-val { font-size: 16px; font-weight: 700; font-family: ui-monospace, monospace; }
+    .price-sub { font-size: 11px; color: var(--muted); }
+
+    .badges { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 7px; }
+    .badge {
+      font-size: 11px; padding: 2px 7px; border-radius: 6px; font-weight: 600;
+    }
+    .b-res { background: #fef3c7; color: #b45309; }
+    .b-hg { background: #dcfce7; color: #15803d; }
+    .b-prd { background: #dbeafe; color: #1d4ed8; }
+    .b-rep { background: var(--purple-soft); color: var(--purple); }
+    .b-warn { background: var(--up-soft); color: var(--up); }
+    .b-cb-top { background: #ffedd5; color: #c2410c; }
+    .b-gray { background: #f1f5f9; color: #475569; font-weight: 500; }
+
+    .sig-list { margin-top: 8px; padding: 7px 9px; background: #f8fafc; border-radius: 9px; font-size: 12px; color: #334155; }
+    .sig-item + .sig-item { margin-top: 4px; padding-top: 4px; border-top: 1px dashed #e2e8f0; }
+    .sig-date { color: var(--muted); font-size: 11px; margin-right: 5px; font-family: ui-monospace, monospace; }
+
+    .metrics-row {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px;
+      margin-top: 8px; padding-top: 8px; border-top: 1px solid #f1f5f9;
+      font-size: 11px;
+    }
+    .m-cell { color: var(--muted); }
+    .m-cell b { display: block; font-size: 13px; color: var(--text); margin-top: 1px; font-family: ui-monospace, monospace; }
+    .m-cell b.up { color: var(--up); }
+    .m-cell b.down { color: var(--down); }
+
+    .card-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 8px; }
+    .btn-sm {
+      border: 1px solid var(--border); background: #fff; color: #334155;
+      border-radius: 8px; padding: 5px 10px; font-size: 12px; cursor: pointer;
+    }
+    .btn-sm.primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .btn-sm.danger { color: var(--up); border-color: #fecaca; background: var(--up-soft); }
+
+    /* Holdings Tab */
+    .form-card {
+      background: var(--card); border-radius: var(--radius); padding: 12px;
+      border: 1px solid var(--border); margin-bottom: 12px;
+    }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+    .form-grid input, .form-grid select {
+      width: 100%; padding: 8px 10px; border-radius: 9px;
+      border: 1px solid var(--border); font-size: 13px; background: #f8fafc;
+    }
+    .progress-wrap { margin-top: 8px; }
+    .progress-lbl { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); margin-bottom: 4px; }
+    .progress-bar { height: 7px; background: #e2e8f0; border-radius: 999px; overflow: hidden; }
+    .progress-fill { height: 100%; background: var(--primary); border-radius: 999px; transition: width 0.3s; }
+    .progress-fill.done { background: var(--warn); }
+
+    /* Rules Tab */
+    .rule-h { font-size: 14px; font-weight: 700; margin: 0 0 6px; color: var(--header); }
+    .rule-ul { margin: 0; padding-left: 18px; font-size: 13px; color: #334155; }
+    .rule-ul li { margin-bottom: 6px; }
+    .mini-table { width: 100%; border-collapse: collapse; font-size: 12px; margin-top: 6px; }
+    .mini-table th, .mini-table td { padding: 6px 4px; border-bottom: 1px solid var(--border); text-align: center; }
+    .mini-table th:first-child, .mini-table td:first-child { text-align: left; }
+    .mini-table th { color: var(--muted); font-weight: 600; }
+
+    /* Bottom Nav */
+    .bottom-nav {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 60;
+      background: rgba(255,255,255,0.96); backdrop-filter: blur(10px);
+      border-top: 1px solid var(--border);
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      padding: 6px 0 calc(6px + env(safe-area-inset-bottom));
+    }
+    .nav-btn {
+      border: none; background: none; padding: 4px 0; cursor: pointer;
+      display: flex; flex-direction: column; align-items: center; gap: 2px;
+      color: var(--muted); font-size: 11px;
+    }
+    .nav-btn .ico { font-size: 18px; line-height: 1.1; }
+    .nav-btn.active { color: var(--primary); font-weight: 700; }
+
+    /* Toast */
+    .toast {
+      position: fixed; bottom: 86px; left: 50%; transform: translateX(-50%);
+      background: rgba(15,23,42,0.92); color: #fff; padding: 8px 16px;
+      border-radius: 999px; font-size: 13px; z-index: 99;
+      opacity: 0; pointer-events: none; transition: opacity 0.2s;
+    }
+    .toast.show { opacity: 1; }
+    .empty { text-align: center; color: var(--muted); padding: 32px 12px; font-size: 13px; }
+  </style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div class="app-title">A股选股助手 · 硬公告 + 转债</div>
+    <div class="update-time" id="updatedAt">加载中...</div>
+  </div>
+  <div class="idx-strip" id="idxStrip"></div>
+</header>
+
+<main class="container">
+  <!-- TAB 1: STOCKS -->
+  <section id="page-stocks" class="page active">
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-val accent" id="kpi7d">-</div>
+        <div class="kpi-lbl">近7天干净信号</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val" id="kpiRes">-</div>
+        <div class="kpi-lbl">多信号共振</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val" id="kpi30d">-</div>
+        <div class="kpi-lbl">近30天总命中</div>
+      </div>
+    </div>
+
+    <div class="filter-box">
+      <div class="filter-row">
+        <span style="font-size:12px;color:#64748b;">窗口:</span>
+        <button class="chip active" data-days="7">近7天</button>
+        <button class="chip" data-days="14">近14天</button>
+        <button class="chip" data-days="30">近30天</button>
+        <button class="chip toggle-on" id="btnHideRisk" style="margin-left:auto;">✓ 已屏蔽过热/扎堆</button>
+      </div>
+      <div class="filter-row">
+        <button class="chip active" data-type="ALL">全部</button>
+        <button class="chip" data-type="共振">🔥多信号共振</button>
+        <button class="chip" data-type="大额回购">大额回购</button>
+        <button class="chip" data-type="业绩翻倍">业绩翻倍</button>
+        <button class="chip" data-type="首次覆盖">首次覆盖</button>
+      </div>
+      <div class="filter-row">
+        <input type="text" class="search-input" id="stockSearch" placeholder="输入代码或简称快速搜索..." />
+      </div>
+    </div>
+
+    <div id="stockList"></div>
+  </section>
+
+  <!-- TAB 2: CONVERTIBLE BONDS -->
+  <section id="page-cbs" class="page">
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-val accent" id="kpiCbAvg">-</div>
+        <div class="kpi-lbl">Top20均价(元)</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val" id="kpiCbPool">-</div>
+        <div class="kpi-lbl">无预警在市债</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val" style="color:#16a34a;">每月1次</div>
+        <div class="kpi-lbl">建议调仓周期</div>
+      </div>
+    </div>
+
+    <div class="filter-box">
+      <div class="filter-row" style="justify-content:space-between;">
+        <div>
+          <button class="chip active" data-cbview="top20">Top 20 核心底仓</button>
+          <button class="chip" data-cbview="all30">展示前 30 只</button>
+        </div>
+        <span style="font-size:11px;color:#64748b;">已过滤&lt;70元/强赎/近到期</span>
+      </div>
+    </div>
+
+    <div id="cbList"></div>
+  </section>
+
+  <!-- TAB 3: HOLDINGS TRACKER -->
+  <section id="page-holdings" class="page">
+    <div class="form-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <b style="font-size:14px;">持仓到期提醒本（存手机本地）</b>
+        <div style="display:flex;gap:6px;">
+          <button class="btn-sm" id="btnExport">导出备份</button>
+          <button class="btn-sm" id="btnImport">导入</button>
+        </div>
+      </div>
+      <div class="form-grid">
+        <input id="hCode" placeholder="代码 如 600519" />
+        <input id="hName" placeholder="名称 如 某某股份" />
+        <input id="hPrice" type="number" step="0.01" placeholder="买入价(元)" />
+        <input id="hDate" type="date" />
+        <select id="hKind">
+          <option value="股票-60日">硬公告股（拿60交易日≈90天）</option>
+          <option value="股票-20日">硬公告股（拿20交易日≈30天）</option>
+          <option value="可转债-月度">低价可转债（月度调仓≈30天）</option>
+        </select>
+        <button class="btn-sm primary" id="btnAddHolding">+ 记录一笔买入</button>
+      </div>
+    </div>
+
+    <div id="holdingList"></div>
+  </section>
+
+  <!-- TAB 4: STRATEGY RULES -->
+  <section id="page-rules" class="page">
+    <div class="card">
+      <h3 class="rule-h">📅 上班族极简操作日历</h3>
+      <ul class="rule-ul">
+        <li><b>周一至周五盘中</b>：不盯盘、不追高；只挂硬止损单（单票 -12%~-15%）。</li>
+        <li><b>每周末晚上（20分钟）</b>：看“进攻池”近7天干净信号 + 检查“持仓本”里满 60 天到期或走坏的股票，写好下周一开盘计划。</li>
+        <li><b>每月第 1 交易日（10分钟）</b>：打开“可转债”，把涨出前 20 名的卖掉，换成新掉进前 20 名的便宜债；还在前 20 名的不动。</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3 class="rule-h">🛡️ 4 条保命纪律（防情绪踩坑）</h3>
+      <ul class="rule-ul">
+        <li><b>第一周别乱割</b>：回测显示硬公告买入第 1 周常震荡消化，超额主要在 1~3 个月（T+20~T+60）释放。</li>
+        <li><b>开盘高开 >6% 或一字板直接放弃</b>：宁可错过也不接盘；近 20 日已涨超 30% 的票默认已屏蔽。</li>
+        <li><b>严格分散</b>：单只股票不超过总资金 5%~10%，可转债低价底仓建议占 40%~50% 控制整体回撤。</li>
+        <li><b>提前离场条件</b>：业绩正式报告变脸 / 回购取消 / 2周内暴涨超 35% 提前透支 / 跌破 -12%~-15% 硬止损。</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3 class="rule-h">📊 2024-09 至 2026-12 公开数据核验参考</h3>
+      <table class="mini-table">
+        <thead>
+          <tr><th>来源/策略</th><th>T+60超额1000</th><th>20日组合收益</th><th>最大回撤</th><th>夏普</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><b>可转债低价Top20</b></td><td>+1.28%</td><td>+51.9%</td><td><b>-11.4%</b></td><td><b>1.65</b></td></tr>
+          <tr><td><b>大额回购(≥5000万)</b></td><td><b>+4.16%</b></td><td>+69.7%</td><td><b>-14.0%</b></td><td><b>1.16</b></td></tr>
+          <tr><td><b>业绩翻倍(≥100%)</b></td><td><b>+3.75%</b></td><td>+47.3%</td><td>-21.7%</td><td>0.93</td></tr>
+          <tr><td><b>首次覆盖/上调</b></td><td>+3.09%</td><td>+90.2%</td><td>-34.5%</td><td>1.02</td></tr>
+          <tr style="color:#64748b;"><td>随机选股(对照)</td><td>+1.06%</td><td>+80.9%</td><td>-31.1%</td><td>1.01</td></tr>
+          <tr style="color:#dc2626;"><td>龙虎榜追大买(避坑)</td><td>-6.87%</td><td>-34.5%</td><td>-61.2%</td><td>-0.47</td></tr>
+        </tbody>
+      </table>
+      <div style="font-size:11px;color:#64748b;margin-top:6px;">
+        提示：历史回测仅用于筛选高胜率公开信息源，不构成收益保证；实盘请严守分散仓位与止损纪律。
+      </div>
+    </div>
+  </section>
+</main>
+
+<nav class="bottom-nav">
+  <button class="nav-btn active" data-tab="stocks"><span class="ico">🎯</span><span>进攻池</span></button>
+  <button class="nav-btn" data-tab="cbs"><span class="ico">🛡️</span><span>可转债</span></button>
+  <button class="nav-btn" data-tab="holdings"><span class="ico">📒</span><span>持仓本</span></button>
+  <button class="nav-btn" data-tab="rules"><span class="ico">📌</span><span>纪律表</span></button>
+</nav>
+
+<div class="toast" id="toast"></div>
+
+<script>
+let APP_DATA = null;
+let state = {
+  days: 7,
+  type: "ALL",
+  hideRisk: true,
+  search: "",
+  cbView: "top20",
+};
+
+const STORAGE_KEY = "a_share_mobile_holdings_v1";
+
+function showToast(msg) {
+  const el = document.getElementById("toast");
+  el.textContent = msg;
+  el.classList.add("show");
+  setTimeout(() => el.classList.remove("show"), 1800);
+}
+
+function copyCode(code) {
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(code).then(() => showToast("已复制代码 " + code)).catch(() => fallbackCopy(code));
+  } else {
+    fallbackCopy(code);
+  }
+}
+
+function fallbackCopy(text) {
+  const ta = document.createElement("textarea");
+  ta.value = text;
+  document.body.appendChild(ta);
+  ta.select();
+  document.execCommand("copy");
+  document.body.removeChild(ta);
+  showToast("已复制代码 " + text);
+}
+
+function fmtPct(v) {
+  if (v === null || v === undefined || isNaN(v)) return "-";
+  return (v > 0 ? "+" : "") + Number(v).toFixed(2) + "%";
+}
+
+function pctClass(v) {
+  if (v === null || v === undefined || isNaN(v)) return "";
+  return v > 0 ? "up" : (v < 0 ? "down" : "");
+}
+
+function loadHoldings() {
+  try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]"); }
+  catch { return []; }
+}
+
+function saveHoldings(list) {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+}
+
+function quickAddHolding(code, name, price, kind) {
+  const today = new Date().toISOString().slice(0, 10);
+  document.getElementById("hCode").value = code;
+  document.getElementById("hName").value = name;
+  document.getElementById("hPrice").value = price || "";
+  document.getElementById("hDate").value = today;
+  document.getElementById("hKind").value = kind;
+  switchTab("holdings");
+  showToast("已预填 " + name + "，确认后点击记录");
+}
+
+function renderHeader() {
+  if (!APP_DATA) return;
+  document.getElementById("updatedAt").textContent = "更新 " + APP_DATA.updated_at;
+  const strip = document.getElementById("idxStrip");
+  const m = APP_DATA.market || {};
+  const keys = ["HS300", "ZZ1000", "ZZHL"];
+  strip.innerHTML = keys.filter(k => m[k]).map(k => {
+    const it = m[k];
+    const cls = it.pct >= 0 ? "up" : "down";
+    return `<div class="idx-pill"><span class="idx-name">${it.name}</span><span class="idx-pct ${cls}">${it.price.toFixed(0)} (${fmtPct(it.pct)})</span></div>`;
+  }).join("");
+
+  document.getElementById("kpi7d").textContent = APP_DATA.summary.stocks_clean_7d;
+  document.getElementById("kpiRes").textContent = APP_DATA.summary.stocks_resonance;
+  document.getElementById("kpi30d").textContent = APP_DATA.summary.stocks_total_30d;
+  document.getElementById("kpiCbAvg").textContent = APP_DATA.summary.cb_top20_avg_price;
+  document.getElementById("kpiCbPool").textContent = APP_DATA.summary.active_cb_pool;
+}
+
+function renderStocks() {
+  if (!APP_DATA) return;
+  const q = state.search.trim().toLowerCase();
+  const list = APP_DATA.stocks.filter(s => {
+    if (s.days_ago > state.days) return false;
+    if (state.hideRisk && (s.overheated || s.crowded_warning)) return false;
+    if (state.type === "共振" && !s.is_resonance) return false;
+    if (state.type !== "ALL" && state.type !== "共振" && !s.signal_types.includes(state.type)) return false;
+    if (q && !s.code.includes(q) && !s.name.toLowerCase().includes(q)) return false;
+    return true;
+  });
+
+  const el = document.getElementById("stockList");
+  if (!list.length) {
+    el.innerHTML = `<div class="empty">当前筛选条件下暂无标的<br/>可尝试切换“近14天/近30天”或放开过热屏蔽</div>`;
+    return;
+  }
+
+  el.innerHTML = list.map(s => {
+    const badges = [];
+    if (s.is_resonance) badges.push(`<span class="badge b-res">🔥多信号共振</span>`);
+    s.signal_types.forEach(t => {
+      const cls = t === "大额回购" ? "b-hg" : (t === "业绩翻倍" ? "b-prd" : "b-rep");
+      badges.push(`<span class="badge ${cls}">${t}</span>`);
+    });
+    if (s.overheated) badges.push(`<span class="badge b-warn">⚠️近20日已大涨</span>`);
+    if (s.crowded_warning) badges.push(`<span class="badge b-warn">⚠️${s.crowded_broker_cnt}家券商扎堆</span>`);
+    if (s.mcap_yi) badges.push(`<span class="badge b-gray">市值 ${s.mcap_yi}亿</span>`);
+
+    const sigHtml = (s.signals || []).map(x =>
+      `<div class="sig-item"><span class="sig-date">${x.date.slice(5)}</span><b>[${x.type}]</b> ${x.detail}</div>`
+    ).join("");
+
+    return `
+      <div class="card ${s.is_resonance ? "resonance" : ""}">
+        <div class="card-top">
+          <div class="stk-title">
+            <span class="stk-name">${s.name}</span>
+            <span class="stk-code" onclick="copyCode('${s.code}')">${s.code} 复制</span>
+          </div>
+          <div class="price-box">
+            <div class="price-val">${s.price ? s.price.toFixed(2) : "-"}</div>
+            <div class="price-sub ${pctClass(s.day_pct)}">日内 ${fmtPct(s.day_pct)}</div>
+          </div>
+        </div>
+        <div class="badges">${badges.join("")}</div>
+        <div class="sig-list">${sigHtml}</div>
+        <div class="metrics-row">
+          <div class="m-cell">近20日涨幅<b class="${pctClass(s.chg_20d)}">${fmtPct(s.chg_20d)}</b></div>
+          <div class="m-cell">公告后涨跌<b class="${pctClass(s.post_chg)}">${fmtPct(s.post_chg)}</b></div>
+          <div class="m-cell">最新信号日<b>${s.latest_sig_date.slice(5)} (${s.days_ago}天前)</b></div>
+        </div>
+        <div class="card-actions">
+          <button class="btn-sm" onclick="copyCode('${s.code}')">复制代码</button>
+          <button class="btn-sm primary" onclick="quickAddHolding('${s.code}','${s.name}',${s.price || 0},'股票-60日')">+ 记入持仓</button>
+        </div>
+      </div>`;
+  }).join("");
+}
+
+function renderCBs() {
+  if (!APP_DATA) return;
+  const list = state.cbView === "top20" ? APP_DATA.cbs.slice(0, 20) : APP_DATA.cbs;
+  const el = document.getElementById("cbList");
+  el.innerHTML = list.map(cb => `
+    <div class="card">
+      <div class="card-top">
+        <div class="stk-title">
+          <span class="badge ${cb.is_top20 ? "b-cb-top" : "b-gray"}">#${cb.rank}</span>
+          <span class="stk-name">${cb.name}</span>
+          <span class="stk-code" onclick="copyCode('${cb.code}')">${cb.code} 复制</span>
+        </div>
+        <div class="price-box">
+          <div class="price-val">${cb.price.toFixed(3)}</div>
+          <div class="price-sub ${pctClass(cb.day_pct)}">日内 ${fmtPct(cb.day_pct)}</div>
+        </div>
+      </div>
+      <div class="badges">
+        <span class="badge b-gray">评级 ${cb.rating}</span>
+        <span class="badge b-gray">正股 ${cb.stock_name}(${cb.stock_code})</span>
+        ${cb.scale_yi ? `<span class="badge b-gray">规模 ${cb.scale_yi}亿</span>` : ""}
+        <span class="badge b-gray">到期 ${cb.expire_date}</span>
+      </div>
+      <div class="metrics-row">
+        <div class="m-cell">转股溢价率<b>${cb.premium_pct !== null ? fmtPct(cb.premium_pct) : "-"}</b></div>
+        <div class="m-cell">双低值<b>${cb.double_low !== null ? cb.double_low.toFixed(1) : "-"}</b></div>
+        <div class="m-cell">剩余期限<b>${cb.days_left ? (cb.days_left / 365).toFixed(1) + "年" : "-"}</b></div>
+      </div>
+      <div class="card-actions">
+        <button class="btn-sm" onclick="copyCode('${cb.code}')">复制代码</button>
+        <button class="btn-sm primary" onclick="quickAddHolding('${cb.code}','${cb.name}',${cb.price},'可转债-月度')">+ 记入持仓</button>
+      </div>
+    </div>`).join("");
+}
+
+function getLatestPriceMap() {
+  const mp = {};
+  if (!APP_DATA) return mp;
+  (APP_DATA.stocks || []).forEach(s => { if (s.price) mp[s.code] = s.price; });
+  (APP_DATA.cbs || []).forEach(c => { if (c.price) mp[c.code] = c.price; });
+  return mp;
+}
+
+function renderHoldings() {
+  const list = loadHoldings();
+  const el = document.getElementById("holdingList");
+  if (!list.length) {
+    el.innerHTML = `<div class="empty">还没有持仓记录<br/>可在“进攻池”或“可转债”卡片点击 <b>+ 记入持仓</b>，自动帮你倒计时满 1~3 个月提醒</div>`;
+    return;
+  }
+  const pmap = getLatestPriceMap();
+  const today = new Date();
+
+  el.innerHTML = list.map((h, idx) => {
+    const buyDt = new Date(h.date + "T00:00:00");
+    const calDays = Math.max(0, Math.floor((today - buyDt) / 86400000));
+    const targetDays = h.kind.includes("60日") ? 88 : 30;
+    const pctDone = Math.min(100, Math.round((calDays / targetDays) * 100));
+    const isDue = calDays >= targetDays;
+    const curP = pmap[h.code] || null;
+    const pnl = (curP && h.price > 0) ? ((curP / h.price - 1) * 100) : null;
+    const hitStop = (pnl !== null && pnl <= -12.0 && !h.kind.includes("可转债"));
+
+    return `
+      <div class="card ${isDue || hitStop ? "resonance" : ""}">
+        <div class="card-top">
+          <div class="stk-title">
+            <span class="stk-name">${h.name}</span>
+            <span class="stk-code" onclick="copyCode('${h.code}')">${h.code}</span>
+          </div>
+          <div class="price-box">
+            <div class="price-val ${pctClass(pnl)}">${pnl !== null ? fmtPct(pnl) : "成本 " + h.price}</div>
+            <div class="price-sub">${curP ? `现 ${curP} / 买 ${h.price}` : `买入日期 ${h.date}`}</div>
+          </div>
+        </div>
+        <div class="badges">
+          <span class="badge b-gray">${h.kind}</span>
+          <span class="badge b-gray">买入 ${h.date}</span>
+          ${isDue ? `<span class="badge b-res">⏰ 已到期，建议复查换仓</span>` : ""}
+          ${hitStop ? `<span class="badge b-warn">🚨 触及 -12% 止损线</span>` : ""}
+        </div>
+        <div class="progress-wrap">
+          <div class="progress-lbl">
+            <span>已持有 ${calDays} 天</span>
+            <span>目标周期 ${targetDays} 天 (${pctDone}%)</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill ${isDue ? "done" : ""}" style="width:${pctDone}%"></div></div>
+        </div>
+        <div class="card-actions">
+          <button class="btn-sm danger" onclick="deleteHolding(${idx})">已卖出 / 删除</button>
+        </div>
+      </div>`;
+  }).join("");
+}
+
+function deleteHolding(idx) {
+  const list = loadHoldings();
+  list.splice(idx, 1);
+  saveHoldings(list);
+  renderHoldings();
+  showToast("已移出持仓本");
+}
+
+function switchTab(tab) {
+  document.querySelectorAll(".page").forEach(p => p.classList.remove("active"));
+  document.getElementById("page-" + tab).classList.add("active");
+  document.querySelectorAll(".nav-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === tab));
+  window.scrollTo({ top: 0, behavior: "instant" });
+}
+
+// Event Listeners
+document.querySelectorAll(".nav-btn").forEach(b => b.addEventListener("click", () => switchTab(b.dataset.tab)));
+
+document.querySelectorAll("[data-days]").forEach(b => b.addEventListener("click", () => {
+  state.days = Number(b.dataset.days);
+  document.querySelectorAll("[data-days]").forEach(x => x.classList.toggle("active", x === b));
+  renderStocks();
+}));
+
+document.querySelectorAll("[data-type]").forEach(b => b.addEventListener("click", () => {
+  state.type = b.dataset.type;
+  document.querySelectorAll("[data-type]").forEach(x => x.classList.toggle("active", x === b));
+  renderStocks();
+}));
+
+document.getElementById("btnHideRisk").addEventListener("click", function() {
+  state.hideRisk = !state.hideRisk;
+  this.classList.toggle("toggle-on", state.hideRisk);
+  this.textContent = state.hideRisk ? "✓ 已屏蔽过热/扎堆" : "显示全部(含风险)";
+  renderStocks();
+});
+
+document.getElementById("stockSearch").addEventListener("input", e => {
+  state.search = e.target.value;
+  renderStocks();
+});
+
+document.querySelectorAll("[data-cbview]").forEach(b => b.addEventListener("click", () => {
+  state.cbView = b.dataset.cbview;
+  document.querySelectorAll("[data-cbview]").forEach(x => x.classList.toggle("active", x === b));
+  renderCBs();
+}));
+
+document.getElementById("btnAddHolding").addEventListener("click", () => {
+  const code = document.getElementById("hCode").value.trim();
+  const name = document.getElementById("hName").value.trim() || code;
+  const price = parseFloat(document.getElementById("hPrice").value);
+  const date = document.getElementById("hDate").value || new Date().toISOString().slice(0, 10);
+  const kind = document.getElementById("hKind").value;
+  if (!code || isNaN(price) || price <= 0) {
+    showToast("请填写代码和有效买入价");
+    return;
+  }
+  const list = loadHoldings();
+  list.unshift({ code, name, price, date, kind });
+  saveHoldings(list);
+  document.getElementById("hCode").value = "";
+  document.getElementById("hName").value = "";
+  document.getElementById("hPrice").value = "";
+  renderHoldings();
+  showToast("已记入持仓本");
+});
+
+document.getElementById("btnExport").addEventListener("click", () => {
+  const txt = JSON.stringify(loadHoldings());
+  copyCode(txt);
+  showToast("已复制持仓备份 JSON，可粘贴到备忘录保存");
+});
+
+document.getElementById("btnImport").addEventListener("click", () => {
+  const raw = prompt("粘贴之前导出的持仓 JSON：");
+  if (!raw) return;
+  try {
+    const arr = JSON.parse(raw);
+    if (Array.isArray(arr)) {
+      saveHoldings(arr);
+      renderHoldings();
+      showToast("导入成功，共 " + arr.length + " 条");
+    }
+  } catch {
+    showToast("JSON 格式不对，导入失败");
+  }
+});
+
+// Init
+document.getElementById("hDate").value = new Date().toISOString().slice(0, 10);
+fetch("./data/latest.json?t=" + Date.now())
+  .then(r => r.json())
+  .then(data => {
+    APP_DATA = data;
+    renderHeader();
+    renderStocks();
+    renderCBs();
+    renderHoldings();
+  })
+  .catch(err => {
+    document.getElementById("updatedAt").textContent = "数据加载失败";
+    document.getElementById("stockList").innerHTML = `<div class="empty">无法读取 ./data/latest.json<br/>请先运行 scripts/scanner.py 或通过 HTTP 服务打开</div>`;
+    console.error(err);
+  });
+</script>
+</body>
+</html>

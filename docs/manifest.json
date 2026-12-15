@@ -1,0 +1,16 @@
+{
+  "name": "A股选股助手 · 硬公告+低价转债",
+  "short_name": "选股助手",
+  "description": "每周大额回购/业绩翻倍/首次覆盖硬信号池 + 每月可转债低价Top20 + 持仓到期提醒",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='40' fill='%230f172a'/%3E%3Cpath d='M36 132 L74 94 L106 112 L156 54' stroke='%2338bdf8' stroke-width='14' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='156' cy='54' r='12' fill='%2322c55e'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
