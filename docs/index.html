@@ -105,6 +105,14 @@
       padding: 7px 11px; font-size: 13px; background: #f8fafc; outline: none;
     }
     .search-input:focus { border-color: var(--primary); background: #fff; }
+    .result-bar {
+      display: flex; justify-content: space-between; align-items: center;
+      margin: 2px 2px 8px; font-size: 12px; color: var(--muted);
+    }
+    .sort-select {
+      border: 1px solid var(--border); background: #fff; color: var(--text);
+      border-radius: 8px; padding: 3px 8px; font-size: 12px; outline: none;
+    }
 
     /* Stock & CB Cards */
     .card {
@@ -263,6 +271,16 @@
       </div>
     </div>
 
+    <div class="result-bar">
+      <span id="stockResultCount">正在筛选...</span>
+      <select class="sort-select" id="stockSort">
+        <option value="score">排序：综合推荐</option>
+        <option value="rep_ratio">排序：回购占比最高</option>
+        <option value="pullback">排序：近20日超跌优先</option>
+        <option value="latest">排序：公告最新</option>
+      </select>
+    </div>
+
     <div id="stockList"></div>
   </section>
 
@@ -382,6 +400,7 @@ let state = {
   type: "ALL",
   hideRisk: true,
   search: "",
+  sortBy: "score",
   cbView: "top20",
 };
 
@@ -503,7 +522,27 @@ function renderStocks() {
     if (state.type !== "ALL" && state.type !== "共振" && !s.signal_types.includes(state.type)) return false;
     if (q && !s.code.includes(q) && !s.name.toLowerCase().includes(q)) return false;
     return true;
-  }).sort((a, b) => computeStockScore(b) - computeStockScore(a));
+  }).sort((a, b) => {
+    if (state.sortBy === "rep_ratio") {
+      const ra = computeRepRatio(a), rb = computeRepRatio(b);
+      if (ra === null && rb === null) return computeStockScore(b) - computeStockScore(a);
+      if (ra === null) return 1;
+      if (rb === null) return -1;
+      return rb - ra;
+    }
+    if (state.sortBy === "pullback") {
+      const ca = (a.chg_20d === null || a.chg_20d === undefined) ? 999 : a.chg_20d;
+      const cb = (b.chg_20d === null || b.chg_20d === undefined) ? 999 : b.chg_20d;
+      return ca - cb;
+    }
+    if (state.sortBy === "latest") {
+      return (a.days_ago || 0) - (b.days_ago || 0) || computeStockScore(b) - computeStockScore(a);
+    }
+    return computeStockScore(b) - computeStockScore(a);
+  });
+
+  const cntEl = document.getElementById("stockResultCount");
+  if (cntEl) cntEl.textContent = `当前筛选命中 ${list.length} 只（近${state.days}天）`;
 
   const el = document.getElementById("stockList");
   if (!list.length) {
@@ -826,7 +865,14 @@ document.querySelectorAll("[data-days]").forEach(b => b.addEventListener("click"
   state.days = Number(b.dataset.days);
   document.querySelectorAll("[data-days]").forEach(x => x.classList.toggle("active", x === b));
   renderStocks();
+  const cnt = document.getElementById("stockResultCount");
+  if (cnt) showToast(cnt.textContent);
 }));
+
+document.getElementById("stockSort").addEventListener("change", e => {
+  state.sortBy = e.target.value;
+  renderStocks();
+});
 
 document.querySelectorAll("[data-type]").forEach(b => b.addEventListener("click", () => {
   state.type = b.dataset.type;
