@@ -452,6 +452,7 @@ def scan_low_price_cbs(today_str):
             "name": r.get("SECURITY_NAME_ABBR") or q["name"],
             "price": round(price, 3),
             "day_pct": q.get("pct"),
+            "conv_price": round(float(conv_price), 3) if conv_price else None,
             "premium_pct": premium_pct,
             "double_low": double_low,
             "rating": r.get("RATING") or "-",

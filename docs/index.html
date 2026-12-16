@@ -46,9 +46,16 @@
       padding: calc(12px + env(safe-area-inset-top)) 14px 10px;
       box-shadow: 0 2px 10px rgba(15, 23, 42, 0.18);
     }
-    .topbar-row { display: flex; justify-content: space-between; align-items: center; }
+    .topbar-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
     .app-title { font-size: 16px; font-weight: 700; letter-spacing: 0.3px; }
-    .update-time { font-size: 11px; color: #94a3b8; }
+    .topbar-right { display: flex; align-items: center; gap: 8px; }
+    .update-time { font-size: 11px; color: #94a3b8; text-align: right; line-height: 1.25; }
+    .live-dot { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: #22c55e; margin-right: 4px; vertical-align: middle; }
+    .btn-refresh {
+      border: 1px solid rgba(255,255,255,0.22); background: rgba(255,255,255,0.1);
+      color: #fff; border-radius: 8px; padding: 4px 9px; font-size: 11px; cursor: pointer;
+    }
+    .btn-refresh:active { background: rgba(255,255,255,0.22); }
     .idx-strip {
       display: flex; gap: 8px; margin-top: 8px; overflow-x: auto;
       scrollbar-width: none;
@@ -208,7 +215,10 @@
 <header class="topbar">
   <div class="topbar-row">
     <div class="app-title">A股选股助手 · 硬公告 + 转债</div>
-    <div class="update-time" id="updatedAt">加载中...</div>
+    <div class="topbar-right">
+      <div class="update-time" id="updatedAt">加载中...</div>
+      <button class="btn-refresh" id="btnLiveRefresh">🔄 实时价</button>
+    </div>
   </div>
   <div class="idx-strip" id="idxStrip"></div>
 </header>
@@ -475,6 +485,7 @@ function renderStocks() {
       badges.push(`<span class="badge ${cls}">${t}</span>`);
     });
     if (s.overheated) badges.push(`<span class="badge b-warn">⚠️近20日已大涨</span>`);
+    if (s.day_pct !== null && s.day_pct !== undefined && s.day_pct >= 6.0) badges.push(`<span class="badge b-warn">🚫今日涨超6%勿追</span>`);
     if (s.crowded_warning) badges.push(`<span class="badge b-warn">⚠️${s.crowded_broker_cnt}家券商扎堆</span>`);
     if (s.mcap_yi) badges.push(`<span class="badge b-gray">市值 ${s.mcap_yi}亿</span>`);
 
@@ -544,11 +555,142 @@ function renderCBs() {
     </div>`).join("");
 }
 
+let LIVE_QUOTES = {};
+
+function codeToTx(code) {
+  const c = String(code || "").trim();
+  if (!c) return null;
+  if (c.startsWith("sh") || c.startsWith("sz")) return c;
+  const mkt = /^(6|5|9|11)/.test(c) ? "sh" : "sz";
+  return mkt + c;
+}
+
+function loadTxScriptBatch(syms) {
+  return new Promise(resolve => {
+    if (!syms.length) return resolve();
+    const s = document.createElement("script");
+    s.charset = "gbk";
+    s.src = "https://qt.gtimg.cn/q=" + syms.join(",") + "&_t=" + Date.now();
+    s.onload = () => {
+      syms.forEach(sym => {
+        const raw = window["v_" + sym];
+        if (!raw) return;
+        const p = String(raw).split("~");
+        if (p.length > 33) {
+          const price = parseFloat(p[3]);
+          const prev = parseFloat(p[4]);
+          const pct = parseFloat(p[32]);
+          if (!isNaN(price) && price > 0) {
+            LIVE_QUOTES[sym] = {
+              name: p[1],
+              price,
+              prev_close: isNaN(prev) ? 0 : prev,
+              pct: isNaN(pct) ? 0 : pct,
+            };
+          }
+        }
+      });
+      s.remove();
+      resolve();
+    };
+    s.onerror = () => { s.remove(); resolve(); };
+    document.head.appendChild(s);
+  });
+}
+
+async function refreshLiveQuotes(manual = false) {
+  if (!APP_DATA) return;
+  const btn = document.getElementById("btnLiveRefresh");
+  if (btn) btn.textContent = "刷新中...";
+
+  const symSet = new Set(["sh000300", "sh000852", "sh000922"]);
+  (APP_DATA.stocks || []).forEach(s => { const sym = codeToTx(s.code); if (sym) symSet.add(sym); });
+  (APP_DATA.cbs || []).forEach(c => {
+    const csym = codeToTx(c.code); if (csym) symSet.add(csym);
+    const ssym = codeToTx(c.stock_code); if (ssym) symSet.add(ssym);
+  });
+  loadHoldings().forEach(h => { const sym = codeToTx(h.code); if (sym) symSet.add(sym); });
+
+  const allSyms = Array.from(symSet);
+  const batches = [];
+  for (let i = 0; i < allSyms.length; i += 55) {
+    batches.push(loadTxScriptBatch(allSyms.slice(i, i + 55)));
+  }
+  await Promise.all(batches);
+
+  // Patch indices
+  const idxMap = { HS300: "sh000300", ZZ1000: "sh000852", ZZHL: "sh000922" };
+  Object.entries(idxMap).forEach(([k, sym]) => {
+    if (LIVE_QUOTES[sym]) {
+      APP_DATA.market[k] = {
+        name: LIVE_QUOTES[sym].name,
+        price: LIVE_QUOTES[sym].price,
+        pct: LIVE_QUOTES[sym].pct,
+      };
+    }
+  });
+
+  // Patch stocks
+  (APP_DATA.stocks || []).forEach(s => {
+    const q = LIVE_QUOTES[codeToTx(s.code)];
+    if (q) {
+      s.price = q.price;
+      s.day_pct = q.pct;
+    }
+  });
+
+  // Patch CBs & re-sort by live price
+  (APP_DATA.cbs || []).forEach(c => {
+    const q = LIVE_QUOTES[codeToTx(c.code)];
+    if (q) {
+      c.price = q.price;
+      c.day_pct = q.pct;
+    }
+    const sq = LIVE_QUOTES[codeToTx(c.stock_code)];
+    if (c.conv_price && c.conv_price > 0 && sq && sq.price > 0) {
+      const convVal = (100.0 / c.conv_price) * sq.price;
+      if (convVal > 0) {
+        c.premium_pct = Number(((c.price / convVal - 1.0) * 100.0).toFixed(2));
+        c.double_low = Number((c.price + c.premium_pct).toFixed(2));
+      }
+    }
+  });
+  if (APP_DATA.cbs && APP_DATA.cbs.length) {
+    APP_DATA.cbs.sort((a, b) => a.price - b.price);
+    APP_DATA.cbs.forEach((c, idx) => { c.rank = idx + 1; c.is_top20 = idx < 20; });
+    const top20 = APP_DATA.cbs.slice(0, 20);
+    APP_DATA.summary.cb_top20_avg_price = Number((top20.reduce((a, b) => a + b.price, 0) / top20.length).toFixed(2));
+  }
+
+  renderHeader();
+  const nowStr = new Date().toTimeString().slice(0, 8);
+  document.getElementById("updatedAt").innerHTML =
+    `<span class="live-dot"></span>实时 ${nowStr}<br/><span style="font-size:10px;opacity:0.75;">公告 ${APP_DATA.updated_at.slice(5)}</span>`;
+  renderStocks();
+  renderCBs();
+  renderHoldings();
+
+  if (btn) btn.textContent = "🔄 实时价";
+  if (manual) showToast("实时行情已刷新 (" + nowStr + ")");
+}
+
+function isChinaTradingTime() {
+  const now = new Date();
+  const bj = new Date(now.getTime() + (now.getTimezoneOffset() + 480) * 60000);
+  const day = bj.getDay();
+  if (day === 0 || day === 6) return false;
+  const hm = bj.getHours() * 100 + bj.getMinutes();
+  return (hm >= 915 && hm <= 1135) || (hm >= 1300 && hm <= 1505);
+}
+
 function getLatestPriceMap() {
   const mp = {};
+  Object.entries(LIVE_QUOTES).forEach(([sym, q]) => {
+    mp[sym.slice(2)] = q.price;
+  });
   if (!APP_DATA) return mp;
-  (APP_DATA.stocks || []).forEach(s => { if (s.price) mp[s.code] = s.price; });
-  (APP_DATA.cbs || []).forEach(c => { if (c.price) mp[c.code] = c.price; });
+  (APP_DATA.stocks || []).forEach(s => { if (s.price && !mp[s.code]) mp[s.code] = s.price; });
+  (APP_DATA.cbs || []).forEach(c => { if (c.price && !mp[c.code]) mp[c.code] = c.price; });
   return mp;
 }
 
@@ -669,6 +811,7 @@ document.getElementById("btnAddHolding").addEventListener("click", () => {
   document.getElementById("hName").value = "";
   document.getElementById("hPrice").value = "";
   renderHoldings();
+  refreshLiveQuotes(false);
   showToast("已记入持仓本");
 });
 
@@ -693,6 +836,8 @@ document.getElementById("btnImport").addEventListener("click", () => {
   }
 });
 
+document.getElementById("btnLiveRefresh").addEventListener("click", () => refreshLiveQuotes(true));
+
 // Init
 document.getElementById("hDate").value = new Date().toISOString().slice(0, 10);
 fetch("./data/latest.json?t=" + Date.now())
@@ -703,6 +848,12 @@ fetch("./data/latest.json?t=" + Date.now())
     renderStocks();
     renderCBs();
     renderHoldings();
+    refreshLiveQuotes(false);
+    setInterval(() => {
+      if (!document.hidden && isChinaTradingTime()) {
+        refreshLiveQuotes(false);
+      }
+    }, 30000);
   })
   .catch(err => {
     document.getElementById("updatedAt").textContent = "数据加载失败";
