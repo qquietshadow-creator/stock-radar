@@ -52,9 +52,10 @@ def build_messages(data):
             res_tag = "【共振】" if s["is_resonance"] else ""
             types_str = "/".join(s["signal_types"])
             chg20 = f"{s['chg_20d']:+.1f}%" if s.get("chg_20d") is not None else "-"
+            rr = f" | 回购占市值 {s['rep_ratio_pct']:.2f}%" if s.get("rep_ratio_pct") else ""
             detail = s["signals"][0]["detail"] if s.get("signals") else ""
             lines.append(
-                f"{i}. {res_tag}**{s['name']}({s['code']})** `{types_str}` | 现价 {s['price']} | 20日 {chg20} | {detail} ({s['latest_sig_date']})"
+                f"{i}. {res_tag}**{s['name']}({s['code']})** `{types_str}`{rr} | 现价 {s['price']} | 20日 {chg20} | {detail} ({s['latest_sig_date']})"
             )
 
     lines.extend([

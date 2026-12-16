@@ -332,21 +332,42 @@ def scan_stock_signals(start_str, end_str):
         overheated = (chg_20d is not None and chg_20d > 30.0) or (pre_chg_20d is not None and pre_chg_20d > 30.0)
         days_ago = (today_dt - dt.date.fromisoformat(item["latest_sig_date"])).days
 
-        # Priority score: resonance > repurchase/earnings > first coverage; penalize overheated & crowded
+        # Compute repurchase ratio (% of market cap) if applicable
+        rep_ratio_pct = None
+        mcap_yi = q.get("mcap_yi")
+        if "大额回购" in sig_types and mcap_yi and mcap_yi > 0:
+            for s_item in item["signals"]:
+                if s_item["type"] == "大额回购":
+                    try:
+                        lo_yi = float(s_item["detail"].split("回购 ")[1].split("~")[0])
+                        rep_ratio_pct = round(lo_yi / mcap_yi * 100.0, 2)
+                    except Exception:
+                        pass
+                    break
+
+        # Data-backed priority score:
+        # resonance + hard signal + repurchase ratio + pre-20d pullback sweet spot - overheated/crowded/age
         score = 0.0
         if is_resonance:
-            score += 50.0
+            score += 45.0
         if "大额回购" in sig_types:
-            score += 22.0
+            score += 20.0
+            if rep_ratio_pct is not None:
+                score += min(24.0, rep_ratio_pct * 6.0)
         if "业绩翻倍" in sig_types:
             score += 20.0
         if "首次覆盖" in sig_types:
             score += 12.0
+        if chg_20d is not None:
+            if chg_20d <= -10.0:
+                score += 12.0
+            elif chg_20d <= 0.0:
+                score += 8.0
         if overheated:
             score -= 30.0
         if item["crowded_warning"]:
             score -= 15.0
-        score -= days_ago * 0.4
+        score -= days_ago * 0.5
 
         # Deduplicate & sort individual signal details by date desc
         sigs_sorted = sorted(item["signals"], key=lambda x: x["date"], reverse=True)[:4]
@@ -360,7 +381,8 @@ def scan_stock_signals(start_str, end_str):
             "signals": sigs_sorted,
             "price": km.get("latest_price") or q.get("price"),
             "day_pct": q.get("pct"),
-            "mcap_yi": q.get("mcap_yi"),
+            "mcap_yi": mcap_yi,
+            "rep_ratio_pct": rep_ratio_pct,
             "chg_20d": chg_20d,
             "pre_chg_20d": pre_chg_20d,
             "post_chg": km.get("post_chg"),
