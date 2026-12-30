@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 14:58",
+  "updated_at": "2026-12-30 19:54",
   "scan_window": [
     "2026-11-30",
     "2026-12-30"
@@ -7,26 +7,26 @@
   "market": {
     "HS300": {
       "name": "沪深300",
-      "price": 3950.82,
-      "pct": 0.99
+      "price": 3950.52,
+      "pct": 0.98
     },
     "ZZ1000": {
       "name": "中证1000",
-      "price": 5879.58,
-      "pct": -0.91
+      "price": 5879.39,
+      "pct": -0.92
     },
     "ZZHL": {
       "name": "中证红利",
-      "price": 5667.36,
-      "pct": 1.25
+      "price": 5667.06,
+      "pct": 1.24
     }
   },
   "summary": {
-    "stocks_total_30d": 199,
-    "stocks_clean_7d": 56,
+    "stocks_total_30d": 203,
+    "stocks_clean_7d": 60,
     "stocks_resonance": 3,
     "active_cb_pool": 205,
-    "cb_top20_avg_price": 98.02
+    "cb_top20_avg_price": 98.06
   },
   "stocks": [
     {
@@ -53,13 +53,13 @@
           "strength": 0.8
         }
       ],
-      "price": 155.02,
-      "day_pct": -4.12,
-      "mcap_yi": 240.7,
+      "price": 155.14,
+      "day_pct": -4.05,
+      "mcap_yi": 240.9,
       "rep_ratio_pct": 0.33,
-      "chg_20d": -18.45,
+      "chg_20d": -18.39,
       "pre_chg_20d": -12.89,
-      "post_chg": -3.05,
+      "post_chg": -2.98,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
@@ -89,13 +89,13 @@
           "strength": 1.0
         }
       ],
-      "price": 17.66,
+      "price": 17.08,
       "day_pct": -3.28,
       "mcap_yi": 54.6,
       "rep_ratio_pct": 0.92,
-      "chg_20d": -1.51,
+      "chg_20d": -7.02,
       "pre_chg_20d": -1.51,
-      "post_chg": null,
+      "post_chg": -2.34,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -125,13 +125,13 @@
           "strength": 2.6
         }
       ],
-      "price": 288.5,
-      "day_pct": -2.79,
-      "mcap_yi": 375.6,
+      "price": 287.0,
+      "day_pct": -3.29,
+      "mcap_yi": 373.6,
       "rep_ratio_pct": null,
-      "chg_20d": 9.49,
+      "chg_20d": 8.92,
       "pre_chg_20d": null,
-      "post_chg": 6.85,
+      "post_chg": 6.29,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
@@ -155,9 +155,9 @@
         }
       ],
       "price": 2.35,
-      "day_pct": -0.85,
-      "mcap_yi": 57.2,
-      "rep_ratio_pct": 5.24,
+      "day_pct": -0.43,
+      "mcap_yi": 57.4,
+      "rep_ratio_pct": 5.23,
       "chg_20d": -9.62,
       "pre_chg_20d": -9.62,
       "post_chg": null,
@@ -212,12 +212,12 @@
           "strength": 0.5
         }
       ],
-      "price": 1.61,
+      "price": 1.6,
       "day_pct": -0.62,
       "mcap_yi": 17.9,
       "rep_ratio_pct": 2.79,
-      "chg_20d": -14.81,
-      "pre_chg_20d": -14.81,
+      "chg_20d": -14.44,
+      "pre_chg_20d": -14.44,
       "post_chg": null,
       "overheated": false,
       "crowded_warning": false,
@@ -241,13 +241,13 @@
           "strength": 1.0
         }
       ],
-      "price": 5.14,
-      "day_pct": 1.17,
-      "mcap_yi": 18.8,
-      "rep_ratio_pct": 5.32,
-      "chg_20d": -3.02,
+      "price": 5.19,
+      "day_pct": 0.97,
+      "mcap_yi": 18.7,
+      "rep_ratio_pct": 5.35,
+      "chg_20d": -1.89,
       "pre_chg_20d": 16.08,
-      "post_chg": -6.03,
+      "post_chg": -5.12,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -270,17 +270,17 @@
           "strength": 0.8
         }
       ],
-      "price": 1.11,
-      "day_pct": 1.8,
-      "mcap_yi": 30.9,
-      "rep_ratio_pct": 2.59,
-      "chg_20d": -15.27,
-      "pre_chg_20d": -15.27,
+      "price": 1.14,
+      "day_pct": 2.7,
+      "mcap_yi": 31.2,
+      "rep_ratio_pct": 2.56,
+      "chg_20d": -12.98,
+      "pre_chg_20d": -12.98,
       "post_chg": null,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 47.5
+      "score": 47.4
     },
     {
       "code": "600512",
@@ -299,17 +299,46 @@
           "strength": 0.5
         }
       ],
-      "price": 1.33,
-      "day_pct": 6.77,
-      "mcap_yi": 22.5,
-      "rep_ratio_pct": 2.22,
-      "chg_20d": -23.12,
-      "pre_chg_20d": -23.12,
+      "price": 1.41,
+      "day_pct": 6.02,
+      "mcap_yi": 22.4,
+      "rep_ratio_pct": 2.23,
+      "chg_20d": -18.02,
+      "pre_chg_20d": -18.02,
       "post_chg": null,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 45.3
+      "score": 45.4
+    },
+    {
+      "code": "301387",
+      "name": "光大同创",
+      "signal_types": [
+        "大额回购"
+      ],
+      "is_resonance": false,
+      "latest_sig_date": "2026-12-29",
+      "days_ago": 1,
+      "signals": [
+        {
+          "type": "大额回购",
+          "date": "2026-12-29",
+          "detail": "回购 0.75~1.50 亿元，上限价 52.83 元",
+          "strength": 0.75
+        }
+      ],
+      "price": 33.78,
+      "day_pct": -4.06,
+      "mcap_yi": 36.2,
+      "rep_ratio_pct": 2.07,
+      "chg_20d": -10.4,
+      "pre_chg_20d": -3.27,
+      "post_chg": -4.03,
+      "overheated": false,
+      "crowded_warning": false,
+      "crowded_broker_cnt": 0,
+      "score": 43.9
     },
     {
       "code": "688576",
@@ -328,17 +357,17 @@
           "strength": 0.5
         }
       ],
-      "price": 28.98,
-      "day_pct": -2.38,
-      "mcap_yi": 19.1,
-      "rep_ratio_pct": 2.62,
-      "chg_20d": -7.0,
+      "price": 28.45,
+      "day_pct": -1.83,
+      "mcap_yi": 19.2,
+      "rep_ratio_pct": 2.6,
+      "chg_20d": -8.61,
       "pre_chg_20d": -7.0,
-      "post_chg": null,
+      "post_chg": -1.39,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 43.2
+      "score": 43.1
     },
     {
       "code": "301203",
@@ -358,16 +387,16 @@
         }
       ],
       "price": 26.6,
-      "day_pct": -0.34,
-      "mcap_yi": 21.2,
-      "rep_ratio_pct": 2.36,
+      "day_pct": -1.13,
+      "mcap_yi": 21.0,
+      "rep_ratio_pct": 2.38,
       "chg_20d": -0.26,
       "pre_chg_20d": -0.26,
       "post_chg": null,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 42.2
+      "score": 42.3
     },
     {
       "code": "600231",
@@ -386,17 +415,17 @@
           "strength": 0.5
         }
       ],
-      "price": 1.17,
-      "day_pct": 0.85,
-      "mcap_yi": 33.7,
-      "rep_ratio_pct": 1.48,
-      "chg_20d": -13.33,
-      "pre_chg_20d": -13.33,
+      "price": 1.19,
+      "day_pct": 1.71,
+      "mcap_yi": 34.0,
+      "rep_ratio_pct": 1.47,
+      "chg_20d": -11.19,
+      "pre_chg_20d": -11.19,
       "post_chg": null,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 40.9
+      "score": 40.8
     },
     {
       "code": "300420",
@@ -415,46 +444,17 @@
           "strength": 1.5
         }
       ],
-      "price": 4.73,
+      "price": 4.58,
       "day_pct": -3.17,
       "mcap_yi": 51.1,
       "rep_ratio_pct": 2.94,
-      "chg_20d": -11.59,
+      "chg_20d": -16.58,
       "pre_chg_20d": -12.05,
-      "post_chg": -8.33,
+      "post_chg": -11.24,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
       "score": 40.6
-    },
-    {
-      "code": "301387",
-      "name": "光大同创",
-      "signal_types": [
-        "大额回购"
-      ],
-      "is_resonance": false,
-      "latest_sig_date": "2026-12-29",
-      "days_ago": 1,
-      "signals": [
-        {
-          "type": "大额回购",
-          "date": "2026-12-29",
-          "detail": "回购 0.75~1.50 亿元，上限价 52.83 元",
-          "strength": 0.75
-        }
-      ],
-      "price": 35.21,
-      "day_pct": -4.09,
-      "mcap_yi": 36.2,
-      "rep_ratio_pct": 2.07,
-      "chg_20d": -3.27,
-      "pre_chg_20d": -3.27,
-      "post_chg": null,
-      "overheated": false,
-      "crowded_warning": false,
-      "crowded_broker_cnt": 0,
-      "score": 39.9
     },
     {
       "code": "001379",
@@ -502,17 +502,17 @@
           "strength": 2.0
         }
       ],
-      "price": 17.31,
-      "day_pct": -4.68,
-      "mcap_yi": 153.2,
-      "rep_ratio_pct": 1.31,
-      "chg_20d": -28.79,
+      "price": 16.53,
+      "day_pct": -4.51,
+      "mcap_yi": 153.5,
+      "rep_ratio_pct": 1.3,
+      "chg_20d": -30.14,
       "pre_chg_20d": -28.79,
-      "post_chg": null,
+      "post_chg": -3.78,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 39.4
+      "score": 39.3
     },
     {
       "code": "688737",
@@ -532,9 +532,9 @@
         }
       ],
       "price": 11.13,
-      "day_pct": -1.71,
-      "mcap_yi": 13.1,
-      "rep_ratio_pct": 4.58,
+      "day_pct": -2.61,
+      "mcap_yi": 13.0,
+      "rep_ratio_pct": 4.62,
       "chg_20d": -9.66,
       "pre_chg_20d": -10.96,
       "post_chg": -4.13,
@@ -542,6 +542,35 @@
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
       "score": 39.0
+    },
+    {
+      "code": "603956",
+      "name": "威派格",
+      "signal_types": [
+        "大额回购"
+      ],
+      "is_resonance": false,
+      "latest_sig_date": "2026-12-12",
+      "days_ago": 18,
+      "signals": [
+        {
+          "type": "大额回购",
+          "date": "2026-12-12",
+          "detail": "回购 1.00~2.00 亿元",
+          "strength": 1.0
+        }
+      ],
+      "price": 6.65,
+      "day_pct": -4.45,
+      "mcap_yi": 37.9,
+      "rep_ratio_pct": 2.64,
+      "chg_20d": -10.38,
+      "pre_chg_20d": 11.81,
+      "post_chg": -19.49,
+      "overheated": false,
+      "crowded_warning": false,
+      "crowded_broker_cnt": 0,
+      "score": 38.8
     },
     {
       "code": "688115",
@@ -560,17 +589,17 @@
           "strength": 1.0
         }
       ],
-      "price": 42.44,
-      "day_pct": -4.9,
-      "mcap_yi": 37.7,
-      "rep_ratio_pct": 2.65,
-      "chg_20d": -23.94,
+      "price": 40.55,
+      "day_pct": -4.45,
+      "mcap_yi": 37.9,
+      "rep_ratio_pct": 2.64,
+      "chg_20d": -33.29,
       "pre_chg_20d": 11.93,
-      "post_chg": -19.92,
+      "post_chg": -23.49,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 38.9
+      "score": 38.8
     },
     {
       "code": "002256",
@@ -590,9 +619,9 @@
         }
       ],
       "price": 2.11,
-      "day_pct": -1.9,
-      "mcap_yi": 42.3,
-      "rep_ratio_pct": 1.18,
+      "day_pct": -2.37,
+      "mcap_yi": 42.1,
+      "rep_ratio_pct": 1.19,
       "chg_20d": -15.26,
       "pre_chg_20d": -15.26,
       "post_chg": null,
@@ -619,8 +648,8 @@
         }
       ],
       "price": 39.83,
-      "day_pct": -1.93,
-      "mcap_yi": 128.7,
+      "day_pct": -1.83,
+      "mcap_yi": 128.8,
       "rep_ratio_pct": 2.72,
       "chg_20d": -16.9,
       "pre_chg_20d": -3.96,
@@ -648,7 +677,7 @@
         }
       ],
       "price": 22.11,
-      "day_pct": -4.48,
+      "day_pct": -4.66,
       "mcap_yi": 23.2,
       "rep_ratio_pct": 4.31,
       "chg_20d": 7.12,
@@ -660,33 +689,62 @@
       "score": 37.0
     },
     {
-      "code": "301322",
-      "name": "绿通科技",
+      "code": "688685",
+      "name": "迈信林",
       "signal_types": [
         "大额回购"
       ],
       "is_resonance": false,
-      "latest_sig_date": "2026-12-24",
-      "days_ago": 6,
+      "latest_sig_date": "2026-12-22",
+      "days_ago": 8,
       "signals": [
         {
           "type": "大额回购",
-          "date": "2026-12-24",
-          "detail": "回购 0.50~0.80 亿元",
+          "date": "2026-12-22",
+          "detail": "回购 0.50~1.00 亿元，上限价 39.67 元",
           "strength": 0.5
         }
       ],
-      "price": 31.23,
-      "day_pct": -3.27,
-      "mcap_yi": 43.2,
-      "rep_ratio_pct": 1.16,
-      "chg_20d": -38.5,
-      "pre_chg_20d": -27.84,
-      "post_chg": -4.93,
+      "price": 23.9,
+      "day_pct": -3.82,
+      "mcap_yi": 35.4,
+      "rep_ratio_pct": 1.41,
+      "chg_20d": -12.77,
+      "pre_chg_20d": 6.13,
+      "post_chg": -10.15,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 36.0
+      "score": 36.5
+    },
+    {
+      "code": "603336",
+      "name": "宏辉果蔬",
+      "signal_types": [
+        "大额回购"
+      ],
+      "is_resonance": false,
+      "latest_sig_date": "2026-12-11",
+      "days_ago": 19,
+      "signals": [
+        {
+          "type": "大额回购",
+          "date": "2026-12-11",
+          "detail": "回购 1.00~1.50 亿元，上限价 11.7 元",
+          "strength": 1.0
+        }
+      ],
+      "price": 7.21,
+      "day_pct": -3.74,
+      "mcap_yi": 43.9,
+      "rep_ratio_pct": 2.28,
+      "chg_20d": -15.57,
+      "pre_chg_20d": 11.71,
+      "post_chg": -19.89,
+      "overheated": false,
+      "crowded_warning": false,
+      "crowded_broker_cnt": 0,
+      "score": 36.2
     },
     {
       "code": "301509",
@@ -705,46 +763,46 @@
           "strength": 1.3
         }
       ],
-      "price": 24.81,
-      "day_pct": -3.59,
-      "mcap_yi": 28.8,
-      "rep_ratio_pct": 4.51,
-      "chg_20d": 7.64,
+      "price": 23.95,
+      "day_pct": -3.47,
+      "mcap_yi": 28.9,
+      "rep_ratio_pct": 4.5,
+      "chg_20d": 3.06,
       "pre_chg_20d": -11.04,
-      "post_chg": -3.91,
+      "post_chg": -7.24,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
       "score": 35.0
     },
     {
-      "code": "603956",
-      "name": "威派格",
+      "code": "603269",
+      "name": "海鸥股份",
       "signal_types": [
         "大额回购"
       ],
       "is_resonance": false,
-      "latest_sig_date": "2026-12-12",
-      "days_ago": 18,
+      "latest_sig_date": "2026-12-01",
+      "days_ago": 29,
       "signals": [
         {
           "type": "大额回购",
-          "date": "2026-12-12",
-          "detail": "回购 1.00~2.00 亿元",
-          "strength": 1.0
+          "date": "2026-12-01",
+          "detail": "回购 1.50~3.00 亿元，上限价 22.11 元",
+          "strength": 1.5
         }
       ],
-      "price": 6.96,
-      "day_pct": -4.45,
-      "mcap_yi": 37.9,
-      "rep_ratio_pct": 2.64,
-      "chg_20d": -0.71,
-      "pre_chg_20d": 11.81,
-      "post_chg": -15.74,
+      "price": 11.9,
+      "day_pct": -4.19,
+      "mcap_yi": 51.4,
+      "rep_ratio_pct": 2.92,
+      "chg_20d": -16.55,
+      "pre_chg_20d": -3.02,
+      "post_chg": -13.39,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 34.8
+      "score": 35.0
     },
     {
       "code": "601992",
@@ -763,17 +821,46 @@
           "strength": 1.0
         }
       ],
-      "price": 1.04,
-      "day_pct": 1.92,
-      "mcap_yi": 113.2,
+      "price": 1.07,
+      "day_pct": 2.88,
+      "mcap_yi": 114.2,
       "rep_ratio_pct": 0.88,
-      "chg_20d": -16.13,
+      "chg_20d": -13.01,
       "pre_chg_20d": -7.44,
-      "post_chg": -6.31,
+      "post_chg": -3.6,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
       "score": 33.8
+    },
+    {
+      "code": "300506",
+      "name": "名家汇",
+      "signal_types": [
+        "大额回购"
+      ],
+      "is_resonance": false,
+      "latest_sig_date": "2026-12-18",
+      "days_ago": 12,
+      "signals": [
+        {
+          "type": "大额回购",
+          "date": "2026-12-18",
+          "detail": "回购 0.50~1.00 亿元，上限价 4.65 元",
+          "strength": 0.5
+        }
+      ],
+      "price": 2.86,
+      "day_pct": -1.72,
+      "mcap_yi": 40.8,
+      "rep_ratio_pct": 1.23,
+      "chg_20d": -11.18,
+      "pre_chg_20d": 2.86,
+      "post_chg": -5.3,
+      "overheated": false,
+      "crowded_warning": false,
+      "crowded_broker_cnt": 0,
+      "score": 33.4
     },
     {
       "code": "300470",
@@ -792,13 +879,13 @@
           "strength": 2.0
         }
       ],
-      "price": 29.23,
-      "day_pct": -0.44,
+      "price": 29.12,
+      "day_pct": -0.38,
       "mcap_yi": 60.5,
       "rep_ratio_pct": 3.31,
-      "chg_20d": 8.99,
+      "chg_20d": 9.19,
       "pre_chg_20d": 5.9,
-      "post_chg": 1.85,
+      "post_chg": 1.46,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -822,16 +909,16 @@
         }
       ],
       "price": 2.02,
-      "day_pct": -0.99,
-      "mcap_yi": 65.8,
-      "rep_ratio_pct": 1.52,
+      "day_pct": -1.49,
+      "mcap_yi": 65.5,
+      "rep_ratio_pct": 1.53,
       "chg_20d": -9.42,
       "pre_chg_20d": 10.8,
       "post_chg": -13.3,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 33.1
+      "score": 33.2
     },
     {
       "code": "688781",
@@ -850,46 +937,17 @@
           "strength": 1.0
         }
       ],
-      "price": 29.85,
-      "day_pct": -1.91,
-      "mcap_yi": 298.5,
+      "price": 29.8,
+      "day_pct": -2.07,
+      "mcap_yi": 298.0,
       "rep_ratio_pct": 0.34,
-      "chg_20d": -45.19,
+      "chg_20d": -45.28,
       "pre_chg_20d": -48.29,
-      "post_chg": -4.57,
+      "post_chg": -4.73,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
       "score": 33.0
-    },
-    {
-      "code": "600022",
-      "name": "山东钢铁",
-      "signal_types": [
-        "大额回购"
-      ],
-      "is_resonance": false,
-      "latest_sig_date": "2026-12-24",
-      "days_ago": 6,
-      "signals": [
-        {
-          "type": "大额回购",
-          "date": "2026-12-24",
-          "detail": "回购 0.75~1.50 亿元，上限价 1.77 元",
-          "strength": 0.75
-        }
-      ],
-      "price": 1.04,
-      "day_pct": 3.85,
-      "mcap_yi": 115.5,
-      "rep_ratio_pct": 0.65,
-      "chg_20d": -12.61,
-      "pre_chg_20d": -4.27,
-      "post_chg": -4.59,
-      "overheated": false,
-      "crowded_warning": false,
-      "crowded_broker_cnt": 0,
-      "score": 32.9
     },
     {
       "code": "600157",
@@ -908,13 +966,13 @@
           "strength": 0.5
         }
       ],
-      "price": 0.95,
+      "price": 0.86,
       "day_pct": -9.47,
       "mcap_yi": 187.6,
       "rep_ratio_pct": 0.27,
-      "chg_20d": -28.03,
+      "chg_20d": -34.35,
       "pre_chg_20d": -20.3,
-      "post_chg": -8.65,
+      "post_chg": -17.31,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -938,10 +996,10 @@
         }
       ],
       "price": 2.14,
-      "day_pct": -0.47,
-      "mcap_yi": 181.2,
+      "day_pct": 0.0,
+      "mcap_yi": 182.1,
       "rep_ratio_pct": 1.1,
-      "chg_20d": -7.36,
+      "chg_20d": -7.76,
       "pre_chg_20d": -7.02,
       "post_chg": -0.93,
       "overheated": false,
@@ -966,50 +1024,79 @@
           "strength": 0.5
         }
       ],
-      "price": 146.49,
+      "price": 138.5,
       "day_pct": -5.45,
       "mcap_yi": 123.4,
       "rep_ratio_pct": 0.41,
-      "chg_20d": -27.4,
+      "chg_20d": -32.73,
       "pre_chg_20d": -20.84,
-      "post_chg": 0.03,
+      "post_chg": -5.42,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
       "score": 32.5
     },
     {
-      "code": "688685",
-      "name": "迈信林",
+      "code": "688328",
+      "name": "深科达",
       "signal_types": [
         "大额回购"
       ],
       "is_resonance": false,
-      "latest_sig_date": "2026-12-22",
-      "days_ago": 8,
+      "latest_sig_date": "2026-12-16",
+      "days_ago": 14,
       "signals": [
         {
           "type": "大额回购",
-          "date": "2026-12-22",
-          "detail": "回购 0.50~1.00 亿元，上限价 39.67 元",
+          "date": "2026-12-16",
+          "detail": "回购 0.50~1.00 亿元，上限价 72.23 元",
           "strength": 0.5
         }
       ],
-      "price": 24.85,
-      "day_pct": -4.23,
-      "mcap_yi": 35.3,
-      "rep_ratio_pct": 1.42,
-      "chg_20d": -5.23,
-      "pre_chg_20d": 6.13,
-      "post_chg": -6.58,
+      "price": 42.66,
+      "day_pct": -2.78,
+      "mcap_yi": 40.5,
+      "rep_ratio_pct": 1.23,
+      "chg_20d": -15.46,
+      "pre_chg_20d": 5.79,
+      "post_chg": -14.54,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 32.5
+      "score": 32.4
     },
     {
-      "code": "603336",
-      "name": "宏辉果蔬",
+      "code": "002459",
+      "name": "晶澳科技",
+      "signal_types": [
+        "大额回购"
+      ],
+      "is_resonance": false,
+      "latest_sig_date": "2026-12-15",
+      "days_ago": 15,
+      "signals": [
+        {
+          "type": "大额回购",
+          "date": "2026-12-15",
+          "detail": "回购 2.00~4.00 亿元，上限价 8.88 元",
+          "strength": 2.0
+        }
+      ],
+      "price": 4.72,
+      "day_pct": -1.26,
+      "mcap_yi": 156.2,
+      "rep_ratio_pct": 1.28,
+      "chg_20d": -10.44,
+      "pre_chg_20d": -11.26,
+      "post_chg": -8.53,
+      "overheated": false,
+      "crowded_warning": false,
+      "crowded_broker_cnt": 0,
+      "score": 32.2
+    },
+    {
+      "code": "688348",
+      "name": "昱能科技",
       "signal_types": [
         "大额回购"
       ],
@@ -1020,21 +1107,21 @@
         {
           "type": "大额回购",
           "date": "2026-12-11",
-          "detail": "回购 1.00~1.50 亿元，上限价 11.7 元",
-          "strength": 1.0
+          "detail": "回购 0.80~1.50 亿元，上限价 40.45 元",
+          "strength": 0.8
         }
       ],
-      "price": 7.49,
-      "day_pct": -3.74,
-      "mcap_yi": 43.9,
-      "rep_ratio_pct": 2.28,
-      "chg_20d": -8.21,
-      "pre_chg_20d": 11.71,
-      "post_chg": -16.78,
+      "price": 22.95,
+      "day_pct": -2.59,
+      "mcap_yi": 35.5,
+      "rep_ratio_pct": 2.25,
+      "chg_20d": -3.73,
+      "pre_chg_20d": -9.09,
+      "post_chg": -8.67,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 32.2
+      "score": 32.0
     },
     {
       "code": "300692",
@@ -1053,13 +1140,13 @@
           "strength": 0.6
         }
       ],
-      "price": 8.21,
-      "day_pct": -2.19,
+      "price": 8.02,
+      "day_pct": -2.31,
       "mcap_yi": 48.2,
       "rep_ratio_pct": 1.24,
-      "chg_20d": -4.2,
+      "chg_20d": -8.55,
       "pre_chg_20d": 0.37,
-      "post_chg": -0.61,
+      "post_chg": -2.91,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -1082,13 +1169,13 @@
           "strength": 0.5
         }
       ],
-      "price": 0.67,
+      "price": 0.6,
       "day_pct": -10.45,
       "mcap_yi": 84.3,
       "rep_ratio_pct": 0.59,
-      "chg_20d": -43.22,
+      "chg_20d": -47.37,
       "pre_chg_20d": -18.02,
-      "post_chg": -20.24,
+      "post_chg": -28.57,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -1112,7 +1199,7 @@
         }
       ],
       "price": 67.46,
-      "day_pct": -0.53,
+      "day_pct": -0.55,
       "mcap_yi": 81.3,
       "rep_ratio_pct": 1.23,
       "chg_20d": -7.16,
@@ -1140,13 +1227,13 @@
           "strength": 0.5
         }
       ],
-      "price": 8.32,
+      "price": 8.08,
       "day_pct": -2.88,
       "mcap_yi": 91.7,
       "rep_ratio_pct": 0.55,
-      "chg_20d": -16.04,
+      "chg_20d": -21.02,
       "pre_chg_20d": 4.83,
-      "post_chg": -6.2,
+      "post_chg": -8.91,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -1170,8 +1257,8 @@
         }
       ],
       "price": 29.84,
-      "day_pct": 0.23,
-      "mcap_yi": 59.3,
+      "day_pct": 0.2,
+      "mcap_yi": 59.2,
       "rep_ratio_pct": 0.84,
       "chg_20d": -1.75,
       "pre_chg_20d": -0.07,
@@ -1182,33 +1269,33 @@
       "score": 31.0
     },
     {
-      "code": "603269",
-      "name": "海鸥股份",
+      "code": "001393",
+      "name": "维通利",
       "signal_types": [
         "大额回购"
       ],
       "is_resonance": false,
-      "latest_sig_date": "2026-12-01",
-      "days_ago": 29,
+      "latest_sig_date": "2026-12-18",
+      "days_ago": 12,
       "signals": [
         {
           "type": "大额回购",
-          "date": "2026-12-01",
-          "detail": "回购 1.50~3.00 亿元，上限价 22.11 元",
-          "strength": 1.5
+          "date": "2026-12-18",
+          "detail": "回购 0.60~1.00 亿元，上限价 50 元",
+          "strength": 0.6
         }
       ],
-      "price": 12.42,
-      "day_pct": -4.19,
-      "mcap_yi": 51.4,
-      "rep_ratio_pct": 2.92,
-      "chg_20d": -7.86,
-      "pre_chg_20d": -3.02,
-      "post_chg": -9.61,
+      "price": 33.4,
+      "day_pct": -2.96,
+      "mcap_yi": 83.3,
+      "rep_ratio_pct": 0.72,
+      "chg_20d": -11.83,
+      "pre_chg_20d": 6.55,
+      "post_chg": -8.04,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 31.0
+      "score": 30.3
     },
     {
       "code": "300841",
@@ -1240,35 +1327,6 @@
       "score": 30.1
     },
     {
-      "code": "300506",
-      "name": "名家汇",
-      "signal_types": [
-        "大额回购"
-      ],
-      "is_resonance": false,
-      "latest_sig_date": "2026-12-18",
-      "days_ago": 12,
-      "signals": [
-        {
-          "type": "大额回购",
-          "date": "2026-12-18",
-          "detail": "回购 0.50~1.00 亿元，上限价 4.65 元",
-          "strength": 0.5
-        }
-      ],
-      "price": 2.91,
-      "day_pct": -1.72,
-      "mcap_yi": 40.8,
-      "rep_ratio_pct": 1.23,
-      "chg_20d": -6.73,
-      "pre_chg_20d": 2.86,
-      "post_chg": -3.64,
-      "overheated": false,
-      "crowded_warning": false,
-      "crowded_broker_cnt": 0,
-      "score": 29.4
-    },
-    {
       "code": "002614",
       "name": "奥佳华",
       "signal_types": [
@@ -1285,13 +1343,13 @@
           "strength": 1.5
         }
       ],
-      "price": 6.56,
-      "day_pct": -1.68,
-      "mcap_yi": 40.2,
-      "rep_ratio_pct": 3.73,
-      "chg_20d": 6.49,
+      "price": 6.43,
+      "day_pct": -1.98,
+      "mcap_yi": 40.1,
+      "rep_ratio_pct": 3.74,
+      "chg_20d": 2.72,
       "pre_chg_20d": -7.31,
-      "post_chg": 3.8,
+      "post_chg": 1.74,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -1314,17 +1372,46 @@
           "strength": 0.5
         }
       ],
-      "price": 5.89,
-      "day_pct": -5.6,
+      "price": 5.57,
+      "day_pct": -5.43,
       "mcap_yi": 26.7,
       "rep_ratio_pct": 1.87,
-      "chg_20d": -2.64,
+      "chg_20d": -9.28,
       "pre_chg_20d": -8.78,
-      "post_chg": -4.38,
+      "post_chg": -9.58,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
       "score": 29.2
+    },
+    {
+      "code": "600022",
+      "name": "山东钢铁",
+      "signal_types": [
+        "大额回购"
+      ],
+      "is_resonance": false,
+      "latest_sig_date": "2026-12-24",
+      "days_ago": 6,
+      "signals": [
+        {
+          "type": "大额回购",
+          "date": "2026-12-24",
+          "detail": "回购 0.75~1.50 亿元，上限价 1.77 元",
+          "strength": 0.75
+        }
+      ],
+      "price": 1.07,
+      "day_pct": 2.88,
+      "mcap_yi": 114.5,
+      "rep_ratio_pct": 0.66,
+      "chg_20d": -9.32,
+      "pre_chg_20d": -4.27,
+      "post_chg": -1.83,
+      "overheated": false,
+      "crowded_warning": false,
+      "crowded_broker_cnt": 0,
+      "score": 29.0
     },
     {
       "code": "001399",
@@ -1343,13 +1430,13 @@
           "strength": 0.75
         }
       ],
-      "price": 13.03,
-      "day_pct": -1.61,
-      "mcap_yi": 949.6,
+      "price": 12.81,
+      "day_pct": -1.69,
+      "mcap_yi": 948.9,
       "rep_ratio_pct": 0.08,
-      "chg_20d": -14.05,
+      "chg_20d": -16.6,
       "pre_chg_20d": 8.84,
-      "post_chg": -15.17,
+      "post_chg": -16.6,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -1372,13 +1459,13 @@
           "strength": 0.6
         }
       ],
-      "price": 21.46,
-      "day_pct": -0.89,
+      "price": 21.26,
+      "day_pct": -0.93,
       "mcap_yi": 34.3,
       "rep_ratio_pct": 1.75,
-      "chg_20d": -8.72,
+      "chg_20d": -9.11,
       "pre_chg_20d": -4.58,
-      "post_chg": -8.09,
+      "post_chg": -8.95,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -1401,12 +1488,12 @@
           "strength": 0.5
         }
       ],
-      "price": 1.42,
+      "price": 1.43,
       "day_pct": 0.7,
       "mcap_yi": 337.1,
       "rep_ratio_pct": 0.15,
-      "chg_20d": -2.07,
-      "pre_chg_20d": -2.07,
+      "chg_20d": -0.69,
+      "pre_chg_20d": -0.69,
       "post_chg": null,
       "overheated": false,
       "crowded_warning": false,
@@ -1414,33 +1501,33 @@
       "score": 28.9
     },
     {
-      "code": "688328",
-      "name": "深科达",
+      "code": "300257",
+      "name": "开山股份",
       "signal_types": [
         "大额回购"
       ],
       "is_resonance": false,
-      "latest_sig_date": "2026-12-16",
-      "days_ago": 14,
+      "latest_sig_date": "2026-12-15",
+      "days_ago": 15,
       "signals": [
         {
           "type": "大额回购",
-          "date": "2026-12-16",
-          "detail": "回购 0.50~1.00 亿元，上限价 72.23 元",
-          "strength": 0.5
+          "date": "2026-12-15",
+          "detail": "回购 0.80~1.20 亿元，上限价 18.72 元",
+          "strength": 0.8
         }
       ],
-      "price": 43.88,
-      "day_pct": -2.87,
-      "mcap_yi": 40.5,
-      "rep_ratio_pct": 1.23,
-      "chg_20d": -9.84,
-      "pre_chg_20d": 5.79,
-      "post_chg": -12.1,
+      "price": 11.3,
+      "day_pct": -2.59,
+      "mcap_yi": 112.3,
+      "rep_ratio_pct": 0.71,
+      "chg_20d": -11.58,
+      "pre_chg_20d": -2.64,
+      "post_chg": -8.13,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 28.4
+      "score": 28.8
     },
     {
       "code": "688213",
@@ -1472,35 +1559,6 @@
       "score": 28.3
     },
     {
-      "code": "002459",
-      "name": "晶澳科技",
-      "signal_types": [
-        "大额回购"
-      ],
-      "is_resonance": false,
-      "latest_sig_date": "2026-12-15",
-      "days_ago": 15,
-      "signals": [
-        {
-          "type": "大额回购",
-          "date": "2026-12-15",
-          "detail": "回购 2.00~4.00 亿元，上限价 8.88 元",
-          "strength": 2.0
-        }
-      ],
-      "price": 4.78,
-      "day_pct": -1.46,
-      "mcap_yi": 155.9,
-      "rep_ratio_pct": 1.28,
-      "chg_20d": -9.3,
-      "pre_chg_20d": -11.26,
-      "post_chg": -7.36,
-      "overheated": false,
-      "crowded_warning": false,
-      "crowded_broker_cnt": 0,
-      "score": 28.2
-    },
-    {
       "code": "688790",
       "name": "昂瑞微-UW",
       "signal_types": [
@@ -1530,6 +1588,35 @@
       "score": 27.9
     },
     {
+      "code": "688646",
+      "name": "逸飞激光",
+      "signal_types": [
+        "大额回购"
+      ],
+      "is_resonance": false,
+      "latest_sig_date": "2026-12-05",
+      "days_ago": 25,
+      "signals": [
+        {
+          "type": "大额回购",
+          "date": "2026-12-05",
+          "detail": "回购 1.00~2.00 亿元，上限价 83.45 元",
+          "strength": 1.0
+        }
+      ],
+      "price": 52.81,
+      "day_pct": -5.85,
+      "mcap_yi": 49.7,
+      "rep_ratio_pct": 2.01,
+      "chg_20d": -6.48,
+      "pre_chg_20d": 6.96,
+      "post_chg": -6.02,
+      "overheated": false,
+      "crowded_warning": false,
+      "crowded_broker_cnt": 0,
+      "score": 27.6
+    },
+    {
       "code": "000766",
       "name": "通化金马",
       "signal_types": [
@@ -1547,7 +1634,7 @@
         }
       ],
       "price": 10.56,
-      "day_pct": -2.37,
+      "day_pct": -2.27,
       "mcap_yi": 99.7,
       "rep_ratio_pct": 1.0,
       "chg_20d": -16.98,
@@ -1576,8 +1663,8 @@
         }
       ],
       "price": 12.76,
-      "day_pct": -1.33,
-      "mcap_yi": 25.3,
+      "day_pct": -1.65,
+      "mcap_yi": 25.2,
       "rep_ratio_pct": 1.98,
       "chg_20d": -0.85,
       "pre_chg_20d": -8.61,
@@ -1586,6 +1673,64 @@
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
       "score": 27.4
+    },
+    {
+      "code": "300158",
+      "name": "振东制药",
+      "signal_types": [
+        "大额回购"
+      ],
+      "is_resonance": false,
+      "latest_sig_date": "2026-12-04",
+      "days_ago": 26,
+      "signals": [
+        {
+          "type": "大额回购",
+          "date": "2026-12-04",
+          "detail": "回购 0.50~1.00 亿元，上限价 6.5 元",
+          "strength": 0.5
+        }
+      ],
+      "price": 3.7,
+      "day_pct": -1.86,
+      "mcap_yi": 36.7,
+      "rep_ratio_pct": 1.36,
+      "chg_20d": -10.41,
+      "pre_chg_20d": -16.91,
+      "post_chg": -7.27,
+      "overheated": false,
+      "crowded_warning": false,
+      "crowded_broker_cnt": 0,
+      "score": 27.2
+    },
+    {
+      "code": "301439",
+      "name": "泓淋电力",
+      "signal_types": [
+        "大额回购"
+      ],
+      "is_resonance": false,
+      "latest_sig_date": "2026-12-15",
+      "days_ago": 15,
+      "signals": [
+        {
+          "type": "大额回购",
+          "date": "2026-12-15",
+          "detail": "回购 0.50~1.00 亿元，上限价 18.18 元",
+          "strength": 0.5
+        }
+      ],
+      "price": 12.0,
+      "day_pct": -1.56,
+      "mcap_yi": 46.7,
+      "rep_ratio_pct": 1.07,
+      "chg_20d": -0.5,
+      "pre_chg_20d": 2.37,
+      "post_chg": -5.14,
+      "overheated": false,
+      "crowded_warning": false,
+      "crowded_broker_cnt": 0,
+      "score": 26.9
     },
     {
       "code": "002296",
@@ -1604,13 +1749,13 @@
           "strength": 1.0
         }
       ],
-      "price": 8.71,
-      "day_pct": -1.15,
+      "price": 8.59,
+      "day_pct": -1.38,
       "mcap_yi": 33.5,
       "rep_ratio_pct": 2.99,
-      "chg_20d": 11.52,
+      "chg_20d": 8.6,
       "pre_chg_20d": -6.38,
-      "post_chg": 6.09,
+      "post_chg": 4.63,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -1633,13 +1778,13 @@
           "strength": 1.0
         }
       ],
-      "price": 30.35,
-      "day_pct": 0.26,
-      "mcap_yi": 116.5,
+      "price": 30.41,
+      "day_pct": 0.2,
+      "mcap_yi": 116.4,
       "rep_ratio_pct": 0.86,
-      "chg_20d": -17.93,
+      "chg_20d": -15.03,
       "pre_chg_20d": -2.98,
-      "post_chg": -5.16,
+      "post_chg": -4.97,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -1662,46 +1807,46 @@
           "strength": 0.5
         }
       ],
-      "price": 7.14,
-      "day_pct": -0.7,
-      "mcap_yi": 26.8,
+      "price": 7.08,
+      "day_pct": -0.84,
+      "mcap_yi": 26.7,
       "rep_ratio_pct": 1.87,
-      "chg_20d": -2.59,
+      "chg_20d": -3.01,
       "pre_chg_20d": -9.75,
-      "post_chg": 0.28,
+      "post_chg": -0.56,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
       "score": 26.7
     },
     {
-      "code": "001393",
-      "name": "维通利",
+      "code": "605055",
+      "name": "迎丰股份",
       "signal_types": [
         "大额回购"
       ],
       "is_resonance": false,
-      "latest_sig_date": "2026-12-18",
-      "days_ago": 12,
+      "latest_sig_date": "2026-12-02",
+      "days_ago": 28,
       "signals": [
         {
           "type": "大额回购",
-          "date": "2026-12-18",
-          "detail": "回购 0.60~1.00 亿元，上限价 50 元",
+          "date": "2026-12-02",
+          "detail": "回购 0.60~1.20 亿元，上限价 11 元",
           "strength": 0.6
         }
       ],
-      "price": 34.42,
-      "day_pct": -3.08,
-      "mcap_yi": 83.2,
-      "rep_ratio_pct": 0.72,
-      "chg_20d": -7.62,
-      "pre_chg_20d": 6.55,
-      "post_chg": -5.23,
+      "price": 6.78,
+      "day_pct": -4.51,
+      "mcap_yi": 29.8,
+      "rep_ratio_pct": 2.01,
+      "chg_20d": -2.31,
+      "pre_chg_20d": -6.09,
+      "post_chg": -2.59,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 26.3
+      "score": 26.1
     },
     {
       "code": "001369",
@@ -1720,46 +1865,17 @@
           "strength": 1.2
         }
       ],
-      "price": 9.03,
+      "price": 9.04,
       "day_pct": 0.11,
       "mcap_yi": 103.7,
       "rep_ratio_pct": 1.16,
-      "chg_20d": -8.23,
+      "chg_20d": -7.09,
       "pre_chg_20d": -8.14,
-      "post_chg": -5.45,
+      "post_chg": -5.34,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
       "score": 26.0
-    },
-    {
-      "code": "600782",
-      "name": "新钢股份",
-      "signal_types": [
-        "大额回购"
-      ],
-      "is_resonance": false,
-      "latest_sig_date": "2026-12-10",
-      "days_ago": 20,
-      "signals": [
-        {
-          "type": "大额回购",
-          "date": "2026-12-10",
-          "detail": "回购 1.00~2.00 亿元",
-          "strength": 1.0
-        }
-      ],
-      "price": 2.41,
-      "day_pct": 0.83,
-      "mcap_yi": 77.0,
-      "rep_ratio_pct": 1.3,
-      "chg_20d": -1.23,
-      "pre_chg_20d": -2.77,
-      "post_chg": -1.23,
-      "overheated": false,
-      "crowded_warning": false,
-      "crowded_broker_cnt": 0,
-      "score": 25.8
     },
     {
       "code": "300008",
@@ -1778,46 +1894,17 @@
           "strength": 0.6
         }
       ],
-      "price": 5.15,
-      "day_pct": 0.0,
-      "mcap_yi": 89.0,
-      "rep_ratio_pct": 0.67,
-      "chg_20d": -2.83,
+      "price": 5.14,
+      "day_pct": -0.19,
+      "mcap_yi": 88.8,
+      "rep_ratio_pct": 0.68,
+      "chg_20d": -3.2,
       "pre_chg_20d": -1.13,
-      "post_chg": -2.09,
+      "post_chg": -2.28,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 25.0
-    },
-    {
-      "code": "300257",
-      "name": "开山股份",
-      "signal_types": [
-        "大额回购"
-      ],
-      "is_resonance": false,
-      "latest_sig_date": "2026-12-15",
-      "days_ago": 15,
-      "signals": [
-        {
-          "type": "大额回购",
-          "date": "2026-12-15",
-          "detail": "回购 0.80~1.20 亿元，上限价 18.72 元",
-          "strength": 0.8
-        }
-      ],
-      "price": 11.6,
-      "day_pct": -2.33,
-      "mcap_yi": 112.6,
-      "rep_ratio_pct": 0.71,
-      "chg_20d": -7.13,
-      "pre_chg_20d": -2.64,
-      "post_chg": -5.69,
-      "overheated": false,
-      "crowded_warning": false,
-      "crowded_broker_cnt": 0,
-      "score": 24.8
+      "score": 25.1
     },
     {
       "code": "601700",
@@ -1894,17 +1981,46 @@
           "strength": 2.5
         }
       ],
-      "price": 8.03,
-      "day_pct": 0.87,
-      "mcap_yi": 82.3,
+      "price": 8.09,
+      "day_pct": 0.75,
+      "mcap_yi": 82.2,
       "rep_ratio_pct": 3.04,
-      "chg_20d": 8.37,
+      "chg_20d": 6.31,
       "pre_chg_20d": -1.3,
-      "post_chg": 5.66,
+      "post_chg": 6.45,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
       "score": 24.2
+    },
+    {
+      "code": "300802",
+      "name": "矩子科技",
+      "signal_types": [
+        "首次覆盖"
+      ],
+      "is_resonance": false,
+      "latest_sig_date": "2026-12-30",
+      "days_ago": 0,
+      "signals": [
+        {
+          "type": "首次覆盖",
+          "date": "2026-12-30",
+          "detail": "国盛证券·首次覆盖买入：深耕机器视觉，光模块与半导体配套打开成长空间",
+          "strength": 1.0
+        }
+      ],
+      "price": 17.22,
+      "day_pct": -1.82,
+      "mcap_yi": 48.4,
+      "rep_ratio_pct": null,
+      "chg_20d": -11.69,
+      "pre_chg_20d": -11.69,
+      "post_chg": null,
+      "overheated": false,
+      "crowded_warning": false,
+      "crowded_broker_cnt": 1,
+      "score": 24.0
     },
     {
       "code": "301377",
@@ -1924,8 +2040,8 @@
         }
       ],
       "price": 153.49,
-      "day_pct": -3.64,
-      "mcap_yi": 627.7,
+      "day_pct": -4.1,
+      "mcap_yi": 624.7,
       "rep_ratio_pct": null,
       "chg_20d": -27.64,
       "pre_chg_20d": -27.64,
@@ -1936,32 +2052,32 @@
       "score": 24.0
     },
     {
-      "code": "688348",
-      "name": "昱能科技",
+      "code": "603083",
+      "name": "剑桥科技",
       "signal_types": [
-        "大额回购"
+        "首次覆盖"
       ],
       "is_resonance": false,
-      "latest_sig_date": "2026-12-11",
-      "days_ago": 19,
+      "latest_sig_date": "2026-12-30",
+      "days_ago": 0,
       "signals": [
         {
-          "type": "大额回购",
-          "date": "2026-12-11",
-          "detail": "回购 0.80~1.50 亿元，上限价 40.45 元",
-          "strength": 0.8
+          "type": "首次覆盖",
+          "date": "2026-12-30",
+          "detail": "西南证券·首次覆盖买入：光模块重塑盈利，JDM绑定客户，北美打开空间",
+          "strength": 1.0
         }
       ],
-      "price": 23.56,
-      "day_pct": -2.59,
-      "mcap_yi": 35.5,
-      "rep_ratio_pct": 2.25,
-      "chg_20d": 0.34,
-      "pre_chg_20d": -9.09,
-      "post_chg": -6.25,
+      "price": 81.42,
+      "day_pct": -3.5,
+      "mcap_yi": 320.9,
+      "rep_ratio_pct": null,
+      "chg_20d": -29.86,
+      "pre_chg_20d": -29.86,
+      "post_chg": null,
       "overheated": false,
       "crowded_warning": false,
-      "crowded_broker_cnt": 0,
+      "crowded_broker_cnt": 1,
       "score": 24.0
     },
     {
@@ -1982,7 +2098,7 @@
         }
       ],
       "price": 53.21,
-      "day_pct": -1.28,
+      "day_pct": -1.32,
       "mcap_yi": 65.2,
       "rep_ratio_pct": 1.53,
       "chg_20d": -6.88,
@@ -2010,17 +2126,17 @@
           "strength": 0.8
         }
       ],
-      "price": 11.99,
-      "day_pct": -2.5,
-      "mcap_yi": 45.1,
-      "rep_ratio_pct": 1.77,
-      "chg_20d": -1.72,
+      "price": 11.68,
+      "day_pct": -2.59,
+      "mcap_yi": 45.0,
+      "rep_ratio_pct": 1.78,
+      "chg_20d": -6.78,
       "pre_chg_20d": -3.45,
-      "post_chg": -1.56,
+      "post_chg": -4.11,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 23.6
+      "score": 23.7
     },
     {
       "code": "603228",
@@ -2040,8 +2156,8 @@
         }
       ],
       "price": 48.99,
-      "day_pct": -1.18,
-      "mcap_yi": 520.5,
+      "day_pct": -1.2,
+      "mcap_yi": 520.4,
       "rep_ratio_pct": null,
       "chg_20d": -27.23,
       "pre_chg_20d": -27.23,
@@ -2098,7 +2214,7 @@
         }
       ],
       "price": 35.18,
-      "day_pct": -1.31,
+      "day_pct": -1.28,
       "mcap_yi": 196.1,
       "rep_ratio_pct": 0.25,
       "chg_20d": -11.03,
@@ -2126,13 +2242,13 @@
           "strength": 0.6
         }
       ],
-      "price": 66.93,
-      "day_pct": -4.63,
-      "mcap_yi": 95.9,
+      "price": 63.51,
+      "day_pct": -5.11,
+      "mcap_yi": 95.5,
       "rep_ratio_pct": 0.63,
-      "chg_20d": -19.34,
+      "chg_20d": -28.8,
       "pre_chg_20d": 11.76,
-      "post_chg": -14.19,
+      "post_chg": -18.58,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
@@ -2185,41 +2301,12 @@
         }
       ],
       "price": 19.5,
-      "day_pct": -0.46,
-      "mcap_yi": 584.1,
+      "day_pct": -0.82,
+      "mcap_yi": 582.0,
       "rep_ratio_pct": 1.03,
       "chg_20d": -8.67,
       "pre_chg_20d": -10.42,
       "post_chg": -8.36,
-      "overheated": false,
-      "crowded_warning": false,
-      "crowded_broker_cnt": 0,
-      "score": 23.2
-    },
-    {
-      "code": "300158",
-      "name": "振东制药",
-      "signal_types": [
-        "大额回购"
-      ],
-      "is_resonance": false,
-      "latest_sig_date": "2026-12-04",
-      "days_ago": 26,
-      "signals": [
-        {
-          "type": "大额回购",
-          "date": "2026-12-04",
-          "detail": "回购 0.50~1.00 亿元，上限价 6.5 元",
-          "strength": 0.5
-        }
-      ],
-      "price": 3.77,
-      "day_pct": -1.59,
-      "mcap_yi": 36.8,
-      "rep_ratio_pct": 1.36,
-      "chg_20d": -8.05,
-      "pre_chg_20d": -16.91,
-      "post_chg": -5.51,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -2300,13 +2387,13 @@
           "strength": 3.0
         }
       ],
-      "price": 72.5,
-      "day_pct": 0.55,
-      "mcap_yi": 303.3,
+      "price": 72.41,
+      "day_pct": 0.43,
+      "mcap_yi": 302.9,
       "rep_ratio_pct": 1.32,
-      "chg_20d": -3.71,
+      "chg_20d": -3.83,
       "pre_chg_20d": -21.95,
-      "post_chg": -10.66,
+      "post_chg": -10.77,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -2358,13 +2445,13 @@
           "strength": 1.0
         }
       ],
-      "price": 15.15,
-      "day_pct": 1.32,
-      "mcap_yi": 283.6,
+      "price": 15.34,
+      "day_pct": 1.25,
+      "mcap_yi": 283.4,
       "rep_ratio_pct": 0.35,
-      "chg_20d": -4.78,
+      "chg_20d": -3.34,
       "pre_chg_20d": -7.43,
-      "post_chg": -2.26,
+      "post_chg": -1.03,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -2387,13 +2474,13 @@
           "strength": 0.5
         }
       ],
-      "price": 15.6,
-      "day_pct": -4.94,
+      "price": 14.86,
+      "day_pct": -4.74,
       "mcap_yi": 22.1,
       "rep_ratio_pct": 2.26,
-      "chg_20d": 10.01,
+      "chg_20d": 0.68,
       "pre_chg_20d": -14.57,
-      "post_chg": 9.63,
+      "post_chg": 4.43,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -2417,7 +2504,7 @@
         }
       ],
       "price": 7.75,
-      "day_pct": 5.29,
+      "day_pct": 5.42,
       "mcap_yi": 39.6,
       "rep_ratio_pct": 2.53,
       "chg_20d": 10.87,
@@ -2445,13 +2532,13 @@
           "strength": 2.0
         }
       ],
-      "price": 502.52,
-      "day_pct": 0.1,
-      "mcap_yi": 1469.6,
+      "price": 502.96,
+      "day_pct": 0.09,
+      "mcap_yi": 1469.5,
       "rep_ratio_pct": 0.14,
-      "chg_20d": -14.45,
+      "chg_20d": -15.18,
       "pre_chg_20d": 26.1,
-      "post_chg": -18.07,
+      "post_chg": -18.0,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -2480,13 +2567,13 @@
           "strength": 1.0
         }
       ],
-      "price": 51.65,
-      "day_pct": -6.06,
+      "price": 48.5,
+      "day_pct": -6.1,
       "mcap_yi": 38.0,
       "rep_ratio_pct": null,
-      "chg_20d": -15.74,
+      "chg_20d": -21.33,
       "pre_chg_20d": -5.48,
-      "post_chg": -2.2,
+      "post_chg": -8.16,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
@@ -2539,8 +2626,8 @@
         }
       ],
       "price": 67.39,
-      "day_pct": 2.7,
-      "mcap_yi": 2166.6,
+      "day_pct": 2.77,
+      "mcap_yi": 2168.2,
       "rep_ratio_pct": 0.14,
       "chg_20d": -3.76,
       "pre_chg_20d": 1.45,
@@ -2568,10 +2655,10 @@
         }
       ],
       "price": 6.62,
-      "day_pct": -0.15,
-      "mcap_yi": 144.9,
+      "day_pct": 0.0,
+      "mcap_yi": 145.1,
       "rep_ratio_pct": 0.69,
-      "chg_20d": -8.44,
+      "chg_20d": -8.31,
       "pre_chg_20d": -13.24,
       "post_chg": -8.31,
       "overheated": false,
@@ -2597,7 +2684,7 @@
         }
       ],
       "price": 73.71,
-      "day_pct": -1.13,
+      "day_pct": -1.11,
       "mcap_yi": 346.9,
       "rep_ratio_pct": null,
       "chg_20d": -17.83,
@@ -2625,13 +2712,13 @@
           "strength": 1.0
         }
       ],
-      "price": 111.11,
-      "day_pct": -2.9,
-      "mcap_yi": 128.5,
+      "price": 107.8,
+      "day_pct": -2.98,
+      "mcap_yi": 128.4,
       "rep_ratio_pct": null,
-      "chg_20d": -15.95,
+      "chg_20d": -17.74,
       "pre_chg_20d": 0.32,
-      "post_chg": 0.1,
+      "post_chg": -2.88,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
@@ -2654,13 +2741,13 @@
           "strength": 0.5
         }
       ],
-      "price": 8.8,
-      "day_pct": -0.8,
+      "price": 8.72,
+      "day_pct": -0.91,
       "mcap_yi": 54.2,
       "rep_ratio_pct": 0.92,
-      "chg_20d": -4.45,
+      "chg_20d": -7.43,
       "pre_chg_20d": -4.99,
-      "post_chg": -3.4,
+      "post_chg": -4.28,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -2683,13 +2770,13 @@
           "strength": 1.0
         }
       ],
-      "price": 19.3,
-      "day_pct": 1.81,
-      "mcap_yi": 156.1,
+      "price": 19.63,
+      "day_pct": 1.71,
+      "mcap_yi": 156.0,
       "rep_ratio_pct": 0.64,
-      "chg_20d": -2.92,
+      "chg_20d": -2.24,
       "pre_chg_20d": -4.62,
-      "post_chg": -2.97,
+      "post_chg": -1.31,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -2712,42 +2799,13 @@
           "strength": 0.6
         }
       ],
-      "price": 1.15,
+      "price": 1.27,
       "day_pct": 10.43,
       "mcap_yi": 47.6,
       "rep_ratio_pct": 1.26,
-      "chg_20d": 15.0,
+      "chg_20d": 28.28,
       "pre_chg_20d": -12.84,
-      "post_chg": 19.79,
-      "overheated": false,
-      "crowded_warning": false,
-      "crowded_broker_cnt": 0,
-      "score": 20.6
-    },
-    {
-      "code": "300037",
-      "name": "新宙邦",
-      "signal_types": [
-        "大额回购"
-      ],
-      "is_resonance": false,
-      "latest_sig_date": "2026-12-12",
-      "days_ago": 18,
-      "signals": [
-        {
-          "type": "大额回购",
-          "date": "2026-12-12",
-          "detail": "回购 1.00~2.00 亿元，上限价 75 元",
-          "strength": 1.0
-        }
-      ],
-      "price": 47.72,
-      "day_pct": 3.73,
-      "mcap_yi": 373.2,
-      "rep_ratio_pct": 0.27,
-      "chg_20d": -4.16,
-      "pre_chg_20d": -10.23,
-      "post_chg": -2.61,
+      "post_chg": 32.29,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -2770,13 +2828,13 @@
           "strength": 1.0
         }
       ],
-      "price": 14.5,
-      "day_pct": -2.48,
+      "price": 14.18,
+      "day_pct": -2.21,
       "mcap_yi": 28.9,
       "rep_ratio_pct": null,
-      "chg_20d": -21.11,
+      "chg_20d": -21.44,
       "pre_chg_20d": -5.87,
-      "post_chg": -6.21,
+      "post_chg": -8.28,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
@@ -2828,13 +2886,13 @@
           "strength": 1.0
         }
       ],
-      "price": 81.59,
-      "day_pct": -2.32,
-      "mcap_yi": 337.4,
+      "price": 79.77,
+      "day_pct": -2.23,
+      "mcap_yi": 337.7,
       "rep_ratio_pct": null,
-      "chg_20d": -10.02,
+      "chg_20d": -11.2,
       "pre_chg_20d": -0.43,
-      "post_chg": -2.38,
+      "post_chg": -4.56,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
@@ -2857,13 +2915,13 @@
           "strength": 0.5
         }
       ],
-      "price": 6.3,
+      "price": 6.21,
       "day_pct": -1.43,
       "mcap_yi": 51.6,
       "rep_ratio_pct": 0.97,
-      "chg_20d": -1.25,
+      "chg_20d": -5.05,
       "pre_chg_20d": -10.82,
-      "post_chg": -3.23,
+      "post_chg": -4.61,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -2899,8 +2957,8 @@
       "score": 20.0
     },
     {
-      "code": "300802",
-      "name": "矩子科技",
+      "code": "688253",
+      "name": "英诺特",
       "signal_types": [
         "首次覆盖"
       ],
@@ -2911,16 +2969,16 @@
         {
           "type": "首次覆盖",
           "date": "2026-12-30",
-          "detail": "国盛证券·首次覆盖买入：深耕机器视觉，光模块与半导体配套打开成长空间",
+          "detail": "华鑫证券·首次覆盖买入：公司事件点评报告：脑健康生态再落子，神经检测与海外注册打",
           "strength": 1.0
         }
       ],
-      "price": 17.54,
-      "day_pct": -1.6,
-      "mcap_yi": 48.5,
+      "price": 53.4,
+      "day_pct": -1.15,
+      "mcap_yi": 73.7,
       "rep_ratio_pct": null,
-      "chg_20d": -7.24,
-      "pre_chg_20d": -7.24,
+      "chg_20d": -8.8,
+      "pre_chg_20d": -8.8,
       "post_chg": null,
       "overheated": false,
       "crowded_warning": false,
@@ -2986,35 +3044,6 @@
       "score": 20.0
     },
     {
-      "code": "688646",
-      "name": "逸飞激光",
-      "signal_types": [
-        "大额回购"
-      ],
-      "is_resonance": false,
-      "latest_sig_date": "2026-12-05",
-      "days_ago": 25,
-      "signals": [
-        {
-          "type": "大额回购",
-          "date": "2026-12-05",
-          "detail": "回购 1.00~2.00 亿元，上限价 83.45 元",
-          "strength": 1.0
-        }
-      ],
-      "price": 56.09,
-      "day_pct": -5.72,
-      "mcap_yi": 49.8,
-      "rep_ratio_pct": 2.01,
-      "chg_20d": 2.82,
-      "pre_chg_20d": 6.96,
-      "post_chg": -0.18,
-      "overheated": false,
-      "crowded_warning": false,
-      "crowded_broker_cnt": 0,
-      "score": 19.6
-    },
-    {
       "code": "000908",
       "name": "石药景峰",
       "signal_types": [
@@ -3032,8 +3061,8 @@
         }
       ],
       "price": 5.09,
-      "day_pct": -4.32,
-      "mcap_yi": 85.7,
+      "day_pct": -3.93,
+      "mcap_yi": 86.0,
       "rep_ratio_pct": 0.58,
       "chg_20d": 9.23,
       "pre_chg_20d": 13.04,
@@ -3060,13 +3089,13 @@
           "strength": 1.5
         }
       ],
-      "price": 38.27,
+      "price": 37.79,
       "day_pct": -1.25,
       "mcap_yi": 602.3,
       "rep_ratio_pct": 0.25,
-      "chg_20d": -12.71,
+      "chg_20d": -17.18,
       "pre_chg_20d": 7.8,
-      "post_chg": -15.69,
+      "post_chg": -16.74,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -3089,17 +3118,17 @@
           "strength": 0.6
         }
       ],
-      "price": 18.22,
-      "day_pct": -0.82,
-      "mcap_yi": 62.9,
-      "rep_ratio_pct": 0.95,
-      "chg_20d": 4.71,
+      "price": 18.01,
+      "day_pct": -1.15,
+      "mcap_yi": 62.7,
+      "rep_ratio_pct": 0.96,
+      "chg_20d": 4.77,
       "pre_chg_20d": -6.7,
-      "post_chg": 1.11,
+      "post_chg": -0.06,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 19.2
+      "score": 19.3
     },
     {
       "code": "002534",
@@ -3119,8 +3148,8 @@
         }
       ],
       "price": 12.85,
-      "day_pct": -1.87,
-      "mcap_yi": 105.4,
+      "day_pct": -1.79,
+      "mcap_yi": 105.5,
       "rep_ratio_pct": 0.95,
       "chg_20d": -1.76,
       "pre_chg_20d": 0.08,
@@ -3148,8 +3177,8 @@
         }
       ],
       "price": 55.33,
-      "day_pct": 1.55,
-      "mcap_yi": 10174.7,
+      "day_pct": 1.61,
+      "mcap_yi": 10180.1,
       "rep_ratio_pct": null,
       "chg_20d": -1.55,
       "pre_chg_20d": -1.25,
@@ -3177,8 +3206,8 @@
         }
       ],
       "price": 8.6,
-      "day_pct": -1.4,
-      "mcap_yi": 151.6,
+      "day_pct": -1.28,
+      "mcap_yi": 151.8,
       "rep_ratio_pct": null,
       "chg_20d": -3.37,
       "pre_chg_20d": -3.69,
@@ -3209,41 +3238,12 @@
       "day_pct": 0.0,
       "mcap_yi": 51.7,
       "rep_ratio_pct": null,
-      "chg_20d": -6.08,
+      "chg_20d": -5.14,
       "pre_chg_20d": -3.29,
       "post_chg": -2.72,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 19.0
-    },
-    {
-      "code": "301439",
-      "name": "泓淋电力",
-      "signal_types": [
-        "大额回购"
-      ],
-      "is_resonance": false,
-      "latest_sig_date": "2026-12-15",
-      "days_ago": 15,
-      "signals": [
-        {
-          "type": "大额回购",
-          "date": "2026-12-15",
-          "detail": "回购 0.50~1.00 亿元，上限价 18.18 元",
-          "strength": 0.5
-        }
-      ],
-      "price": 12.19,
-      "day_pct": -1.97,
-      "mcap_yi": 46.5,
-      "rep_ratio_pct": 1.08,
-      "chg_20d": 1.16,
-      "pre_chg_20d": 2.37,
-      "post_chg": -3.64,
-      "overheated": false,
-      "crowded_warning": false,
-      "crowded_broker_cnt": 0,
       "score": 19.0
     },
     {
@@ -3263,13 +3263,13 @@
           "strength": 1.0
         }
       ],
-      "price": 12.08,
-      "day_pct": 1.41,
-      "mcap_yi": 297.1,
+      "price": 12.24,
+      "day_pct": 1.32,
+      "mcap_yi": 296.8,
       "rep_ratio_pct": 0.34,
-      "chg_20d": -4.51,
+      "chg_20d": -3.01,
       "pre_chg_20d": -7.05,
-      "post_chg": -4.81,
+      "post_chg": -3.55,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -3292,13 +3292,13 @@
           "strength": 0.5
         }
       ],
-      "price": 11.16,
-      "day_pct": -0.54,
-      "mcap_yi": 155.9,
+      "price": 11.09,
+      "day_pct": -0.63,
+      "mcap_yi": 155.8,
       "rep_ratio_pct": 0.32,
-      "chg_20d": -1.67,
+      "chg_20d": -1.68,
       "pre_chg_20d": -6.63,
-      "post_chg": -2.96,
+      "post_chg": -3.57,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -3321,13 +3321,13 @@
           "strength": 1.0
         }
       ],
-      "price": 11.91,
+      "price": 12.63,
       "day_pct": 6.05,
       "mcap_yi": 47.0,
       "rep_ratio_pct": 2.13,
-      "chg_20d": 9.87,
+      "chg_20d": 12.97,
       "pre_chg_20d": -9.06,
-      "post_chg": 6.62,
+      "post_chg": 13.07,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -3351,8 +3351,8 @@
         }
       ],
       "price": 14.01,
-      "day_pct": -1.14,
-      "mcap_yi": 127.2,
+      "day_pct": -1.21,
+      "mcap_yi": 127.1,
       "rep_ratio_pct": 0.79,
       "chg_20d": -6.6,
       "pre_chg_20d": -5.0,
@@ -3361,35 +3361,6 @@
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
       "score": 18.2
-    },
-    {
-      "code": "605055",
-      "name": "迎丰股份",
-      "signal_types": [
-        "大额回购"
-      ],
-      "is_resonance": false,
-      "latest_sig_date": "2026-12-02",
-      "days_ago": 28,
-      "signals": [
-        {
-          "type": "大额回购",
-          "date": "2026-12-02",
-          "detail": "回购 0.60~1.20 亿元，上限价 11 元",
-          "strength": 0.6
-        }
-      ],
-      "price": 7.1,
-      "day_pct": -4.23,
-      "mcap_yi": 29.9,
-      "rep_ratio_pct": 2.01,
-      "chg_20d": 5.81,
-      "pre_chg_20d": -6.09,
-      "post_chg": 2.01,
-      "overheated": false,
-      "crowded_warning": false,
-      "crowded_broker_cnt": 0,
-      "score": 18.1
     },
     {
       "code": "603175",
@@ -3408,17 +3379,46 @@
           "strength": 1.0
         }
       ],
-      "price": 87.88,
-      "day_pct": 2.95,
-      "mcap_yi": 395.4,
+      "price": 89.84,
+      "day_pct": 2.23,
+      "mcap_yi": 392.6,
       "rep_ratio_pct": null,
-      "chg_20d": -16.94,
+      "chg_20d": -15.64,
       "pre_chg_20d": 21.44,
-      "post_chg": -10.22,
+      "post_chg": -8.21,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
       "score": 18.0
+    },
+    {
+      "code": "600782",
+      "name": "新钢股份",
+      "signal_types": [
+        "大额回购"
+      ],
+      "is_resonance": false,
+      "latest_sig_date": "2026-12-10",
+      "days_ago": 20,
+      "signals": [
+        {
+          "type": "大额回购",
+          "date": "2026-12-10",
+          "detail": "回购 1.00~2.00 亿元",
+          "strength": 1.0
+        }
+      ],
+      "price": 2.43,
+      "day_pct": 0.83,
+      "mcap_yi": 77.0,
+      "rep_ratio_pct": 1.3,
+      "chg_20d": 0.83,
+      "pre_chg_20d": -2.77,
+      "post_chg": -0.41,
+      "overheated": false,
+      "crowded_warning": false,
+      "crowded_broker_cnt": 0,
+      "score": 17.8
     },
     {
       "code": "300590",
@@ -3466,13 +3466,13 @@
           "strength": 0.5
         }
       ],
-      "price": 19.15,
-      "day_pct": -0.73,
-      "mcap_yi": 604.5,
+      "price": 19.02,
+      "day_pct": -0.68,
+      "mcap_yi": 604.8,
       "rep_ratio_pct": 0.08,
-      "chg_20d": 8.31,
+      "chg_20d": 3.71,
       "pre_chg_20d": 13.84,
-      "post_chg": 6.45,
+      "post_chg": 5.73,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -3524,13 +3524,13 @@
           "strength": 1.0
         }
       ],
-      "price": 31.97,
-      "day_pct": 1.19,
-      "mcap_yi": 236.0,
+      "price": 32.33,
+      "day_pct": 1.13,
+      "mcap_yi": 235.8,
       "rep_ratio_pct": null,
-      "chg_20d": -3.56,
+      "chg_20d": -2.59,
       "pre_chg_20d": 9.0,
-      "post_chg": -2.53,
+      "post_chg": -1.43,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
@@ -3566,35 +3566,6 @@
       "score": 16.9
     },
     {
-      "code": "600499",
-      "name": "科达制造",
-      "signal_types": [
-        "大额回购"
-      ],
-      "is_resonance": false,
-      "latest_sig_date": "2026-12-05",
-      "days_ago": 25,
-      "signals": [
-        {
-          "type": "大额回购",
-          "date": "2026-12-05",
-          "detail": "回购 0.50~1.00 亿元，上限价 16 元",
-          "strength": 0.5
-        }
-      ],
-      "price": 12.64,
-      "day_pct": 2.14,
-      "mcap_yi": 247.6,
-      "rep_ratio_pct": 0.2,
-      "chg_20d": -0.63,
-      "pre_chg_20d": 7.89,
-      "post_chg": 1.77,
-      "overheated": false,
-      "crowded_warning": false,
-      "crowded_broker_cnt": 0,
-      "score": 16.7
-    },
-    {
       "code": "002241",
       "name": "歌尔股份",
       "signal_types": [
@@ -3611,13 +3582,13 @@
           "strength": 1.0
         }
       ],
-      "price": 21.58,
-      "day_pct": -1.9,
-      "mcap_yi": 755.6,
+      "price": 21.16,
+      "day_pct": -1.95,
+      "mcap_yi": 755.3,
       "rep_ratio_pct": null,
-      "chg_20d": -9.1,
+      "chg_20d": -3.38,
       "pre_chg_20d": 4.31,
-      "post_chg": -5.68,
+      "post_chg": -7.52,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
@@ -3640,42 +3611,13 @@
           "strength": 1.0
         }
       ],
-      "price": 74.67,
-      "day_pct": -2.46,
-      "mcap_yi": 344.5,
+      "price": 72.93,
+      "day_pct": -2.33,
+      "mcap_yi": 345.0,
       "rep_ratio_pct": null,
-      "chg_20d": -21.97,
+      "chg_20d": -26.62,
       "pre_chg_20d": 6.49,
-      "post_chg": -10.42,
-      "overheated": false,
-      "crowded_warning": false,
-      "crowded_broker_cnt": 0,
-      "score": 16.5
-    },
-    {
-      "code": "002379",
-      "name": "宏桥控股",
-      "signal_types": [
-        "首次覆盖"
-      ],
-      "is_resonance": false,
-      "latest_sig_date": "2026-12-15",
-      "days_ago": 15,
-      "signals": [
-        {
-          "type": "首次覆盖",
-          "date": "2026-12-15",
-          "detail": "国盛证券·首次覆盖买入：铝业龙头焕新启航，全产业链一体化与绿电转型驱动价值重估",
-          "strength": 1.0
-        }
-      ],
-      "price": 11.62,
-      "day_pct": 1.72,
-      "mcap_yi": 1540.3,
-      "rep_ratio_pct": null,
-      "chg_20d": -12.76,
-      "pre_chg_20d": -5.9,
-      "post_chg": -6.97,
+      "post_chg": -12.51,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -3699,8 +3641,8 @@
         }
       ],
       "price": 72.69,
-      "day_pct": -2.85,
-      "mcap_yi": 72.3,
+      "day_pct": -2.71,
+      "mcap_yi": 72.4,
       "rep_ratio_pct": null,
       "chg_20d": -17.18,
       "pre_chg_20d": 5.93,
@@ -3727,13 +3669,13 @@
           "strength": 0.7
         }
       ],
-      "price": 4.76,
+      "price": 4.72,
       "day_pct": -0.84,
       "mcap_yi": 157.0,
       "rep_ratio_pct": 0.45,
-      "chg_20d": -6.48,
+      "chg_20d": -7.63,
       "pre_chg_20d": -4.68,
-      "post_chg": -6.48,
+      "post_chg": -7.27,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -3756,13 +3698,13 @@
           "strength": 1.0
         }
       ],
-      "price": 3.74,
+      "price": 3.78,
       "day_pct": 1.07,
       "mcap_yi": 260.4,
       "rep_ratio_pct": null,
-      "chg_20d": -4.59,
+      "chg_20d": -2.83,
       "pre_chg_20d": -0.26,
-      "post_chg": -3.36,
+      "post_chg": -2.33,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
@@ -3785,13 +3727,13 @@
           "strength": 1.0
         }
       ],
-      "price": 35.98,
-      "day_pct": -1.88,
-      "mcap_yi": 24424.7,
+      "price": 35.95,
+      "day_pct": -1.96,
+      "mcap_yi": 24404.3,
       "rep_ratio_pct": null,
-      "chg_20d": -8.8,
+      "chg_20d": -8.87,
       "pre_chg_20d": 5.32,
-      "post_chg": -5.32,
+      "post_chg": -5.39,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
@@ -3815,8 +3757,8 @@
         }
       ],
       "price": 198.64,
-      "day_pct": 1.68,
-      "mcap_yi": 1035.6,
+      "day_pct": 1.52,
+      "mcap_yi": 1034.0,
       "rep_ratio_pct": null,
       "chg_20d": -11.46,
       "pre_chg_20d": 9.46,
@@ -3825,6 +3767,35 @@
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
       "score": 16.0
+    },
+    {
+      "code": "603092",
+      "name": "德力佳",
+      "signal_types": [
+        "大额回购"
+      ],
+      "is_resonance": false,
+      "latest_sig_date": "2026-12-01",
+      "days_ago": 29,
+      "signals": [
+        {
+          "type": "大额回购",
+          "date": "2026-12-01",
+          "detail": "回购 0.50~1.00 亿元，上限价 55.42 元",
+          "strength": 0.5
+        }
+      ],
+      "price": 33.02,
+      "day_pct": -2.37,
+      "mcap_yi": 132.1,
+      "rep_ratio_pct": 0.38,
+      "chg_20d": -3.22,
+      "pre_chg_20d": -11.2,
+      "post_chg": -2.28,
+      "overheated": false,
+      "crowded_warning": false,
+      "crowded_broker_cnt": 0,
+      "score": 15.8
     },
     {
       "code": "301263",
@@ -3843,17 +3814,46 @@
           "strength": 0.5
         }
       ],
-      "price": 16.12,
-      "day_pct": -1.99,
-      "mcap_yi": 80.7,
+      "price": 15.76,
+      "day_pct": -2.23,
+      "mcap_yi": 80.5,
       "rep_ratio_pct": 0.62,
-      "chg_20d": 2.54,
+      "chg_20d": 0.25,
       "pre_chg_20d": -9.84,
-      "post_chg": -0.86,
+      "post_chg": -3.08,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
       "score": 15.7
+    },
+    {
+      "code": "688333",
+      "name": "铂力特",
+      "signal_types": [
+        "首次覆盖"
+      ],
+      "is_resonance": false,
+      "latest_sig_date": "2026-12-21",
+      "days_ago": 9,
+      "signals": [
+        {
+          "type": "首次覆盖",
+          "date": "2026-12-21",
+          "detail": "西南证券·评级调高买入：金属增材制造龙头，下游领域持续拓展",
+          "strength": 1.5
+        }
+      ],
+      "price": 62.99,
+      "day_pct": -3.67,
+      "mcap_yi": 173.1,
+      "rep_ratio_pct": null,
+      "chg_20d": -5.53,
+      "pre_chg_20d": 6.09,
+      "post_chg": 0.78,
+      "overheated": false,
+      "crowded_warning": false,
+      "crowded_broker_cnt": 1,
+      "score": 15.5
     },
     {
       "code": "688411",
@@ -3872,13 +3872,13 @@
           "strength": 1.0
         }
       ],
-      "price": 125.53,
-      "day_pct": -1.79,
-      "mcap_yi": 224.9,
+      "price": 123.5,
+      "day_pct": -1.62,
+      "mcap_yi": 225.3,
       "rep_ratio_pct": null,
-      "chg_20d": -18.57,
+      "chg_20d": -21.84,
       "pre_chg_20d": -13.09,
-      "post_chg": -12.94,
+      "post_chg": -14.34,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -3901,13 +3901,13 @@
           "strength": 0.5
         }
       ],
-      "price": 23.31,
+      "price": 21.17,
       "day_pct": -9.18,
       "mcap_yi": 36.3,
       "rep_ratio_pct": 1.38,
-      "chg_20d": 18.09,
+      "chg_20d": 3.17,
       "pre_chg_20d": -35.32,
-      "post_chg": 21.41,
+      "post_chg": 10.26,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -3930,13 +3930,13 @@
           "strength": 1.0
         }
       ],
-      "price": 28.88,
-      "day_pct": -1.59,
-      "mcap_yi": 58.8,
+      "price": 28.55,
+      "day_pct": -1.14,
+      "mcap_yi": 59.0,
       "rep_ratio_pct": null,
-      "chg_20d": -7.91,
+      "chg_20d": -8.7,
       "pre_chg_20d": 2.74,
-      "post_chg": -4.59,
+      "post_chg": -5.68,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
@@ -3959,13 +3959,13 @@
           "strength": 0.5
         }
       ],
-      "price": 45.18,
-      "day_pct": -1.39,
-      "mcap_yi": 224.8,
+      "price": 44.63,
+      "day_pct": -1.22,
+      "mcap_yi": 225.2,
       "rep_ratio_pct": 0.22,
-      "chg_20d": 27.7,
+      "chg_20d": 27.51,
       "pre_chg_20d": 20.67,
-      "post_chg": 8.89,
+      "post_chg": 7.57,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -3988,17 +3988,17 @@
           "strength": 0.6
         }
       ],
-      "price": 114.18,
-      "day_pct": -2.78,
-      "mcap_yi": 96.0,
-      "rep_ratio_pct": 0.62,
-      "chg_20d": 12.32,
+      "price": 110.87,
+      "day_pct": -2.9,
+      "mcap_yi": 95.9,
+      "rep_ratio_pct": 0.63,
+      "chg_20d": 8.91,
       "pre_chg_20d": 4.66,
-      "post_chg": 6.28,
+      "post_chg": 3.2,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 14.7
+      "score": 14.8
     },
     {
       "code": "301525",
@@ -4017,13 +4017,13 @@
           "strength": 1.0
         }
       ],
-      "price": 42.42,
-      "day_pct": -3.25,
+      "price": 41.05,
+      "day_pct": -3.23,
       "mcap_yi": 54.2,
       "rep_ratio_pct": null,
-      "chg_20d": -3.66,
+      "chg_20d": -6.79,
       "pre_chg_20d": 27.34,
-      "post_chg": -7.78,
+      "post_chg": -10.76,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -4046,13 +4046,13 @@
           "strength": 1.0
         }
       ],
-      "price": 12.89,
+      "price": 12.62,
       "day_pct": -2.09,
       "mcap_yi": 49.0,
       "rep_ratio_pct": null,
-      "chg_20d": -6.32,
+      "chg_20d": -9.86,
       "pre_chg_20d": 6.86,
-      "post_chg": -5.77,
+      "post_chg": -7.75,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -4075,13 +4075,13 @@
           "strength": 2.2506
         }
       ],
-      "price": 446.16,
-      "day_pct": -4.26,
-      "mcap_yi": 245.4,
+      "price": 447.0,
+      "day_pct": -4.08,
+      "mcap_yi": 245.8,
       "rep_ratio_pct": null,
-      "chg_20d": -3.22,
+      "chg_20d": -3.04,
       "pre_chg_20d": null,
-      "post_chg": -0.85,
+      "post_chg": -0.67,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -4105,7 +4105,7 @@
         }
       ],
       "price": 35.16,
-      "day_pct": 3.04,
+      "day_pct": 3.19,
       "mcap_yi": 44.0,
       "rep_ratio_pct": 1.14,
       "chg_20d": 27.39,
@@ -4115,6 +4115,35 @@
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
       "score": 13.8
+    },
+    {
+      "code": "688061",
+      "name": "灿瑞科技",
+      "signal_types": [
+        "首次覆盖"
+      ],
+      "is_resonance": false,
+      "latest_sig_date": "2026-12-17",
+      "days_ago": 13,
+      "signals": [
+        {
+          "type": "首次覆盖",
+          "date": "2026-12-17",
+          "detail": "国盛证券·首次覆盖买入：磁传感业务持续成长，机器人与光电封装拓展发展空间",
+          "strength": 1.0
+        }
+      ],
+      "price": 35.92,
+      "day_pct": -6.48,
+      "mcap_yi": 41.3,
+      "rep_ratio_pct": null,
+      "chg_20d": -4.57,
+      "pre_chg_20d": 13.97,
+      "post_chg": -13.03,
+      "overheated": false,
+      "crowded_warning": false,
+      "crowded_broker_cnt": 0,
+      "score": 13.5
     },
     {
       "code": "002683",
@@ -4133,13 +4162,13 @@
           "strength": 1.0
         }
       ],
-      "price": 28.53,
-      "day_pct": -1.79,
-      "mcap_yi": 212.9,
+      "price": 28.05,
+      "day_pct": -1.68,
+      "mcap_yi": 213.2,
       "rep_ratio_pct": 0.47,
-      "chg_20d": 5.55,
+      "chg_20d": 2.11,
       "pre_chg_20d": -18.72,
-      "post_chg": 3.18,
+      "post_chg": 1.45,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -4163,8 +4192,8 @@
         }
       ],
       "price": 11.01,
-      "day_pct": 2.18,
-      "mcap_yi": 462.6,
+      "day_pct": 2.0,
+      "mcap_yi": 461.7,
       "rep_ratio_pct": null,
       "chg_20d": -3.51,
       "pre_chg_20d": -3.61,
@@ -4191,13 +4220,13 @@
           "strength": 1.0
         }
       ],
-      "price": 247.01,
-      "day_pct": -1.86,
+      "price": 247.03,
+      "day_pct": -1.85,
       "mcap_yi": 251.6,
       "rep_ratio_pct": null,
-      "chg_20d": -15.93,
+      "chg_20d": -15.92,
       "pre_chg_20d": -2.44,
-      "post_chg": -9.42,
+      "post_chg": -9.41,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -4221,7 +4250,7 @@
         }
       ],
       "price": 195.47,
-      "day_pct": -1.17,
+      "day_pct": -1.16,
       "mcap_yi": 168.1,
       "rep_ratio_pct": null,
       "chg_20d": -15.27,
@@ -4249,13 +4278,13 @@
           "strength": 1.0
         }
       ],
-      "price": 36.18,
-      "day_pct": -2.18,
-      "mcap_yi": 85.7,
+      "price": 35.55,
+      "day_pct": -1.74,
+      "mcap_yi": 86.0,
       "rep_ratio_pct": null,
-      "chg_20d": -17.49,
+      "chg_20d": -23.6,
       "pre_chg_20d": -13.65,
-      "post_chg": -13.24,
+      "post_chg": -14.75,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -4278,17 +4307,104 @@
           "strength": 0.5208
         }
       ],
-      "price": 11.68,
+      "price": 11.02,
       "day_pct": -5.65,
       "mcap_yi": 39.3,
       "rep_ratio_pct": 1.32,
-      "chg_20d": 10.92,
+      "chg_20d": 3.96,
       "pre_chg_20d": -7.35,
-      "post_chg": 8.25,
+      "post_chg": 2.13,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
       "score": 12.9
+    },
+    {
+      "code": "300037",
+      "name": "新宙邦",
+      "signal_types": [
+        "大额回购"
+      ],
+      "is_resonance": false,
+      "latest_sig_date": "2026-12-12",
+      "days_ago": 18,
+      "signals": [
+        {
+          "type": "大额回购",
+          "date": "2026-12-12",
+          "detail": "回购 1.00~2.00 亿元，上限价 75 元",
+          "strength": 1.0
+        }
+      ],
+      "price": 49.54,
+      "day_pct": 3.81,
+      "mcap_yi": 373.5,
+      "rep_ratio_pct": 0.27,
+      "chg_20d": 1.81,
+      "pre_chg_20d": -10.23,
+      "post_chg": 1.1,
+      "overheated": false,
+      "crowded_warning": false,
+      "crowded_broker_cnt": 0,
+      "score": 12.6
+    },
+    {
+      "code": "002152",
+      "name": "广电运通",
+      "signal_types": [
+        "首次覆盖"
+      ],
+      "is_resonance": false,
+      "latest_sig_date": "2026-12-15",
+      "days_ago": 15,
+      "signals": [
+        {
+          "type": "首次覆盖",
+          "date": "2026-12-15",
+          "detail": "华安证券·首次覆盖买入：金融IT企业稳步转型",
+          "strength": 1.0
+        }
+      ],
+      "price": 8.9,
+      "day_pct": -0.67,
+      "mcap_yi": 221.0,
+      "rep_ratio_pct": null,
+      "chg_20d": -1.55,
+      "pre_chg_20d": 4.53,
+      "post_chg": 2.53,
+      "overheated": false,
+      "crowded_warning": false,
+      "crowded_broker_cnt": 0,
+      "score": 12.5
+    },
+    {
+      "code": "002379",
+      "name": "宏桥控股",
+      "signal_types": [
+        "首次覆盖"
+      ],
+      "is_resonance": false,
+      "latest_sig_date": "2026-12-15",
+      "days_ago": 15,
+      "signals": [
+        {
+          "type": "首次覆盖",
+          "date": "2026-12-15",
+          "detail": "国盛证券·首次覆盖买入：铝业龙头焕新启航，全产业链一体化与绿电转型驱动价值重估",
+          "strength": 1.0
+        }
+      ],
+      "price": 11.8,
+      "day_pct": 1.55,
+      "mcap_yi": 1537.7,
+      "rep_ratio_pct": null,
+      "chg_20d": -8.81,
+      "pre_chg_20d": -5.9,
+      "post_chg": -5.52,
+      "overheated": false,
+      "crowded_warning": false,
+      "crowded_broker_cnt": 0,
+      "score": 12.5
     },
     {
       "code": "002602",
@@ -4307,13 +4423,13 @@
           "strength": 1.0
         }
       ],
-      "price": 10.35,
-      "day_pct": 0.19,
-      "mcap_yi": 764.3,
+      "price": 10.38,
+      "day_pct": 0.29,
+      "mcap_yi": 765.1,
       "rep_ratio_pct": null,
-      "chg_20d": -5.05,
+      "chg_20d": -4.33,
       "pre_chg_20d": -0.09,
-      "post_chg": -5.91,
+      "post_chg": -5.64,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -4336,13 +4452,13 @@
           "strength": 1.0
         }
       ],
-      "price": 217.48,
+      "price": 218.5,
       "day_pct": 0.47,
       "mcap_yi": 499.0,
       "rep_ratio_pct": null,
-      "chg_20d": -8.43,
+      "chg_20d": -9.0,
       "pre_chg_20d": 11.42,
-      "post_chg": -9.7,
+      "post_chg": -9.28,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -4365,17 +4481,46 @@
           "strength": 1.0
         }
       ],
-      "price": 25.26,
-      "day_pct": -3.92,
+      "price": 24.29,
+      "day_pct": -3.84,
       "mcap_yi": 24.7,
       "rep_ratio_pct": null,
-      "chg_20d": -0.55,
+      "chg_20d": -9.03,
       "pre_chg_20d": 4.44,
-      "post_chg": -4.03,
+      "post_chg": -7.71,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
       "score": 12.5
+    },
+    {
+      "code": "300320",
+      "name": "海达股份",
+      "signal_types": [
+        "首次覆盖"
+      ],
+      "is_resonance": false,
+      "latest_sig_date": "2026-12-30",
+      "days_ago": 0,
+      "signals": [
+        {
+          "type": "首次覆盖",
+          "date": "2026-12-30",
+          "detail": "华鑫证券·首次覆盖买入：公司动态研究报告：橡胶密封主业稳步增长，布局机器人电子皮",
+          "strength": 1.0
+        }
+      ],
+      "price": 9.73,
+      "day_pct": -4.04,
+      "mcap_yi": 58.5,
+      "rep_ratio_pct": null,
+      "chg_20d": 20.27,
+      "pre_chg_20d": 20.27,
+      "post_chg": null,
+      "overheated": false,
+      "crowded_warning": false,
+      "crowded_broker_cnt": 1,
+      "score": 12.0
     },
     {
       "code": "600012",
@@ -4394,12 +4539,70 @@
           "strength": 1.0
         }
       ],
-      "price": 18.43,
-      "day_pct": 1.63,
-      "mcap_yi": 320.0,
+      "price": 18.74,
+      "day_pct": 1.68,
+      "mcap_yi": 320.2,
       "rep_ratio_pct": null,
-      "chg_20d": 4.07,
-      "pre_chg_20d": 4.07,
+      "chg_20d": 7.09,
+      "pre_chg_20d": 7.09,
+      "post_chg": null,
+      "overheated": false,
+      "crowded_warning": false,
+      "crowded_broker_cnt": 1,
+      "score": 12.0
+    },
+    {
+      "code": "688114",
+      "name": "华大智造",
+      "signal_types": [
+        "首次覆盖"
+      ],
+      "is_resonance": false,
+      "latest_sig_date": "2026-12-30",
+      "days_ago": 0,
+      "signals": [
+        {
+          "type": "首次覆盖",
+          "date": "2026-12-30",
+          "detail": "华鑫证券·首次覆盖买入：公司事件点评报告：测序仪AI Ready首发，打开AI原",
+          "strength": 1.0
+        }
+      ],
+      "price": 56.35,
+      "day_pct": -3.06,
+      "mcap_yi": 234.7,
+      "rep_ratio_pct": null,
+      "chg_20d": 9.35,
+      "pre_chg_20d": 9.35,
+      "post_chg": null,
+      "overheated": false,
+      "crowded_warning": false,
+      "crowded_broker_cnt": 2,
+      "score": 12.0
+    },
+    {
+      "code": "688218",
+      "name": "江苏北人",
+      "signal_types": [
+        "首次覆盖"
+      ],
+      "is_resonance": false,
+      "latest_sig_date": "2026-12-30",
+      "days_ago": 0,
+      "signals": [
+        {
+          "type": "首次覆盖",
+          "date": "2026-12-30",
+          "detail": "开源证券·首次覆盖买入：公司首次覆盖报告：焊装出海守正，具身智能出奇",
+          "strength": 1.0
+        }
+      ],
+      "price": 31.5,
+      "day_pct": -2.99,
+      "mcap_yi": 36.7,
+      "rep_ratio_pct": null,
+      "chg_20d": 2.37,
+      "pre_chg_20d": 2.37,
       "post_chg": null,
       "overheated": false,
       "crowded_warning": false,
@@ -4424,8 +4627,8 @@
         }
       ],
       "price": 41.79,
-      "day_pct": 3.49,
-      "mcap_yi": 688.0,
+      "day_pct": 3.85,
+      "mcap_yi": 690.4,
       "rep_ratio_pct": null,
       "chg_20d": -6.09,
       "pre_chg_20d": 7.65,
@@ -4452,13 +4655,13 @@
           "strength": 1.0
         }
       ],
-      "price": 5.31,
-      "day_pct": 0.56,
-      "mcap_yi": 276.1,
+      "price": 5.33,
+      "day_pct": 0.38,
+      "mcap_yi": 275.6,
       "rep_ratio_pct": 0.36,
-      "chg_20d": 6.2,
+      "chg_20d": 7.24,
       "pre_chg_20d": 0.4,
-      "post_chg": 4.94,
+      "post_chg": 5.34,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -4481,13 +4684,13 @@
           "strength": 1.0
         }
       ],
-      "price": 17.45,
-      "day_pct": -1.49,
-      "mcap_yi": 76.1,
+      "price": 17.17,
+      "day_pct": -1.6,
+      "mcap_yi": 76.0,
       "rep_ratio_pct": null,
-      "chg_20d": 11.43,
+      "chg_20d": 8.06,
       "pre_chg_20d": 11.43,
-      "post_chg": null,
+      "post_chg": -1.55,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
@@ -4511,7 +4714,7 @@
         }
       ],
       "price": 15.16,
-      "day_pct": -1.98,
+      "day_pct": -2.04,
       "mcap_yi": 29.9,
       "rep_ratio_pct": null,
       "chg_20d": 2.99,
@@ -4539,13 +4742,13 @@
           "strength": 1.0
         }
       ],
-      "price": 41.47,
-      "day_pct": -0.43,
-      "mcap_yi": 166.7,
+      "price": 41.09,
+      "day_pct": -0.92,
+      "mcap_yi": 165.9,
       "rep_ratio_pct": null,
-      "chg_20d": 9.54,
+      "chg_20d": 4.4,
       "pre_chg_20d": 9.54,
-      "post_chg": null,
+      "post_chg": -1.44,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
@@ -4574,13 +4777,13 @@
           "strength": 1.0
         }
       ],
-      "price": 18.3,
-      "day_pct": 0.82,
-      "mcap_yi": 378.9,
+      "price": 18.49,
+      "day_pct": 1.04,
+      "mcap_yi": 379.7,
       "rep_ratio_pct": null,
-      "chg_20d": 11.18,
+      "chg_20d": 14.7,
       "pre_chg_20d": 11.5,
-      "post_chg": -0.44,
+      "post_chg": 0.6,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
@@ -4632,13 +4835,13 @@
           "strength": 1.0
         }
       ],
-      "price": 609.1,
-      "day_pct": -2.66,
-      "mcap_yi": 900.9,
+      "price": 592.01,
+      "day_pct": -2.81,
+      "mcap_yi": 899.5,
       "rep_ratio_pct": null,
-      "chg_20d": -21.69,
+      "chg_20d": -25.91,
       "pre_chg_20d": -3.66,
-      "post_chg": -24.62,
+      "post_chg": -26.73,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -4661,13 +4864,13 @@
           "strength": 1.0
         }
       ],
-      "price": 5.83,
-      "day_pct": 2.74,
-      "mcap_yi": 7230.8,
+      "price": 6.0,
+      "day_pct": 2.92,
+      "mcap_yi": 7242.9,
       "rep_ratio_pct": null,
-      "chg_20d": 1.22,
+      "chg_20d": 3.27,
       "pre_chg_20d": 1.39,
-      "post_chg": -0.17,
+      "post_chg": 2.74,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
@@ -4690,13 +4893,13 @@
           "strength": 1.0
         }
       ],
-      "price": 50.41,
-      "day_pct": -2.3,
-      "mcap_yi": 78.9,
+      "price": 49.18,
+      "day_pct": -2.44,
+      "mcap_yi": 78.8,
       "rep_ratio_pct": null,
-      "chg_20d": -16.8,
+      "chg_20d": -19.64,
       "pre_chg_20d": -4.08,
-      "post_chg": -18.68,
+      "post_chg": -20.66,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -4720,8 +4923,8 @@
         }
       ],
       "price": 11.58,
-      "day_pct": -3.45,
-      "mcap_yi": 142.2,
+      "day_pct": -3.54,
+      "mcap_yi": 142.1,
       "rep_ratio_pct": 0.35,
       "chg_20d": 15.57,
       "pre_chg_20d": -17.78,
@@ -4749,8 +4952,8 @@
         }
       ],
       "price": 54.7,
-      "day_pct": -3.22,
-      "mcap_yi": 56.4,
+      "day_pct": -3.02,
+      "mcap_yi": 56.5,
       "rep_ratio_pct": null,
       "chg_20d": -4.34,
       "pre_chg_20d": -11.07,
@@ -4777,13 +4980,13 @@
           "strength": 1.5
         }
       ],
-      "price": 14.93,
+      "price": 14.45,
       "day_pct": -3.22,
       "mcap_yi": 178.8,
       "rep_ratio_pct": null,
-      "chg_20d": -18.86,
+      "chg_20d": -23.18,
       "pre_chg_20d": 25.68,
-      "post_chg": -17.88,
+      "post_chg": -20.52,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -4806,17 +5009,46 @@
           "strength": 1.0
         }
       ],
-      "price": 92.7,
-      "day_pct": 1.39,
-      "mcap_yi": 184.8,
+      "price": 94.08,
+      "day_pct": 1.49,
+      "mcap_yi": 185.0,
       "rep_ratio_pct": null,
-      "chg_20d": 3.03,
+      "chg_20d": 3.2,
       "pre_chg_20d": 21.4,
-      "post_chg": -3.44,
+      "post_chg": -2.0,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
       "score": 9.0
+    },
+    {
+      "code": "600499",
+      "name": "科达制造",
+      "signal_types": [
+        "大额回购"
+      ],
+      "is_resonance": false,
+      "latest_sig_date": "2026-12-05",
+      "days_ago": 25,
+      "signals": [
+        {
+          "type": "大额回购",
+          "date": "2026-12-05",
+          "detail": "回购 0.50~1.00 亿元，上限价 16 元",
+          "strength": 0.5
+        }
+      ],
+      "price": 12.91,
+      "day_pct": 2.14,
+      "mcap_yi": 247.6,
+      "rep_ratio_pct": 0.2,
+      "chg_20d": 3.28,
+      "pre_chg_20d": 7.89,
+      "post_chg": 3.95,
+      "overheated": false,
+      "crowded_warning": false,
+      "crowded_broker_cnt": 0,
+      "score": 8.7
     },
     {
       "code": "600995",
@@ -4836,8 +5068,8 @@
         }
       ],
       "price": 11.52,
-      "day_pct": 1.56,
-      "mcap_yi": 373.9,
+      "day_pct": 1.48,
+      "mcap_yi": 373.6,
       "rep_ratio_pct": 0.27,
       "chg_20d": 3.04,
       "pre_chg_20d": -2.19,
@@ -4894,8 +5126,8 @@
         }
       ],
       "price": 26.58,
-      "day_pct": -0.6,
-      "mcap_yi": 358.8,
+      "day_pct": -0.68,
+      "mcap_yi": 358.6,
       "rep_ratio_pct": null,
       "chg_20d": -9.87,
       "pre_chg_20d": 9.74,
@@ -4935,35 +5167,6 @@
       "score": 8.0
     },
     {
-      "code": "603092",
-      "name": "德力佳",
-      "signal_types": [
-        "大额回购"
-      ],
-      "is_resonance": false,
-      "latest_sig_date": "2026-12-01",
-      "days_ago": 29,
-      "signals": [
-        {
-          "type": "大额回购",
-          "date": "2026-12-01",
-          "detail": "回购 0.50~1.00 亿元，上限价 55.42 元",
-          "strength": 0.5
-        }
-      ],
-      "price": 33.82,
-      "day_pct": -2.4,
-      "mcap_yi": 132.0,
-      "rep_ratio_pct": 0.38,
-      "chg_20d": 0.33,
-      "pre_chg_20d": -11.2,
-      "post_chg": 0.09,
-      "overheated": false,
-      "crowded_warning": false,
-      "crowded_broker_cnt": 0,
-      "score": 7.8
-    },
-    {
       "code": "603129",
       "name": "春风动力",
       "signal_types": [
@@ -4981,8 +5184,8 @@
         }
       ],
       "price": 339.79,
-      "day_pct": -1.05,
-      "mcap_yi": 517.7,
+      "day_pct": -1.18,
+      "mcap_yi": 517.0,
       "rep_ratio_pct": null,
       "chg_20d": 4.07,
       "pre_chg_20d": 4.5,
@@ -5009,42 +5212,13 @@
           "strength": 1.0
         }
       ],
-      "price": 16.08,
+      "price": 16.07,
       "day_pct": -0.06,
       "mcap_yi": 157.2,
       "rep_ratio_pct": null,
-      "chg_20d": 4.82,
+      "chg_20d": 0.88,
       "pre_chg_20d": 11.14,
-      "post_chg": -1.05,
-      "overheated": false,
-      "crowded_warning": false,
-      "crowded_broker_cnt": 1,
-      "score": 7.5
-    },
-    {
-      "code": "688333",
-      "name": "铂力特",
-      "signal_types": [
-        "首次覆盖"
-      ],
-      "is_resonance": false,
-      "latest_sig_date": "2026-12-21",
-      "days_ago": 9,
-      "signals": [
-        {
-          "type": "首次覆盖",
-          "date": "2026-12-21",
-          "detail": "西南证券·评级调高买入：金属增材制造龙头，下游领域持续拓展",
-          "strength": 1.5
-        }
-      ],
-      "price": 65.39,
-      "day_pct": -3.81,
-      "mcap_yi": 172.8,
-      "rep_ratio_pct": null,
-      "chg_20d": 0.83,
-      "pre_chg_20d": 6.09,
-      "post_chg": 4.62,
+      "post_chg": -1.11,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
@@ -5067,13 +5241,13 @@
           "strength": 1.0
         }
       ],
-      "price": 44.02,
-      "day_pct": -3.18,
-      "mcap_yi": 44.3,
+      "price": 42.43,
+      "day_pct": -3.61,
+      "mcap_yi": 44.1,
       "rep_ratio_pct": null,
-      "chg_20d": -0.97,
+      "chg_20d": -9.26,
       "pre_chg_20d": 10.59,
-      "post_chg": -2.11,
+      "post_chg": -5.65,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -5096,13 +5270,13 @@
           "strength": 1.0
         }
       ],
-      "price": 64.99,
+      "price": 64.83,
       "day_pct": -0.25,
       "mcap_yi": 264.5,
       "rep_ratio_pct": null,
-      "chg_20d": -6.97,
+      "chg_20d": -7.12,
       "pre_chg_20d": -4.64,
-      "post_chg": -6.94,
+      "post_chg": -7.17,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -5126,8 +5300,8 @@
         }
       ],
       "price": 112.66,
-      "day_pct": -2.32,
-      "mcap_yi": 307.9,
+      "day_pct": -2.27,
+      "mcap_yi": 308.0,
       "rep_ratio_pct": null,
       "chg_20d": -6.09,
       "pre_chg_20d": 11.17,
@@ -5136,35 +5310,6 @@
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
       "score": 6.0
-    },
-    {
-      "code": "688061",
-      "name": "灿瑞科技",
-      "signal_types": [
-        "首次覆盖"
-      ],
-      "is_resonance": false,
-      "latest_sig_date": "2026-12-17",
-      "days_ago": 13,
-      "signals": [
-        {
-          "type": "首次覆盖",
-          "date": "2026-12-17",
-          "detail": "国盛证券·首次覆盖买入：磁传感业务持续成长，机器人与光电封装拓展发展空间",
-          "strength": 1.0
-        }
-      ],
-      "price": 38.41,
-      "day_pct": -7.32,
-      "mcap_yi": 40.9,
-      "rep_ratio_pct": null,
-      "chg_20d": 4.92,
-      "pre_chg_20d": 13.97,
-      "post_chg": -7.0,
-      "overheated": false,
-      "crowded_warning": false,
-      "crowded_broker_cnt": 0,
-      "score": 5.5
     },
     {
       "code": "002739",
@@ -5183,13 +5328,13 @@
           "strength": 1.0
         }
       ],
-      "price": 9.72,
-      "day_pct": 0.72,
-      "mcap_yi": 206.7,
+      "price": 9.77,
+      "day_pct": 0.51,
+      "mcap_yi": 206.3,
       "rep_ratio_pct": null,
-      "chg_20d": -5.72,
+      "chg_20d": -5.79,
       "pre_chg_20d": 17.69,
-      "post_chg": -6.0,
+      "post_chg": -5.51,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -5212,13 +5357,13 @@
           "strength": 1.0
         }
       ],
-      "price": 40.18,
+      "price": 41.44,
       "day_pct": 3.14,
       "mcap_yi": 168.2,
       "rep_ratio_pct": null,
-      "chg_20d": 6.02,
+      "chg_20d": 7.92,
       "pre_chg_20d": 2.87,
-      "post_chg": 5.6,
+      "post_chg": 8.91,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -5270,46 +5415,17 @@
           "strength": 1.0
         }
       ],
-      "price": 37.15,
-      "day_pct": -0.35,
+      "price": 37.03,
+      "day_pct": -0.32,
       "mcap_yi": 156.4,
       "rep_ratio_pct": null,
-      "chg_20d": -9.84,
+      "chg_20d": -7.64,
       "pre_chg_20d": 14.93,
-      "post_chg": -12.74,
+      "post_chg": -13.02,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
       "score": 5.0
-    },
-    {
-      "code": "002152",
-      "name": "广电运通",
-      "signal_types": [
-        "首次覆盖"
-      ],
-      "is_resonance": false,
-      "latest_sig_date": "2026-12-15",
-      "days_ago": 15,
-      "signals": [
-        {
-          "type": "首次覆盖",
-          "date": "2026-12-15",
-          "detail": "华安证券·首次覆盖买入：金融IT企业稳步转型",
-          "strength": 1.0
-        }
-      ],
-      "price": 8.96,
-      "day_pct": -0.56,
-      "mcap_yi": 221.3,
-      "rep_ratio_pct": null,
-      "chg_20d": 5.04,
-      "pre_chg_20d": 4.53,
-      "post_chg": 3.23,
-      "overheated": false,
-      "crowded_warning": false,
-      "crowded_broker_cnt": 0,
-      "score": 4.5
     },
     {
       "code": "300855",
@@ -5329,7 +5445,7 @@
         }
       ],
       "price": 28.66,
-      "day_pct": -0.52,
+      "day_pct": -0.45,
       "mcap_yi": 112.8,
       "rep_ratio_pct": null,
       "chg_20d": 4.33,
@@ -5357,13 +5473,13 @@
           "strength": 1.0
         }
       ],
-      "price": 6.26,
-      "day_pct": -0.32,
-      "mcap_yi": 55.3,
+      "price": 6.21,
+      "day_pct": -0.8,
+      "mcap_yi": 55.0,
       "rep_ratio_pct": null,
-      "chg_20d": 15.93,
+      "chg_20d": 14.79,
       "pre_chg_20d": 1.76,
-      "post_chg": 6.1,
+      "post_chg": 5.25,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -5386,13 +5502,13 @@
           "strength": 1.0
         }
       ],
-      "price": 5.6,
-      "day_pct": 2.86,
-      "mcap_yi": 2818.1,
+      "price": 5.75,
+      "day_pct": 2.68,
+      "mcap_yi": 2813.2,
       "rep_ratio_pct": null,
-      "chg_20d": 7.05,
+      "chg_20d": 10.56,
       "pre_chg_20d": -0.39,
-      "post_chg": 5.07,
+      "post_chg": 7.88,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -5415,13 +5531,13 @@
           "strength": 1.0
         }
       ],
-      "price": 135.73,
-      "day_pct": 0.21,
-      "mcap_yi": 456.1,
+      "price": 136.15,
+      "day_pct": 0.31,
+      "mcap_yi": 456.6,
       "rep_ratio_pct": null,
-      "chg_20d": 6.08,
+      "chg_20d": 8.63,
       "pre_chg_20d": 3.55,
-      "post_chg": 7.69,
+      "post_chg": 8.02,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -5444,13 +5560,13 @@
           "strength": 1.0
         }
       ],
-      "price": 66.48,
-      "day_pct": 0.65,
-      "mcap_yi": 338.8,
+      "price": 66.8,
+      "day_pct": 0.48,
+      "mcap_yi": 338.2,
       "rep_ratio_pct": null,
-      "chg_20d": 7.57,
+      "chg_20d": 10.27,
       "pre_chg_20d": 7.72,
-      "post_chg": 5.42,
+      "post_chg": 5.93,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -5473,13 +5589,13 @@
           "strength": 1.0
         }
       ],
-      "price": 26.27,
+      "price": 26.42,
       "day_pct": 0.57,
       "mcap_yi": 182.3,
       "rep_ratio_pct": null,
-      "chg_20d": 1.04,
+      "chg_20d": 0.88,
       "pre_chg_20d": -3.28,
-      "post_chg": -0.87,
+      "post_chg": -0.3,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -5502,13 +5618,13 @@
           "strength": 1.0
         }
       ],
-      "price": 12.68,
-      "day_pct": -1.5,
-      "mcap_yi": 134.1,
+      "price": 12.52,
+      "day_pct": -1.26,
+      "mcap_yi": 134.5,
       "rep_ratio_pct": null,
-      "chg_20d": 9.78,
+      "chg_20d": 3.22,
       "pre_chg_20d": 4.3,
-      "post_chg": 5.14,
+      "post_chg": 3.81,
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -5589,13 +5705,13 @@
           "strength": 1.0
         }
       ],
-      "price": 159.89,
-      "day_pct": -2.06,
-      "mcap_yi": 419.7,
+      "price": 156.29,
+      "day_pct": -2.25,
+      "mcap_yi": 418.9,
       "rep_ratio_pct": null,
-      "chg_20d": -20.73,
+      "chg_20d": -26.17,
       "pre_chg_20d": 33.58,
-      "post_chg": -20.17,
+      "post_chg": -21.96,
       "overheated": true,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
@@ -5647,13 +5763,13 @@
           "strength": 1.0
         }
       ],
-      "price": 80.32,
+      "price": 77.59,
       "day_pct": -3.4,
       "mcap_yi": 268.8,
       "rep_ratio_pct": null,
-      "chg_20d": 46.97,
+      "chg_20d": 38.01,
       "pre_chg_20d": 46.97,
-      "post_chg": null,
+      "post_chg": -4.88,
       "overheated": true,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
@@ -5676,13 +5792,13 @@
           "strength": 1.0
         }
       ],
-      "price": 107.8,
-      "day_pct": -3.71,
-      "mcap_yi": 103.8,
+      "price": 104.08,
+      "day_pct": -3.45,
+      "mcap_yi": 104.1,
       "rep_ratio_pct": null,
-      "chg_20d": -19.13,
+      "chg_20d": -22.94,
       "pre_chg_20d": 30.3,
-      "post_chg": -19.93,
+      "post_chg": -22.7,
       "overheated": true,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -5705,13 +5821,13 @@
           "strength": 1.5
         }
       ],
-      "price": 24.92,
-      "day_pct": -3.65,
-      "mcap_yi": 96.8,
+      "price": 24.07,
+      "day_pct": -3.41,
+      "mcap_yi": 97.1,
       "rep_ratio_pct": null,
-      "chg_20d": -34.9,
+      "chg_20d": -38.42,
       "pre_chg_20d": 77.63,
-      "post_chg": -36.09,
+      "post_chg": -38.27,
       "overheated": true,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -5734,13 +5850,13 @@
           "strength": 1.0
         }
       ],
-      "price": 58.79,
-      "day_pct": -5.14,
-      "mcap_yi": 96.3,
+      "price": 55.82,
+      "day_pct": -5.05,
+      "mcap_yi": 96.4,
       "rep_ratio_pct": null,
-      "chg_20d": 10.88,
+      "chg_20d": 10.69,
       "pre_chg_20d": 39.16,
-      "post_chg": -3.62,
+      "post_chg": -8.49,
       "overheated": true,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
@@ -5763,13 +5879,13 @@
           "strength": 1.0
         }
       ],
-      "price": 84.89,
-      "day_pct": -0.9,
-      "mcap_yi": 379.4,
+      "price": 84.52,
+      "day_pct": -1.33,
+      "mcap_yi": 377.7,
       "rep_ratio_pct": null,
-      "chg_20d": 27.25,
+      "chg_20d": 26.7,
       "pre_chg_20d": 36.27,
-      "post_chg": 6.74,
+      "post_chg": 6.27,
       "overheated": true,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
@@ -5793,8 +5909,8 @@
         }
       ],
       "price": 22.43,
-      "day_pct": -3.25,
-      "mcap_yi": 641.4,
+      "day_pct": -2.99,
+      "mcap_yi": 643.1,
       "rep_ratio_pct": null,
       "chg_20d": -8.71,
       "pre_chg_20d": 32.48,
@@ -5838,11 +5954,11 @@
     {
       "code": "127089",
       "name": "晶澳转债",
-      "price": 77.463,
-      "day_pct": 4.27,
+      "price": 77.52,
+      "day_pct": 4.35,
       "conv_price": 38.78,
-      "premium_pct": 537.8,
-      "double_low": 615.26,
+      "premium_pct": 536.91,
+      "double_low": 614.43,
       "rating": "AA+sti",
       "scale_yi": 89.6,
       "stock_code": "002459",
@@ -5857,11 +5973,11 @@
     {
       "code": "127061",
       "name": "美锦转债",
-      "price": 79.431,
-      "day_pct": -0.82,
+      "price": 79.497,
+      "day_pct": -0.74,
       "conv_price": 13.21,
-      "premium_pct": 346.5,
-      "double_low": 425.93,
+      "premium_pct": 346.87,
+      "double_low": 426.37,
       "rating": "A",
       "scale_yi": 35.9,
       "stock_code": "000723",
@@ -5876,11 +5992,11 @@
     {
       "code": "118031",
       "name": "天23转债",
-      "price": 90.327,
-      "day_pct": 5.6,
+      "price": 90.294,
+      "day_pct": 5.56,
       "conv_price": 69.69,
-      "premium_pct": 770.66,
-      "double_low": 860.99,
+      "premium_pct": 769.14,
+      "double_low": 859.43,
       "rating": "AA",
       "scale_yi": 88.65,
       "stock_code": "688599",
@@ -5895,11 +6011,11 @@
     {
       "code": "118020",
       "name": "芳源转债",
-      "price": 90.848,
-      "day_pct": 2.08,
+      "price": 90.813,
+      "day_pct": 2.04,
       "conv_price": 18.62,
-      "premium_pct": 376.5,
-      "double_low": 467.35,
+      "premium_pct": 373.65,
+      "double_low": 464.46,
       "rating": "BBB",
       "scale_yi": 6.42,
       "stock_code": "688148",
@@ -5914,11 +6030,11 @@
     {
       "code": "110100",
       "name": "龙建转债",
-      "price": 94.6,
-      "day_pct": 2.51,
+      "price": 94.593,
+      "day_pct": 2.5,
       "conv_price": 4.63,
-      "premium_pct": 67.17,
-      "double_low": 161.77,
+      "premium_pct": 67.16,
+      "double_low": 161.75,
       "rating": "AA",
       "scale_yi": 10.0,
       "stock_code": "600853",
@@ -5933,11 +6049,11 @@
     {
       "code": "118034",
       "name": "晶能转债",
-      "price": 95.218,
-      "day_pct": 4.44,
+      "price": 95.245,
+      "day_pct": 4.47,
       "conv_price": 13.79,
-      "premium_pct": 288.48,
-      "double_low": 383.7,
+      "premium_pct": 288.59,
+      "double_low": 383.83,
       "rating": "AA+sti",
       "scale_yi": 100.0,
       "stock_code": "688223",
@@ -5952,11 +6068,11 @@
     {
       "code": "110085",
       "name": "通22转债",
-      "price": 95.701,
-      "day_pct": 2.58,
+      "price": 95.724,
+      "day_pct": 2.6,
       "conv_price": 39.27,
-      "premium_pct": 242.27,
-      "double_low": 337.97,
+      "premium_pct": 242.98,
+      "double_low": 338.7,
       "rating": "AAA",
       "scale_yi": 120.0,
       "stock_code": "600438",
@@ -5971,11 +6087,11 @@
     {
       "code": "123175",
       "name": "百畅转债",
-      "price": 96.663,
-      "day_pct": 1.19,
+      "price": 96.905,
+      "day_pct": 1.45,
       "conv_price": 28.32,
-      "premium_pct": 323.76,
-      "double_low": 420.42,
+      "premium_pct": 324.82,
+      "double_low": 421.73,
       "rating": "BBB+",
       "scale_yi": 4.2,
       "stock_code": "300614",
@@ -5990,11 +6106,11 @@
     {
       "code": "123216",
       "name": "科顺转债",
-      "price": 98.541,
-      "day_pct": 2.04,
+      "price": 98.659,
+      "day_pct": 2.16,
       "conv_price": 10.26,
-      "premium_pct": 194.76,
-      "double_low": 293.3,
+      "premium_pct": 196.84,
+      "double_low": 295.5,
       "rating": "AA-",
       "scale_yi": 21.98,
       "stock_code": "300737",
@@ -6009,11 +6125,11 @@
     {
       "code": "127068",
       "name": "顺博转债",
-      "price": 99.38,
-      "day_pct": 1.51,
+      "price": 99.4,
+      "day_pct": 1.53,
       "conv_price": 20.43,
-      "premium_pct": 291.2,
-      "double_low": 390.58,
+      "premium_pct": 290.53,
+      "double_low": 389.93,
       "rating": "AA-",
       "scale_yi": 8.3,
       "stock_code": "002996",
@@ -6028,11 +6144,11 @@
     {
       "code": "127049",
       "name": "希望转2",
-      "price": 101.544,
-      "day_pct": 1.4,
+      "price": 101.545,
+      "day_pct": 1.41,
       "conv_price": 14.45,
-      "premium_pct": 129.27,
-      "double_low": 230.81,
+      "premium_pct": 129.63,
+      "double_low": 231.18,
       "rating": "AAA",
       "scale_yi": 81.5,
       "stock_code": "000876",
@@ -6047,11 +6163,11 @@
     {
       "code": "110087",
       "name": "天业转债",
-      "price": 102.61,
-      "day_pct": 0.92,
+      "price": 102.641,
+      "day_pct": 0.96,
       "conv_price": 6.9,
-      "premium_pct": 115.86,
-      "double_low": 218.47,
+      "premium_pct": 115.92,
+      "double_low": 218.56,
       "rating": "AA+",
       "scale_yi": 30.0,
       "stock_code": "600075",
@@ -6066,7 +6182,7 @@
     {
       "code": "127098",
       "name": "欧晶转债",
-      "price": 103.585,
+      "price": 103.584,
       "day_pct": -0.48,
       "conv_price": 45.91,
       "premium_pct": 267.51,
@@ -6085,11 +6201,11 @@
     {
       "code": "113670",
       "name": "金23转债",
-      "price": 104.048,
-      "day_pct": 1.1,
+      "price": 104.036,
+      "day_pct": 1.09,
       "conv_price": 39.57,
-      "premium_pct": 247.73,
-      "double_low": 351.78,
+      "premium_pct": 247.69,
+      "double_low": 351.73,
       "rating": "AA",
       "scale_yi": 7.7,
       "stock_code": "603180",
@@ -6104,11 +6220,11 @@
     {
       "code": "123264",
       "name": "双乐转债",
-      "price": 104.402,
-      "day_pct": -0.35,
+      "price": 104.6,
+      "day_pct": -0.16,
       "conv_price": 36.7,
-      "premium_pct": 138.73,
-      "double_low": 243.13,
+      "premium_pct": 139.93,
+      "double_low": 244.53,
       "rating": "AA-",
       "scale_yi": 8.0,
       "stock_code": "301036",
@@ -6123,11 +6239,11 @@
     {
       "code": "123144",
       "name": "裕兴转债",
-      "price": 104.446,
-      "day_pct": 1.08,
+      "price": 104.713,
+      "day_pct": 1.34,
       "conv_price": 14.24,
-      "premium_pct": 259.25,
-      "double_low": 363.7,
+      "premium_pct": 260.17,
+      "double_low": 364.88,
       "rating": "A",
       "scale_yi": 6.0,
       "stock_code": "300305",
@@ -6142,11 +6258,11 @@
     {
       "code": "110093",
       "name": "神马转债",
-      "price": 104.75,
-      "day_pct": -1.01,
+      "price": 104.745,
+      "day_pct": -1.02,
       "conv_price": 8.38,
-      "premium_pct": 80.25,
-      "double_low": 185.0,
+      "premium_pct": 80.61,
+      "double_low": 185.36,
       "rating": "AAA",
       "scale_yi": 30.0,
       "stock_code": "600810",
@@ -6161,11 +6277,11 @@
     {
       "code": "111009",
       "name": "盛泰转债",
-      "price": 104.878,
+      "price": 104.881,
       "day_pct": 0.42,
       "conv_price": 10.9,
-      "premium_pct": 150.15,
-      "double_low": 255.03,
+      "premium_pct": 149.06,
+      "double_low": 253.94,
       "rating": "AA",
       "scale_yi": 7.01,
       "stock_code": "605138",
@@ -6180,11 +6296,11 @@
     {
       "code": "110086",
       "name": "精工转债",
-      "price": 105.796,
-      "day_pct": 0.57,
+      "price": 105.676,
+      "day_pct": 0.46,
       "conv_price": 5.0,
-      "premium_pct": 79.93,
-      "double_low": 185.73,
+      "premium_pct": 80.33,
+      "double_low": 186.01,
       "rating": "AA",
       "scale_yi": 20.0,
       "stock_code": "600496",
@@ -6199,11 +6315,11 @@
     {
       "code": "113059",
       "name": "福莱转债",
-      "price": 106.122,
-      "day_pct": 1.92,
+      "price": 106.177,
+      "day_pct": 1.97,
       "conv_price": 43.94,
-      "premium_pct": 541.4,
-      "double_low": 647.52,
+      "premium_pct": 541.74,
+      "double_low": 647.92,
       "rating": "AA",
       "scale_yi": 40.0,
       "stock_code": "601865",
@@ -6218,11 +6334,11 @@
     {
       "code": "111015",
       "name": "东亚转债",
-      "price": 106.148,
-      "day_pct": -0.25,
+      "price": 106.204,
+      "day_pct": -0.2,
       "conv_price": 24.95,
-      "premium_pct": 88.5,
-      "double_low": 194.65,
+      "premium_pct": 88.73,
+      "double_low": 194.93,
       "rating": "A+",
       "scale_yi": 6.9,
       "stock_code": "605177",
@@ -6237,11 +6353,11 @@
     {
       "code": "113049",
       "name": "长汽转债",
-      "price": 106.354,
+      "price": 106.353,
       "day_pct": -0.03,
       "conv_price": 38.39,
-      "premium_pct": 233.85,
-      "double_low": 340.2,
+      "premium_pct": 233.84,
+      "double_low": 340.19,
       "rating": "AAA",
       "scale_yi": 35.0,
       "stock_code": "601633",
@@ -6256,11 +6372,11 @@
     {
       "code": "127102",
       "name": "浙建转债",
-      "price": 106.404,
-      "day_pct": 0.16,
+      "price": 106.599,
+      "day_pct": 0.34,
       "conv_price": 11.01,
-      "premium_pct": 87.74,
-      "double_low": 194.14,
+      "premium_pct": 87.78,
+      "double_low": 194.38,
       "rating": "AA+",
       "scale_yi": 10.0,
       "stock_code": "002761",
@@ -6275,11 +6391,11 @@
     {
       "code": "113693",
       "name": "志邦转债",
-      "price": 106.861,
-      "day_pct": -0.79,
+      "price": 106.672,
+      "day_pct": -0.96,
       "conv_price": 12.12,
-      "premium_pct": 183.4,
-      "double_low": 290.26,
+      "premium_pct": 182.28,
+      "double_low": 288.95,
       "rating": "AA",
       "scale_yi": 6.7,
       "stock_code": "603801",
@@ -6294,11 +6410,11 @@
     {
       "code": "127085",
       "name": "韵达转债",
-      "price": 107.622,
-      "day_pct": 0.1,
+      "price": 107.598,
+      "day_pct": 0.08,
       "conv_price": 12.15,
-      "premium_pct": 113.31,
-      "double_low": 220.93,
+      "premium_pct": 112.92,
+      "double_low": 220.52,
       "rating": "AA+",
       "scale_yi": 24.5,
       "stock_code": "002120",
@@ -6311,32 +6427,13 @@
       "is_top20": false
     },
     {
-      "code": "113656",
-      "name": "嘉诚转债",
-      "price": 107.625,
-      "day_pct": -0.26,
-      "conv_price": 22.98,
-      "premium_pct": 448.39,
-      "double_low": 556.01,
-      "rating": "A+",
-      "scale_yi": 8.0,
-      "stock_code": "603535",
-      "stock_name": "嘉诚国际",
-      "expire_date": "2028-09-01",
-      "days_left": 610,
-      "redeem_alert": false,
-      "near_expire": false,
-      "rank": 26,
-      "is_top20": false
-    },
-    {
       "code": "118022",
       "name": "锂科转债",
-      "price": 107.68,
-      "day_pct": 1.27,
+      "price": 107.67,
+      "day_pct": 1.26,
       "conv_price": 15.76,
-      "premium_pct": 167.67,
-      "double_low": 275.35,
+      "premium_pct": 168.07,
+      "double_low": 275.74,
       "rating": "AA",
       "scale_yi": 32.5,
       "stock_code": "688779",
@@ -6345,17 +6442,17 @@
       "days_left": 650,
       "redeem_alert": false,
       "near_expire": false,
-      "rank": 27,
+      "rank": 26,
       "is_top20": false
     },
     {
       "code": "113627",
       "name": "太平转债",
-      "price": 107.726,
-      "day_pct": -0.02,
+      "price": 107.713,
+      "day_pct": -0.03,
       "conv_price": 50.32,
-      "premium_pct": 419.23,
-      "double_low": 526.96,
+      "premium_pct": 419.67,
+      "double_low": 527.38,
       "rating": "AA",
       "scale_yi": 8.0,
       "stock_code": "603877",
@@ -6364,17 +6461,17 @@
       "days_left": 196,
       "redeem_alert": false,
       "near_expire": false,
-      "rank": 28,
+      "rank": 27,
       "is_top20": false
     },
     {
       "code": "123142",
       "name": "申昊转债",
-      "price": 107.779,
-      "day_pct": -0.53,
+      "price": 107.784,
+      "day_pct": -0.52,
       "conv_price": 34.41,
-      "premium_pct": 54.66,
-      "double_low": 162.44,
+      "premium_pct": 54.92,
+      "double_low": 162.7,
       "rating": "BBB+",
       "scale_yi": 5.5,
       "stock_code": "300853",
@@ -6383,17 +6480,36 @@
       "days_left": 443,
       "redeem_alert": false,
       "near_expire": false,
+      "rank": 28,
+      "is_top20": false
+    },
+    {
+      "code": "113656",
+      "name": "嘉诚转债",
+      "price": 107.793,
+      "day_pct": -0.11,
+      "conv_price": 22.98,
+      "premium_pct": 449.24,
+      "double_low": 557.03,
+      "rating": "A+",
+      "scale_yi": 8.0,
+      "stock_code": "603535",
+      "stock_name": "嘉诚国际",
+      "expire_date": "2028-09-01",
+      "days_left": 610,
+      "redeem_alert": false,
+      "near_expire": false,
       "rank": 29,
       "is_top20": false
     },
     {
       "code": "113700",
       "name": "海天转债",
-      "price": 108.001,
-      "day_pct": 0.37,
+      "price": 108.061,
+      "day_pct": 0.42,
       "conv_price": 12.52,
-      "premium_pct": 119.87,
-      "double_low": 227.87,
+      "premium_pct": 119.99,
+      "double_low": 228.05,
       "rating": "AA",
       "scale_yi": 8.01,
       "stock_code": "603759",
