@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01 20:51",
+  "updated_at": "2027-01-02 02:22",
   "scan_window": [
-    "2026-12-02",
-    "2027-01-01"
+    "2026-12-03",
+    "2027-01-02"
   ],
   "market": {
     "HS300": {
@@ -22,8 +22,8 @@
     }
   },
   "summary": {
-    "stocks_total_30d": 202,
-    "stocks_clean_7d": 62,
+    "stocks_total_30d": 193,
+    "stocks_clean_7d": 59,
     "stocks_resonance": 3,
     "active_cb_pool": 205,
     "cb_top20_avg_price": 99.22
@@ -38,7 +38,7 @@
       ],
       "is_resonance": true,
       "latest_sig_date": "2026-12-29",
-      "days_ago": 3,
+      "days_ago": 4,
       "signals": [
         {
           "type": "首次覆盖",
@@ -63,7 +63,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 89.5
+      "score": 89.0
     },
     {
       "code": "688231",
@@ -74,7 +74,7 @@
       ],
       "is_resonance": true,
       "latest_sig_date": "2026-12-29",
-      "days_ago": 3,
+      "days_ago": 4,
       "signals": [
         {
           "type": "大额回购",
@@ -99,7 +99,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 88.8
+      "score": 88.3
     },
     {
       "code": "688815",
@@ -110,7 +110,7 @@
       ],
       "is_resonance": true,
       "latest_sig_date": "2026-12-25",
-      "days_ago": 7,
+      "days_ago": 8,
       "signals": [
         {
           "type": "首次覆盖",
@@ -135,7 +135,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 73.5
+      "score": 73.0
     },
     {
       "code": "002127",
@@ -145,7 +145,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-29",
-      "days_ago": 3,
+      "days_ago": 4,
       "signals": [
         {
           "type": "大额回购",
@@ -164,7 +164,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 50.5
+      "score": 50.0
     },
     {
       "code": "601005",
@@ -174,7 +174,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-28",
-      "days_ago": 4,
+      "days_ago": 5,
       "signals": [
         {
           "type": "大额回购",
@@ -193,7 +193,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 50.0
+      "score": 49.5
     },
     {
       "code": "601996",
@@ -203,7 +203,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-30",
-      "days_ago": 2,
+      "days_ago": 3,
       "signals": [
         {
           "type": "大额回购",
@@ -222,7 +222,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 47.5
+      "score": 47.0
     },
     {
       "code": "300796",
@@ -232,7 +232,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-23",
-      "days_ago": 9,
+      "days_ago": 10,
       "signals": [
         {
           "type": "大额回购",
@@ -251,7 +251,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 47.5
+      "score": 47.0
     },
     {
       "code": "000882",
@@ -261,7 +261,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-30",
-      "days_ago": 2,
+      "days_ago": 3,
       "signals": [
         {
           "type": "大额回购",
@@ -280,7 +280,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 46.1
+      "score": 45.6
     },
     {
       "code": "600157",
@@ -290,7 +290,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-28",
-      "days_ago": 4,
+      "days_ago": 5,
       "signals": [
         {
           "type": "大额回购",
@@ -309,7 +309,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 45.8
+      "score": 45.3
     },
     {
       "code": "000797",
@@ -319,7 +319,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-31",
-      "days_ago": 1,
+      "days_ago": 2,
       "signals": [
         {
           "type": "大额回购",
@@ -338,7 +338,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 45.1
+      "score": 44.6
     },
     {
       "code": "600512",
@@ -348,7 +348,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-30",
-      "days_ago": 2,
+      "days_ago": 3,
       "signals": [
         {
           "type": "大额回购",
@@ -367,7 +367,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 44.6
+      "score": 44.1
     },
     {
       "code": "001379",
@@ -377,7 +377,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-29",
-      "days_ago": 3,
+      "days_ago": 4,
       "signals": [
         {
           "type": "大额回购",
@@ -396,7 +396,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 42.4
+      "score": 41.9
     },
     {
       "code": "688576",
@@ -406,7 +406,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-29",
-      "days_ago": 3,
+      "days_ago": 4,
       "signals": [
         {
           "type": "大额回购",
@@ -425,7 +425,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 41.8
+      "score": 41.3
     },
     {
       "code": "301203",
@@ -435,7 +435,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-30",
-      "days_ago": 2,
+      "days_ago": 3,
       "signals": [
         {
           "type": "大额回购",
@@ -454,7 +454,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 41.1
+      "score": 40.6
     },
     {
       "code": "600231",
@@ -464,7 +464,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-30",
-      "days_ago": 2,
+      "days_ago": 3,
       "signals": [
         {
           "type": "大额回购",
@@ -483,7 +483,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 40.2
+      "score": 39.7
     },
     {
       "code": "600308",
@@ -493,7 +493,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-31",
-      "days_ago": 1,
+      "days_ago": 2,
       "signals": [
         {
           "type": "大额回购",
@@ -512,7 +512,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 40.0
+      "score": 39.5
     },
     {
       "code": "300420",
@@ -522,7 +522,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-12",
-      "days_ago": 20,
+      "days_ago": 21,
       "signals": [
         {
           "type": "大额回购",
@@ -541,7 +541,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 39.3
+      "score": 38.8
     },
     {
       "code": "301322",
@@ -551,7 +551,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-31",
-      "days_ago": 1,
+      "days_ago": 2,
       "signals": [
         {
           "type": "大额回购",
@@ -570,7 +570,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 38.3
+      "score": 37.8
     },
     {
       "code": "301387",
@@ -580,7 +580,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-29",
-      "days_ago": 3,
+      "days_ago": 4,
       "signals": [
         {
           "type": "大额回购",
@@ -599,7 +599,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 38.3
+      "score": 37.8
     },
     {
       "code": "300209",
@@ -609,7 +609,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-29",
-      "days_ago": 3,
+      "days_ago": 4,
       "signals": [
         {
           "type": "大额回购",
@@ -628,7 +628,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 38.2
+      "score": 37.7
     },
     {
       "code": "688737",
@@ -638,7 +638,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-04",
-      "days_ago": 28,
+      "days_ago": 29,
       "signals": [
         {
           "type": "大额回购",
@@ -657,7 +657,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 38.0
+      "score": 37.5
     },
     {
       "code": "688115",
@@ -667,7 +667,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-12",
-      "days_ago": 20,
+      "days_ago": 21,
       "signals": [
         {
           "type": "大额回购",
@@ -686,7 +686,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 37.7
+      "score": 37.2
     },
     {
       "code": "002256",
@@ -696,7 +696,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-29",
-      "days_ago": 3,
+      "days_ago": 4,
       "signals": [
         {
           "type": "大额回购",
@@ -715,7 +715,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 37.5
+      "score": 37.0
     },
     {
       "code": "300159",
@@ -725,7 +725,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "signals": [
         {
           "type": "大额回购",
@@ -744,7 +744,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 36.2
+      "score": 35.7
     },
     {
       "code": "688255",
@@ -754,7 +754,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-16",
-      "days_ago": 16,
+      "days_ago": 17,
       "signals": [
         {
           "type": "大额回购",
@@ -773,7 +773,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 36.0
+      "score": 35.5
     },
     {
       "code": "603306",
@@ -783,7 +783,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-08",
-      "days_ago": 24,
+      "days_ago": 25,
       "signals": [
         {
           "type": "大额回购",
@@ -802,7 +802,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 36.0
+      "score": 35.5
     },
     {
       "code": "301509",
@@ -812,7 +812,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-12",
-      "days_ago": 20,
+      "days_ago": 21,
       "signals": [
         {
           "type": "大额回购",
@@ -831,7 +831,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 34.0
+      "score": 33.5
     },
     {
       "code": "600655",
@@ -841,7 +841,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-31",
-      "days_ago": 1,
+      "days_ago": 2,
       "signals": [
         {
           "type": "大额回购",
@@ -860,7 +860,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 33.5
+      "score": 33.0
     },
     {
       "code": "688781",
@@ -870,7 +870,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-31",
-      "days_ago": 1,
+      "days_ago": 2,
       "signals": [
         {
           "type": "大额回购",
@@ -889,7 +889,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 33.5
+      "score": 33.0
     },
     {
       "code": "601992",
@@ -899,7 +899,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-23",
-      "days_ago": 9,
+      "days_ago": 10,
       "signals": [
         {
           "type": "大额回购",
@@ -918,7 +918,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 32.8
+      "score": 32.3
     },
     {
       "code": "300503",
@@ -928,7 +928,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2027-01-01",
-      "days_ago": 0,
+      "days_ago": 1,
       "signals": [
         {
           "type": "大额回购",
@@ -947,7 +947,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 32.7
+      "score": 32.2
     },
     {
       "code": "603956",
@@ -957,7 +957,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-12",
-      "days_ago": 20,
+      "days_ago": 21,
       "signals": [
         {
           "type": "大额回购",
@@ -976,7 +976,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 32.4
+      "score": 31.9
     },
     {
       "code": "300506",
@@ -986,7 +986,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-18",
-      "days_ago": 14,
+      "days_ago": 15,
       "signals": [
         {
           "type": "大额回购",
@@ -1005,7 +1005,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 32.3
+      "score": 31.8
     },
     {
       "code": "600022",
@@ -1015,7 +1015,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-24",
-      "days_ago": 8,
+      "days_ago": 9,
       "signals": [
         {
           "type": "大额回购",
@@ -1034,7 +1034,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 32.0
+      "score": 31.5
     },
     {
       "code": "300470",
@@ -1044,7 +1044,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-17",
-      "days_ago": 15,
+      "days_ago": 16,
       "signals": [
         {
           "type": "大额回购",
@@ -1063,7 +1063,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 31.9
+      "score": 31.4
     },
     {
       "code": "600208",
@@ -1073,7 +1073,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-26",
-      "days_ago": 6,
+      "days_ago": 7,
       "signals": [
         {
           "type": "大额回购",
@@ -1092,7 +1092,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 31.5
+      "score": 31.0
     },
     {
       "code": "688507",
@@ -1102,7 +1102,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-26",
-      "days_ago": 6,
+      "days_ago": 7,
       "signals": [
         {
           "type": "大额回购",
@@ -1121,7 +1121,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 31.4
+      "score": 30.9
     },
     {
       "code": "688685",
@@ -1131,7 +1131,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "signals": [
         {
           "type": "大额回购",
@@ -1150,7 +1150,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 31.3
+      "score": 30.8
     },
     {
       "code": "688328",
@@ -1160,7 +1160,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-16",
-      "days_ago": 16,
+      "days_ago": 17,
       "signals": [
         {
           "type": "大额回购",
@@ -1179,7 +1179,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 31.3
+      "score": 30.8
     },
     {
       "code": "600606",
@@ -1189,7 +1189,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "signals": [
         {
           "type": "大额回购",
@@ -1208,7 +1208,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 31.0
+      "score": 30.5
     },
     {
       "code": "688348",
@@ -1218,7 +1218,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-11",
-      "days_ago": 21,
+      "days_ago": 22,
       "signals": [
         {
           "type": "大额回购",
@@ -1237,7 +1237,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 31.0
+      "score": 30.5
     },
     {
       "code": "300692",
@@ -1247,7 +1247,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-23",
-      "days_ago": 9,
+      "days_ago": 10,
       "signals": [
         {
           "type": "大额回购",
@@ -1266,7 +1266,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 30.9
+      "score": 30.4
     },
     {
       "code": "603336",
@@ -1276,7 +1276,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-11",
-      "days_ago": 21,
+      "days_ago": 22,
       "signals": [
         {
           "type": "大额回购",
@@ -1295,7 +1295,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 30.5
+      "score": 30.0
     },
     {
       "code": "300131",
@@ -1305,7 +1305,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "signals": [
         {
           "type": "大额回购",
@@ -1324,7 +1324,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 30.2
+      "score": 29.7
     },
     {
       "code": "603271",
@@ -1334,7 +1334,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-26",
-      "days_ago": 6,
+      "days_ago": 7,
       "signals": [
         {
           "type": "大额回购",
@@ -1353,7 +1353,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 30.0
+      "score": 29.5
     },
     {
       "code": "601969",
@@ -1363,7 +1363,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-31",
-      "days_ago": 1,
+      "days_ago": 2,
       "signals": [
         {
           "type": "大额回购",
@@ -1382,7 +1382,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 29.6
+      "score": 29.1
     },
     {
       "code": "300841",
@@ -1392,7 +1392,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-23",
-      "days_ago": 9,
+      "days_ago": 10,
       "signals": [
         {
           "type": "大额回购",
@@ -1411,7 +1411,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 28.9
+      "score": 28.4
     },
     {
       "code": "002614",
@@ -1421,7 +1421,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-04",
-      "days_ago": 28,
+      "days_ago": 29,
       "signals": [
         {
           "type": "大额回购",
@@ -1440,7 +1440,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 28.1
+      "score": 27.6
     },
     {
       "code": "001399",
@@ -1450,7 +1450,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-23",
-      "days_ago": 9,
+      "days_ago": 10,
       "signals": [
         {
           "type": "大额回购",
@@ -1469,7 +1469,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 28.0
+      "score": 27.5
     },
     {
       "code": "601880",
@@ -1479,7 +1479,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-30",
-      "days_ago": 2,
+      "days_ago": 3,
       "signals": [
         {
           "type": "大额回购",
@@ -1498,7 +1498,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 27.9
+      "score": 27.4
     },
     {
       "code": "300004",
@@ -1508,7 +1508,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-10",
-      "days_ago": 22,
+      "days_ago": 23,
       "signals": [
         {
           "type": "大额回购",
@@ -1527,7 +1527,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 27.9
+      "score": 27.4
     },
     {
       "code": "603590",
@@ -1537,7 +1537,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-11",
-      "days_ago": 21,
+      "days_ago": 22,
       "signals": [
         {
           "type": "大额回购",
@@ -1556,7 +1556,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 27.8
+      "score": 27.3
     },
     {
       "code": "300257",
@@ -1566,7 +1566,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-15",
-      "days_ago": 17,
+      "days_ago": 18,
       "signals": [
         {
           "type": "大额回购",
@@ -1585,7 +1585,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 27.7
+      "score": 27.2
     },
     {
       "code": "600782",
@@ -1595,7 +1595,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-31",
-      "days_ago": 1,
+      "days_ago": 2,
       "signals": [
         {
           "type": "大额回购",
@@ -1614,7 +1614,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 27.2
+      "score": 26.7
     },
     {
       "code": "688213",
@@ -1624,7 +1624,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-03",
-      "days_ago": 29,
+      "days_ago": 30,
       "signals": [
         {
           "type": "大额回购",
@@ -1643,7 +1643,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 27.1
+      "score": 26.6
     },
     {
       "code": "002459",
@@ -1653,7 +1653,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-15",
-      "days_ago": 17,
+      "days_ago": 18,
       "signals": [
         {
           "type": "大额回购",
@@ -1672,7 +1672,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 26.8
+      "score": 26.3
     },
     {
       "code": "000766",
@@ -1682,7 +1682,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-09",
-      "days_ago": 23,
+      "days_ago": 24,
       "signals": [
         {
           "type": "大额回购",
@@ -1701,7 +1701,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 26.4
+      "score": 25.9
     },
     {
       "code": "600673",
@@ -1711,7 +1711,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-08",
-      "days_ago": 24,
+      "days_ago": 25,
       "signals": [
         {
           "type": "大额回购",
@@ -1730,7 +1730,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 26.1
+      "score": 25.6
     },
     {
       "code": "603579",
@@ -1740,7 +1740,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-05",
-      "days_ago": 27,
+      "days_ago": 28,
       "signals": [
         {
           "type": "大额回购",
@@ -1759,7 +1759,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 26.1
+      "score": 25.6
     },
     {
       "code": "688646",
@@ -1769,7 +1769,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-05",
-      "days_ago": 27,
+      "days_ago": 28,
       "signals": [
         {
           "type": "大额回购",
@@ -1788,7 +1788,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 25.7
+      "score": 25.2
     },
     {
       "code": "002772",
@@ -1798,7 +1798,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-05",
-      "days_ago": 27,
+      "days_ago": 28,
       "signals": [
         {
           "type": "大额回购",
@@ -1817,7 +1817,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 25.6
+      "score": 25.1
     },
     {
       "code": "002296",
@@ -1827,7 +1827,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-08",
-      "days_ago": 24,
+      "days_ago": 25,
       "signals": [
         {
           "type": "大额回购",
@@ -1846,7 +1846,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 25.5
+      "score": 25.0
     },
     {
       "code": "001393",
@@ -1856,7 +1856,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-18",
-      "days_ago": 14,
+      "days_ago": 15,
       "signals": [
         {
           "type": "大额回购",
@@ -1875,7 +1875,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 25.2
+      "score": 24.7
     },
     {
       "code": "001369",
@@ -1885,7 +1885,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-12",
-      "days_ago": 20,
+      "days_ago": 21,
       "signals": [
         {
           "type": "大额回购",
@@ -1904,36 +1904,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 24.8
-    },
-    {
-      "code": "605055",
-      "name": "迎丰股份",
-      "signal_types": [
-        "大额回购"
-      ],
-      "is_resonance": false,
-      "latest_sig_date": "2026-12-02",
-      "days_ago": 30,
-      "signals": [
-        {
-          "type": "大额回购",
-          "date": "2026-12-02",
-          "detail": "回购 0.60~1.20 亿元，上限价 11 元",
-          "strength": 0.6
-        }
-      ],
-      "price": 6.97,
-      "day_pct": 2.8,
-      "mcap_yi": 30.7,
-      "rep_ratio_pct": 1.95,
-      "chg_20d": -0.57,
-      "pre_chg_20d": -6.09,
-      "post_chg": 0.14,
-      "overheated": false,
-      "crowded_warning": false,
-      "crowded_broker_cnt": 0,
-      "score": 24.7
+      "score": 24.3
     },
     {
       "code": "300008",
@@ -1943,7 +1914,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-16",
-      "days_ago": 16,
+      "days_ago": 17,
       "signals": [
         {
           "type": "大额回购",
@@ -1962,7 +1933,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 24.0
+      "score": 23.5
     },
     {
       "code": "603977",
@@ -1972,7 +1943,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-05",
-      "days_ago": 27,
+      "days_ago": 28,
       "signals": [
         {
           "type": "大额回购",
@@ -1991,7 +1962,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 23.9
+      "score": 23.4
     },
     {
       "code": "300820",
@@ -2001,7 +1972,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-31",
-      "days_ago": 1,
+      "days_ago": 2,
       "signals": [
         {
           "type": "首次覆盖",
@@ -2020,7 +1991,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 23.5
+      "score": 23.0
     },
     {
       "code": "301071",
@@ -2030,7 +2001,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-31",
-      "days_ago": 1,
+      "days_ago": 2,
       "signals": [
         {
           "type": "首次覆盖",
@@ -2049,7 +2020,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 23.5
+      "score": 23.0
     },
     {
       "code": "301717",
@@ -2059,7 +2030,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-31",
-      "days_ago": 1,
+      "days_ago": 2,
       "signals": [
         {
           "type": "首次覆盖",
@@ -2084,7 +2055,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 23.5
+      "score": 23.0
     },
     {
       "code": "603341",
@@ -2094,7 +2065,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-31",
-      "days_ago": 1,
+      "days_ago": 2,
       "signals": [
         {
           "type": "首次覆盖",
@@ -2113,7 +2084,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 23.5
+      "score": 23.0
     },
     {
       "code": "688531",
@@ -2123,7 +2094,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-31",
-      "days_ago": 1,
+      "days_ago": 2,
       "signals": [
         {
           "type": "首次覆盖",
@@ -2142,36 +2113,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 23.5
-    },
-    {
-      "code": "000848",
-      "name": "承德露露",
-      "signal_types": [
-        "大额回购"
-      ],
-      "is_resonance": false,
-      "latest_sig_date": "2026-12-02",
-      "days_ago": 30,
-      "signals": [
-        {
-          "type": "大额回购",
-          "date": "2026-12-02",
-          "detail": "回购 2.50~5.00 亿元，上限价 11.53 元",
-          "strength": 2.5
-        }
-      ],
-      "price": 8.05,
-      "day_pct": -0.49,
-      "mcap_yi": 81.8,
-      "rep_ratio_pct": 3.06,
-      "chg_20d": 6.76,
-      "pre_chg_20d": -1.3,
-      "post_chg": 5.92,
-      "overheated": false,
-      "crowded_warning": false,
-      "crowded_broker_cnt": 0,
-      "score": 23.4
+      "score": 23.0
     },
     {
       "code": "301377",
@@ -2181,7 +2123,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-30",
-      "days_ago": 2,
+      "days_ago": 3,
       "signals": [
         {
           "type": "首次覆盖",
@@ -2200,7 +2142,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 23.0
+      "score": 22.5
     },
     {
       "code": "603083",
@@ -2210,7 +2152,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-30",
-      "days_ago": 2,
+      "days_ago": 3,
       "signals": [
         {
           "type": "首次覆盖",
@@ -2229,7 +2171,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 23.0
+      "score": 22.5
     },
     {
       "code": "603228",
@@ -2239,7 +2181,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-29",
-      "days_ago": 3,
+      "days_ago": 4,
       "signals": [
         {
           "type": "首次覆盖",
@@ -2258,7 +2200,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 22.5
+      "score": 22.0
     },
     {
       "code": "603989",
@@ -2268,7 +2210,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-29",
-      "days_ago": 3,
+      "days_ago": 4,
       "signals": [
         {
           "type": "首次覆盖",
@@ -2287,7 +2229,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 22.5
+      "score": 22.0
     },
     {
       "code": "688248",
@@ -2297,7 +2239,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-10",
-      "days_ago": 22,
+      "days_ago": 23,
       "signals": [
         {
           "type": "大额回购",
@@ -2316,7 +2258,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 22.5
+      "score": 22.0
     },
     {
       "code": "688032",
@@ -2326,7 +2268,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-03",
-      "days_ago": 29,
+      "days_ago": 30,
       "signals": [
         {
           "type": "大额回购",
@@ -2345,7 +2287,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 22.5
+      "score": 22.0
     },
     {
       "code": "688485",
@@ -2355,7 +2297,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-05",
-      "days_ago": 27,
+      "days_ago": 28,
       "signals": [
         {
           "type": "大额回购",
@@ -2374,7 +2316,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 22.2
+      "score": 21.7
     },
     {
       "code": "600219",
@@ -2384,7 +2326,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-29",
-      "days_ago": 3,
+      "days_ago": 4,
       "signals": [
         {
           "type": "大额回购",
@@ -2403,7 +2345,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 22.1
+      "score": 21.6
     },
     {
       "code": "002436",
@@ -2413,7 +2355,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-28",
-      "days_ago": 4,
+      "days_ago": 5,
       "signals": [
         {
           "type": "首次覆盖",
@@ -2432,7 +2374,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 22.0
+      "score": 21.5
     },
     {
       "code": "300158",
@@ -2442,7 +2384,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-04",
-      "days_ago": 28,
+      "days_ago": 29,
       "signals": [
         {
           "type": "大额回购",
@@ -2461,7 +2403,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 22.0
+      "score": 21.5
     },
     {
       "code": "688220",
@@ -2471,7 +2413,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-04",
-      "days_ago": 28,
+      "days_ago": 29,
       "signals": [
         {
           "type": "大额回购",
@@ -2490,7 +2432,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 21.9
+      "score": 21.4
     },
     {
       "code": "001365",
@@ -2500,7 +2442,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-15",
-      "days_ago": 17,
+      "days_ago": 18,
       "signals": [
         {
           "type": "大额回购",
@@ -2519,7 +2461,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 21.8
+      "score": 21.3
     },
     {
       "code": "300207",
@@ -2529,7 +2471,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-15",
-      "days_ago": 17,
+      "days_ago": 18,
       "signals": [
         {
           "type": "大额回购",
@@ -2548,7 +2490,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 21.6
+      "score": 21.1
     },
     {
       "code": "688258",
@@ -2558,7 +2500,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "signals": [
         {
           "type": "大额回购",
@@ -2577,7 +2519,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 21.5
+      "score": 21.0
     },
     {
       "code": "301219",
@@ -2587,7 +2529,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-09",
-      "days_ago": 23,
+      "days_ago": 24,
       "signals": [
         {
           "type": "大额回购",
@@ -2606,7 +2548,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 21.5
+      "score": 21.0
     },
     {
       "code": "002921",
@@ -2616,7 +2558,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-08",
-      "days_ago": 24,
+      "days_ago": 25,
       "signals": [
         {
           "type": "大额回购",
@@ -2635,7 +2577,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 21.2
+      "score": 20.7
     },
     {
       "code": "688072",
@@ -2645,7 +2587,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-08",
-      "days_ago": 24,
+      "days_ago": 25,
       "signals": [
         {
           "type": "大额回购",
@@ -2664,7 +2606,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 20.8
+      "score": 20.3
     },
     {
       "code": "600191",
@@ -2674,7 +2616,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-04",
-      "days_ago": 28,
+      "days_ago": 29,
       "signals": [
         {
           "type": "大额回购",
@@ -2693,7 +2635,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 20.8
+      "score": 20.3
     },
     {
       "code": "688286",
@@ -2703,7 +2645,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-25",
-      "days_ago": 7,
+      "days_ago": 8,
       "signals": [
         {
           "type": "首次覆盖",
@@ -2728,7 +2670,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 20.5
+      "score": 20.0
     },
     {
       "code": "002683",
@@ -2738,7 +2680,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-11",
-      "days_ago": 21,
+      "days_ago": 22,
       "signals": [
         {
           "type": "大额回购",
@@ -2757,7 +2699,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 20.3
+      "score": 19.8
     },
     {
       "code": "002409",
@@ -2767,7 +2709,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-24",
-      "days_ago": 8,
+      "days_ago": 9,
       "signals": [
         {
           "type": "首次覆盖",
@@ -2786,7 +2728,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 20.0
+      "score": 19.5
     },
     {
       "code": "300835",
@@ -2796,7 +2738,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-24",
-      "days_ago": 8,
+      "days_ago": 9,
       "signals": [
         {
           "type": "首次覆盖",
@@ -2815,7 +2757,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 20.0
+      "score": 19.5
     },
     {
       "code": "601615",
@@ -2825,7 +2767,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-08",
-      "days_ago": 24,
+      "days_ago": 25,
       "signals": [
         {
           "type": "大额回购",
@@ -2844,7 +2786,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 20.0
+      "score": 19.5
     },
     {
       "code": "002482",
@@ -2854,7 +2796,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-16",
-      "days_ago": 16,
+      "days_ago": 17,
       "signals": [
         {
           "type": "大额回购",
@@ -2873,7 +2815,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 19.9
+      "score": 19.4
     },
     {
       "code": "688008",
@@ -2883,7 +2825,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-31",
-      "days_ago": 1,
+      "days_ago": 2,
       "signals": [
         {
           "type": "首次覆盖",
@@ -2902,7 +2844,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 19.5
+      "score": 19.0
     },
     {
       "code": "001360",
@@ -2912,7 +2854,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-23",
-      "days_ago": 9,
+      "days_ago": 10,
       "signals": [
         {
           "type": "首次覆盖",
@@ -2931,7 +2873,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 19.5
+      "score": 19.0
     },
     {
       "code": "603186",
@@ -2941,7 +2883,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-23",
-      "days_ago": 9,
+      "days_ago": 10,
       "signals": [
         {
           "type": "首次覆盖",
@@ -2960,7 +2902,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 19.5
+      "score": 19.0
     },
     {
       "code": "603229",
@@ -2970,7 +2912,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-03",
-      "days_ago": 29,
+      "days_ago": 30,
       "signals": [
         {
           "type": "大额回购",
@@ -2989,7 +2931,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 19.2
+      "score": 18.7
     },
     {
       "code": "300802",
@@ -2999,7 +2941,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-30",
-      "days_ago": 2,
+      "days_ago": 3,
       "signals": [
         {
           "type": "首次覆盖",
@@ -3018,7 +2960,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 19.0
+      "score": 18.5
     },
     {
       "code": "688253",
@@ -3028,7 +2970,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-30",
-      "days_ago": 2,
+      "days_ago": 3,
       "signals": [
         {
           "type": "首次覆盖",
@@ -3047,7 +2989,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 19.0
+      "score": 18.5
     },
     {
       "code": "688249",
@@ -3057,7 +2999,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "signals": [
         {
           "type": "首次覆盖",
@@ -3075,8 +3017,8 @@
       "post_chg": -8.51,
       "overheated": false,
       "crowded_warning": false,
-      "crowded_broker_cnt": 1,
-      "score": 19.0
+      "crowded_broker_cnt": 0,
+      "score": 18.5
     },
     {
       "code": "688521",
@@ -3086,7 +3028,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "signals": [
         {
           "type": "首次覆盖",
@@ -3104,8 +3046,8 @@
       "post_chg": -4.83,
       "overheated": false,
       "crowded_warning": false,
-      "crowded_broker_cnt": 1,
-      "score": 19.0
+      "crowded_broker_cnt": 0,
+      "score": 18.5
     },
     {
       "code": "301100",
@@ -3115,7 +3057,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-29",
-      "days_ago": 3,
+      "days_ago": 4,
       "signals": [
         {
           "type": "首次覆盖",
@@ -3134,7 +3076,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 18.5
+      "score": 18.0
     },
     {
       "code": "000908",
@@ -3144,7 +3086,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "signals": [
         {
           "type": "大额回购",
@@ -3163,36 +3105,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 18.5
-    },
-    {
-      "code": "002156",
-      "name": "通富微电",
-      "signal_types": [
-        "大额回购"
-      ],
-      "is_resonance": false,
-      "latest_sig_date": "2026-12-02",
-      "days_ago": 30,
-      "signals": [
-        {
-          "type": "大额回购",
-          "date": "2026-12-02",
-          "detail": "回购 1.50~3.00 亿元，上限价 60 元",
-          "strength": 1.5
-        }
-      ],
-      "price": 37.96,
-      "day_pct": 0.45,
-      "mcap_yi": 605.0,
-      "rep_ratio_pct": 0.25,
-      "chg_20d": -15.87,
-      "pre_chg_20d": 7.8,
-      "post_chg": -16.37,
-      "overheated": false,
-      "crowded_warning": false,
-      "crowded_broker_cnt": 0,
-      "score": 18.5
+      "score": 18.0
     },
     {
       "code": "300702",
@@ -3202,7 +3115,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-17",
-      "days_ago": 15,
+      "days_ago": 16,
       "signals": [
         {
           "type": "大额回购",
@@ -3221,7 +3134,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 18.1
+      "score": 17.6
     },
     {
       "code": "601609",
@@ -3231,7 +3144,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-28",
-      "days_ago": 4,
+      "days_ago": 5,
       "signals": [
         {
           "type": "首次覆盖",
@@ -3250,7 +3163,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 18.0
+      "score": 17.5
     },
     {
       "code": "603609",
@@ -3260,7 +3173,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-28",
-      "days_ago": 4,
+      "days_ago": 5,
       "signals": [
         {
           "type": "首次覆盖",
@@ -3279,7 +3192,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 18.0
+      "score": 17.5
     },
     {
       "code": "688802",
@@ -3289,7 +3202,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-11",
-      "days_ago": 21,
+      "days_ago": 22,
       "signals": [
         {
           "type": "大额回购",
@@ -3308,7 +3221,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 17.9
+      "score": 17.4
     },
     {
       "code": "601567",
@@ -3318,7 +3231,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-08",
-      "days_ago": 24,
+      "days_ago": 25,
       "signals": [
         {
           "type": "大额回购",
@@ -3337,7 +3250,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 17.9
+      "score": 17.4
     },
     {
       "code": "301439",
@@ -3347,7 +3260,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-15",
-      "days_ago": 17,
+      "days_ago": 18,
       "signals": [
         {
           "type": "大额回购",
@@ -3366,7 +3279,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 17.8
+      "score": 17.3
     },
     {
       "code": "603175",
@@ -3376,7 +3289,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-18",
-      "days_ago": 14,
+      "days_ago": 15,
       "signals": [
         {
           "type": "首次覆盖",
@@ -3395,7 +3308,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 17.0
+      "score": 16.5
     },
     {
       "code": "300590",
@@ -3405,7 +3318,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-25",
-      "days_ago": 7,
+      "days_ago": 8,
       "signals": [
         {
           "type": "首次覆盖",
@@ -3424,7 +3337,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 16.5
+      "score": 16.0
     },
     {
       "code": "301638",
@@ -3434,7 +3347,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-24",
-      "days_ago": 8,
+      "days_ago": 9,
       "signals": [
         {
           "type": "大额回购",
@@ -3453,7 +3366,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 16.5
+      "score": 16.0
     },
     {
       "code": "600100",
@@ -3463,7 +3376,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-18",
-      "days_ago": 14,
+      "days_ago": 15,
       "signals": [
         {
           "type": "大额回购",
@@ -3482,7 +3395,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 15.8
+      "score": 15.3
     },
     {
       "code": "002241",
@@ -3492,7 +3405,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-23",
-      "days_ago": 9,
+      "days_ago": 10,
       "signals": [
         {
           "type": "首次覆盖",
@@ -3511,7 +3424,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 15.5
+      "score": 15.0
     },
     {
       "code": "688099",
@@ -3521,7 +3434,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-23",
-      "days_ago": 9,
+      "days_ago": 10,
       "signals": [
         {
           "type": "首次覆盖",
@@ -3540,7 +3453,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 15.5
+      "score": 15.0
     },
     {
       "code": "001389",
@@ -3550,7 +3463,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-15",
-      "days_ago": 17,
+      "days_ago": 18,
       "signals": [
         {
           "type": "首次覆盖",
@@ -3569,7 +3482,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 15.5
+      "score": 15.0
     },
     {
       "code": "002139",
@@ -3579,7 +3492,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-15",
-      "days_ago": 17,
+      "days_ago": 18,
       "signals": [
         {
           "type": "大额回购",
@@ -3598,7 +3511,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 15.5
+      "score": 15.0
     },
     {
       "code": "301369",
@@ -3608,7 +3521,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-15",
-      "days_ago": 17,
+      "days_ago": 18,
       "signals": [
         {
           "type": "首次覆盖",
@@ -3627,7 +3540,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 15.5
+      "score": 15.0
     },
     {
       "code": "600925",
@@ -3637,7 +3550,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "signals": [
         {
           "type": "首次覆盖",
@@ -3655,8 +3568,8 @@
       "post_chg": -0.52,
       "overheated": false,
       "crowded_warning": false,
-      "crowded_broker_cnt": 1,
-      "score": 15.0
+      "crowded_broker_cnt": 0,
+      "score": 14.5
     },
     {
       "code": "688825",
@@ -3666,7 +3579,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "signals": [
         {
           "type": "首次覆盖",
@@ -3684,8 +3597,8 @@
       "post_chg": -4.21,
       "overheated": false,
       "crowded_warning": false,
-      "crowded_broker_cnt": 1,
-      "score": 15.0
+      "crowded_broker_cnt": 0,
+      "score": 14.5
     },
     {
       "code": "301263",
@@ -3695,7 +3608,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-14",
-      "days_ago": 18,
+      "days_ago": 19,
       "signals": [
         {
           "type": "大额回购",
@@ -3714,7 +3627,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 14.6
+      "score": 14.1
     },
     {
       "code": "688333",
@@ -3724,7 +3637,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-21",
-      "days_ago": 11,
+      "days_ago": 12,
       "signals": [
         {
           "type": "首次覆盖",
@@ -3743,7 +3656,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 14.5
+      "score": 14.0
     },
     {
       "code": "688411",
@@ -3753,7 +3666,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-13",
-      "days_ago": 19,
+      "days_ago": 20,
       "signals": [
         {
           "type": "首次覆盖",
@@ -3772,7 +3685,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 14.5
+      "score": 14.0
     },
     {
       "code": "603976",
@@ -3782,7 +3695,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-04",
-      "days_ago": 28,
+      "days_ago": 29,
       "signals": [
         {
           "type": "大额回购",
@@ -3801,7 +3714,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 14.2
+      "score": 13.7
     },
     {
       "code": "688091",
@@ -3811,7 +3724,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-20",
-      "days_ago": 12,
+      "days_ago": 13,
       "signals": [
         {
           "type": "首次覆盖",
@@ -3830,7 +3743,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 14.0
+      "score": 13.5
     },
     {
       "code": "688325",
@@ -3840,7 +3753,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-12",
-      "days_ago": 20,
+      "days_ago": 21,
       "signals": [
         {
           "type": "大额回购",
@@ -3859,7 +3772,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 13.7
+      "score": 13.2
     },
     {
       "code": "605277",
@@ -3869,7 +3782,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-18",
-      "days_ago": 14,
+      "days_ago": 15,
       "signals": [
         {
           "type": "首次覆盖",
@@ -3888,36 +3801,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 13.0
-    },
-    {
-      "code": "301661",
-      "name": "猎奇智能",
-      "signal_types": [
-        "业绩翻倍"
-      ],
-      "is_resonance": false,
-      "latest_sig_date": "2026-12-02",
-      "days_ago": 30,
-      "signals": [
-        {
-          "type": "业绩翻倍",
-          "date": "2026-12-02",
-          "detail": "预增 225~259%（报告期 2026-12-31）",
-          "strength": 2.2506
-        }
-      ],
-      "price": 437.8,
-      "day_pct": -2.06,
-      "mcap_yi": 240.8,
-      "rep_ratio_pct": null,
-      "chg_20d": -5.03,
-      "pre_chg_20d": null,
-      "post_chg": -2.71,
-      "overheated": false,
-      "crowded_warning": false,
-      "crowded_broker_cnt": 0,
-      "score": 13.0
+      "score": 12.5
     },
     {
       "code": "000526",
@@ -3927,7 +3811,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-04",
-      "days_ago": 28,
+      "days_ago": 29,
       "signals": [
         {
           "type": "大额回购",
@@ -3946,7 +3830,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 12.8
+      "score": 12.3
     },
     {
       "code": "688061",
@@ -3956,7 +3840,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-17",
-      "days_ago": 15,
+      "days_ago": 16,
       "signals": [
         {
           "type": "首次覆盖",
@@ -3975,7 +3859,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 12.5
+      "score": 12.0
     },
     {
       "code": "600309",
@@ -3985,7 +3869,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-15",
-      "days_ago": 17,
+      "days_ago": 18,
       "signals": [
         {
           "type": "大额回购",
@@ -4004,7 +3888,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 12.3
+      "score": 11.8
     },
     {
       "code": "003035",
@@ -4014,7 +3898,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-10",
-      "days_ago": 22,
+      "days_ago": 23,
       "signals": [
         {
           "type": "大额回购",
@@ -4033,7 +3917,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 12.3
+      "score": 11.8
     },
     {
       "code": "603061",
@@ -4043,7 +3927,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-08",
-      "days_ago": 24,
+      "days_ago": 25,
       "signals": [
         {
           "type": "首次覆盖",
@@ -4062,7 +3946,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 12.0
+      "score": 11.5
     },
     {
       "code": "688503",
@@ -4072,7 +3956,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-08",
-      "days_ago": 24,
+      "days_ago": 25,
       "signals": [
         {
           "type": "首次覆盖",
@@ -4091,7 +3975,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 12.0
+      "score": 11.5
     },
     {
       "code": "300627",
@@ -4101,7 +3985,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-08",
-      "days_ago": 24,
+      "days_ago": 25,
       "signals": [
         {
           "type": "大额回购",
@@ -4120,7 +4004,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 11.7
+      "score": 11.2
     },
     {
       "code": "300037",
@@ -4130,7 +4014,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-12",
-      "days_ago": 20,
+      "days_ago": 21,
       "signals": [
         {
           "type": "大额回购",
@@ -4149,7 +4033,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 11.6
+      "score": 11.1
     },
     {
       "code": "000032",
@@ -4159,7 +4043,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-31",
-      "days_ago": 1,
+      "days_ago": 2,
       "signals": [
         {
           "type": "首次覆盖",
@@ -4178,7 +4062,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 11.5
+      "score": 11.0
     },
     {
       "code": "600882",
@@ -4188,7 +4072,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-31",
-      "days_ago": 1,
+      "days_ago": 2,
       "signals": [
         {
           "type": "首次覆盖",
@@ -4207,7 +4091,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 11.5
+      "score": 11.0
     },
     {
       "code": "601888",
@@ -4217,7 +4101,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-31",
-      "days_ago": 1,
+      "days_ago": 2,
       "signals": [
         {
           "type": "首次覆盖",
@@ -4236,7 +4120,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 11.5
+      "score": 11.0
     },
     {
       "code": "603027",
@@ -4246,7 +4130,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-31",
-      "days_ago": 1,
+      "days_ago": 2,
       "signals": [
         {
           "type": "首次覆盖",
@@ -4265,7 +4149,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 11.5
+      "score": 11.0
     },
     {
       "code": "603337",
@@ -4275,7 +4159,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-31",
-      "days_ago": 1,
+      "days_ago": 2,
       "signals": [
         {
           "type": "首次覆盖",
@@ -4294,7 +4178,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 11.5
+      "score": 11.0
     },
     {
       "code": "002152",
@@ -4304,7 +4188,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-15",
-      "days_ago": 17,
+      "days_ago": 18,
       "signals": [
         {
           "type": "首次覆盖",
@@ -4323,7 +4207,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 11.5
+      "score": 11.0
     },
     {
       "code": "002379",
@@ -4333,7 +4217,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-15",
-      "days_ago": 17,
+      "days_ago": 18,
       "signals": [
         {
           "type": "首次覆盖",
@@ -4352,7 +4236,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 11.5
+      "score": 11.0
     },
     {
       "code": "002602",
@@ -4362,7 +4246,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-15",
-      "days_ago": 17,
+      "days_ago": 18,
       "signals": [
         {
           "type": "首次覆盖",
@@ -4381,7 +4265,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 11.5
+      "score": 11.0
     },
     {
       "code": "688019",
@@ -4391,7 +4275,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-15",
-      "days_ago": 17,
+      "days_ago": 18,
       "signals": [
         {
           "type": "首次覆盖",
@@ -4410,7 +4294,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 11.5
+      "score": 11.0
     },
     {
       "code": "688682",
@@ -4420,7 +4304,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-15",
-      "days_ago": 17,
+      "days_ago": 18,
       "signals": [
         {
           "type": "首次覆盖",
@@ -4439,7 +4323,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 11.5
+      "score": 11.0
     },
     {
       "code": "002558",
@@ -4449,7 +4333,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-30",
-      "days_ago": 2,
+      "days_ago": 3,
       "signals": [
         {
           "type": "首次覆盖",
@@ -4468,7 +4352,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 11.0
+      "score": 10.5
     },
     {
       "code": "300320",
@@ -4478,7 +4362,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-30",
-      "days_ago": 2,
+      "days_ago": 3,
       "signals": [
         {
           "type": "首次覆盖",
@@ -4497,7 +4381,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 11.0
+      "score": 10.5
     },
     {
       "code": "600012",
@@ -4507,7 +4391,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-30",
-      "days_ago": 2,
+      "days_ago": 3,
       "signals": [
         {
           "type": "首次覆盖",
@@ -4526,7 +4410,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 11.0
+      "score": 10.5
     },
     {
       "code": "688114",
@@ -4536,7 +4420,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-30",
-      "days_ago": 2,
+      "days_ago": 3,
       "signals": [
         {
           "type": "首次覆盖",
@@ -4555,7 +4439,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 2,
-      "score": 11.0
+      "score": 10.5
     },
     {
       "code": "688218",
@@ -4565,7 +4449,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-30",
-      "days_ago": 2,
+      "days_ago": 3,
       "signals": [
         {
           "type": "首次覆盖",
@@ -4584,7 +4468,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 11.0
+      "score": 10.5
     },
     {
       "code": "002422",
@@ -4594,7 +4478,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-14",
-      "days_ago": 18,
+      "days_ago": 19,
       "signals": [
         {
           "type": "首次覆盖",
@@ -4613,7 +4497,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 11.0
+      "score": 10.5
     },
     {
       "code": "688120",
@@ -4623,7 +4507,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-14",
-      "days_ago": 18,
+      "days_ago": 19,
       "signals": [
         {
           "type": "首次覆盖",
@@ -4642,7 +4526,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 11.0
+      "score": 10.5
     },
     {
       "code": "600498",
@@ -4652,7 +4536,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-06",
-      "days_ago": 26,
+      "days_ago": 27,
       "signals": [
         {
           "type": "首次覆盖",
@@ -4671,7 +4555,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 11.0
+      "score": 10.5
     },
     {
       "code": "600704",
@@ -4681,7 +4565,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-09",
-      "days_ago": 23,
+      "days_ago": 24,
       "signals": [
         {
           "type": "大额回购",
@@ -4700,7 +4584,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 10.7
+      "score": 10.2
     },
     {
       "code": "002612",
@@ -4710,7 +4594,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-29",
-      "days_ago": 3,
+      "days_ago": 4,
       "signals": [
         {
           "type": "首次覆盖",
@@ -4729,7 +4613,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 10.5
+      "score": 10.0
     },
     {
       "code": "688690",
@@ -4739,7 +4623,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-29",
-      "days_ago": 3,
+      "days_ago": 4,
       "signals": [
         {
           "type": "首次覆盖",
@@ -4758,7 +4642,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 10.5
+      "score": 10.0
     },
     {
       "code": "601318",
@@ -4768,7 +4652,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-28",
-      "days_ago": 4,
+      "days_ago": 5,
       "signals": [
         {
           "type": "首次覆盖",
@@ -4787,7 +4671,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 10.0
+      "score": 9.5
     },
     {
       "code": "603766",
@@ -4797,7 +4681,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-28",
-      "days_ago": 4,
+      "days_ago": 5,
       "signals": [
         {
           "type": "首次覆盖",
@@ -4822,7 +4706,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 10.0
+      "score": 9.5
     },
     {
       "code": "000878",
@@ -4832,7 +4716,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-08",
-      "days_ago": 24,
+      "days_ago": 25,
       "signals": [
         {
           "type": "大额回购",
@@ -4851,7 +4735,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 9.9
+      "score": 9.4
     },
     {
       "code": "688808",
@@ -4861,7 +4745,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-03",
-      "days_ago": 29,
+      "days_ago": 30,
       "signals": [
         {
           "type": "首次覆盖",
@@ -4880,7 +4764,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 9.5
+      "score": 9.0
     },
     {
       "code": "600028",
@@ -4890,7 +4774,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-26",
-      "days_ago": 6,
+      "days_ago": 7,
       "signals": [
         {
           "type": "首次覆盖",
@@ -4909,65 +4793,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 9.0
-    },
-    {
-      "code": "300567",
-      "name": "精测电子",
-      "signal_types": [
-        "首次覆盖"
-      ],
-      "is_resonance": false,
-      "latest_sig_date": "2026-12-02",
-      "days_ago": 30,
-      "signals": [
-        {
-          "type": "首次覆盖",
-          "date": "2026-12-02",
-          "detail": "华鑫证券·首次覆盖买入：公司动态研究报告：增长引擎完成换轨，半导体检测进入兑现",
-          "strength": 1.0
-        }
-      ],
-      "price": 109.61,
-      "day_pct": -0.45,
-      "mcap_yi": 306.6,
-      "rep_ratio_pct": null,
-      "chg_20d": -14.37,
-      "pre_chg_20d": 11.17,
-      "post_chg": -14.66,
-      "overheated": false,
-      "crowded_warning": false,
-      "crowded_broker_cnt": 0,
-      "score": 9.0
-    },
-    {
-      "code": "688112",
-      "name": "鼎阳科技",
-      "signal_types": [
-        "首次覆盖"
-      ],
-      "is_resonance": false,
-      "latest_sig_date": "2026-12-02",
-      "days_ago": 30,
-      "signals": [
-        {
-          "type": "首次覆盖",
-          "date": "2026-12-02",
-          "detail": "开源证券·首次覆盖买入：中小盘首次覆盖报告：AI高速互连领域“卖尺人”，高端化打",
-          "strength": 1.0
-        }
-      ],
-      "price": 49.8,
-      "day_pct": 1.26,
-      "mcap_yi": 79.7,
-      "rep_ratio_pct": null,
-      "chg_20d": -21.09,
-      "pre_chg_20d": -4.08,
-      "post_chg": -19.66,
-      "overheated": false,
-      "crowded_warning": false,
-      "crowded_broker_cnt": 0,
-      "score": 9.0
+      "score": 8.5
     },
     {
       "code": "603997",
@@ -4977,7 +4803,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-05",
-      "days_ago": 27,
+      "days_ago": 28,
       "signals": [
         {
           "type": "大额回购",
@@ -4996,7 +4822,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 8.5
+      "score": 8.0
     },
     {
       "code": "688353",
@@ -5006,7 +4832,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-03",
-      "days_ago": 29,
+      "days_ago": 30,
       "signals": [
         {
           "type": "大额回购",
@@ -5025,7 +4851,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 8.5
+      "score": 8.0
     },
     {
       "code": "002738",
@@ -5035,7 +4861,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-24",
-      "days_ago": 8,
+      "days_ago": 9,
       "signals": [
         {
           "type": "首次覆盖",
@@ -5054,7 +4880,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 8.0
+      "score": 7.5
     },
     {
       "code": "688615",
@@ -5064,7 +4890,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-24",
-      "days_ago": 8,
+      "days_ago": 9,
       "signals": [
         {
           "type": "首次覆盖",
@@ -5083,7 +4909,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": 8.0
+      "score": 7.5
     },
     {
       "code": "600499",
@@ -5093,7 +4919,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-05",
-      "days_ago": 27,
+      "days_ago": 28,
       "signals": [
         {
           "type": "大额回购",
@@ -5112,7 +4938,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 7.7
+      "score": 7.2
     },
     {
       "code": "600995",
@@ -5122,7 +4948,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-04",
-      "days_ago": 28,
+      "days_ago": 29,
       "signals": [
         {
           "type": "大额回购",
@@ -5141,7 +4967,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 7.6
+      "score": 7.1
     },
     {
       "code": "600754",
@@ -5151,7 +4977,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-23",
-      "days_ago": 9,
+      "days_ago": 10,
       "signals": [
         {
           "type": "首次覆盖",
@@ -5170,7 +4996,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 2,
-      "score": 7.5
+      "score": 7.0
     },
     {
       "code": "605398",
@@ -5180,7 +5006,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-06",
-      "days_ago": 26,
+      "days_ago": 27,
       "signals": [
         {
           "type": "首次覆盖",
@@ -5199,7 +5025,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 7.0
+      "score": 6.5
     },
     {
       "code": "603129",
@@ -5209,7 +5035,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-21",
-      "days_ago": 11,
+      "days_ago": 12,
       "signals": [
         {
           "type": "首次覆盖",
@@ -5228,7 +5054,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 6.5
+      "score": 6.0
     },
     {
       "code": "603132",
@@ -5238,7 +5064,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-21",
-      "days_ago": 11,
+      "days_ago": 12,
       "signals": [
         {
           "type": "首次覆盖",
@@ -5257,7 +5083,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 6.5
+      "score": 6.0
     },
     {
       "code": "000603",
@@ -5267,7 +5093,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-04",
-      "days_ago": 28,
+      "days_ago": 29,
       "signals": [
         {
           "type": "首次覆盖",
@@ -5286,7 +5112,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 6.0
+      "score": 5.5
     },
     {
       "code": "301446",
@@ -5296,7 +5122,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-04",
-      "days_ago": 28,
+      "days_ago": 29,
       "signals": [
         {
           "type": "首次覆盖",
@@ -5315,7 +5141,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 6.0
+      "score": 5.5
     },
     {
       "code": "300014",
@@ -5325,7 +5151,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-03",
-      "days_ago": 29,
+      "days_ago": 30,
       "signals": [
         {
           "type": "首次覆盖",
@@ -5343,8 +5169,8 @@
       "post_chg": -3.74,
       "overheated": false,
       "crowded_warning": false,
-      "crowded_broker_cnt": 1,
-      "score": 5.5
+      "crowded_broker_cnt": 0,
+      "score": 5.0
     },
     {
       "code": "301525",
@@ -5354,7 +5180,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-18",
-      "days_ago": 14,
+      "days_ago": 15,
       "signals": [
         {
           "type": "首次覆盖",
@@ -5373,65 +5199,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 5.0
-    },
-    {
-      "code": "000661",
-      "name": "长春高新",
-      "signal_types": [
-        "首次覆盖"
-      ],
-      "is_resonance": false,
-      "latest_sig_date": "2026-12-02",
-      "days_ago": 30,
-      "signals": [
-        {
-          "type": "首次覆盖",
-          "date": "2026-12-02",
-          "detail": "东吴证券·首次覆盖买入：生长激素稳盘筑基，创新多元驱动开启估值重构",
-          "strength": 1.0
-        }
-      ],
-      "price": 66.46,
-      "day_pct": 2.51,
-      "mcap_yi": 271.1,
-      "rep_ratio_pct": null,
-      "chg_20d": -5.84,
-      "pre_chg_20d": -4.64,
-      "post_chg": -4.84,
-      "overheated": false,
-      "crowded_warning": false,
-      "crowded_broker_cnt": 0,
-      "score": 5.0
-    },
-    {
-      "code": "603203",
-      "name": "快克智能",
-      "signal_types": [
-        "首次覆盖"
-      ],
-      "is_resonance": false,
-      "latest_sig_date": "2026-12-02",
-      "days_ago": 30,
-      "signals": [
-        {
-          "type": "首次覆盖",
-          "date": "2026-12-02",
-          "detail": "华鑫证券·首次覆盖买入：公司动态研究报告：焊接、检测、键合三条增长曲线同步进入订",
-          "strength": 1.0
-        }
-      ],
-      "price": 34.47,
-      "day_pct": 0.64,
-      "mcap_yi": 113.8,
-      "rep_ratio_pct": null,
-      "chg_20d": -3.5,
-      "pre_chg_20d": 12.89,
-      "post_chg": -2.9,
-      "overheated": false,
-      "crowded_warning": false,
-      "crowded_broker_cnt": 0,
-      "score": 5.0
+      "score": 4.5
     },
     {
       "code": "000703",
@@ -5441,7 +5209,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-16",
-      "days_ago": 16,
+      "days_ago": 17,
       "signals": [
         {
           "type": "首次覆盖",
@@ -5460,7 +5228,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 4.0
+      "score": 3.5
     },
     {
       "code": "603171",
@@ -5470,7 +5238,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-16",
-      "days_ago": 16,
+      "days_ago": 17,
       "signals": [
         {
           "type": "首次覆盖",
@@ -5489,7 +5257,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 4.0
+      "score": 3.5
     },
     {
       "code": "300855",
@@ -5499,7 +5267,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-15",
-      "days_ago": 17,
+      "days_ago": 18,
       "signals": [
         {
           "type": "首次覆盖",
@@ -5518,7 +5286,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 3.5
+      "score": 3.0
     },
     {
       "code": "002483",
@@ -5528,7 +5296,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-14",
-      "days_ago": 18,
+      "days_ago": 19,
       "signals": [
         {
           "type": "首次覆盖",
@@ -5547,7 +5315,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 3.0
+      "score": 2.5
     },
     {
       "code": "601816",
@@ -5557,7 +5325,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-14",
-      "days_ago": 18,
+      "days_ago": 19,
       "signals": [
         {
           "type": "首次覆盖",
@@ -5576,7 +5344,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 3.0
+      "score": 2.5
     },
     {
       "code": "301323",
@@ -5586,7 +5354,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-09",
-      "days_ago": 23,
+      "days_ago": 24,
       "signals": [
         {
           "type": "首次覆盖",
@@ -5605,7 +5373,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 0.5
+      "score": 0.0
     },
     {
       "code": "301550",
@@ -5615,7 +5383,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-09",
-      "days_ago": 23,
+      "days_ago": 24,
       "signals": [
         {
           "type": "首次覆盖",
@@ -5634,7 +5402,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 0.5
+      "score": 0.0
     },
     {
       "code": "603338",
@@ -5644,7 +5412,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-08",
-      "days_ago": 24,
+      "days_ago": 25,
       "signals": [
         {
           "type": "首次覆盖",
@@ -5663,36 +5431,7 @@
       "overheated": false,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": 0.0
-    },
-    {
-      "code": "002011",
-      "name": "盾安环境",
-      "signal_types": [
-        "首次覆盖"
-      ],
-      "is_resonance": false,
-      "latest_sig_date": "2026-12-02",
-      "days_ago": 30,
-      "signals": [
-        {
-          "type": "首次覆盖",
-          "date": "2026-12-02",
-          "detail": "山西证券·首次覆盖买入：数据中心干冷器完成交付，大型不锈钢换热器规模化供货",
-          "strength": 1.0
-        }
-      ],
-      "price": 12.53,
-      "day_pct": 0.08,
-      "mcap_yi": 134.6,
-      "rep_ratio_pct": null,
-      "chg_20d": 1.87,
-      "pre_chg_20d": 4.3,
-      "post_chg": 3.9,
-      "overheated": false,
-      "crowded_warning": false,
-      "crowded_broker_cnt": 0,
-      "score": -3.0
+      "score": -0.5
     },
     {
       "code": "688820",
@@ -5702,7 +5441,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-23",
-      "days_ago": 9,
+      "days_ago": 10,
       "signals": [
         {
           "type": "首次覆盖",
@@ -5721,7 +5460,7 @@
       "overheated": true,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": -10.5
+      "score": -11.0
     },
     {
       "code": "300620",
@@ -5731,7 +5470,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-20",
-      "days_ago": 12,
+      "days_ago": 13,
       "signals": [
         {
           "type": "首次覆盖",
@@ -5750,7 +5489,7 @@
       "overheated": true,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": -12.0
+      "score": -12.5
     },
     {
       "code": "688778",
@@ -5760,7 +5499,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-17",
-      "days_ago": 15,
+      "days_ago": 16,
       "signals": [
         {
           "type": "大额回购",
@@ -5779,7 +5518,7 @@
       "overheated": true,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": -16.2
+      "score": -16.7
     },
     {
       "code": "300454",
@@ -5789,7 +5528,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-31",
-      "days_ago": 1,
+      "days_ago": 2,
       "signals": [
         {
           "type": "首次覆盖",
@@ -5808,7 +5547,7 @@
       "overheated": true,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": -18.5
+      "score": -19.0
     },
     {
       "code": "603009",
@@ -5818,7 +5557,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-29",
-      "days_ago": 3,
+      "days_ago": 4,
       "signals": [
         {
           "type": "首次覆盖",
@@ -5837,7 +5576,7 @@
       "overheated": true,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": -19.5
+      "score": -20.0
     },
     {
       "code": "300473",
@@ -5847,7 +5586,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-24",
-      "days_ago": 8,
+      "days_ago": 9,
       "signals": [
         {
           "type": "首次覆盖",
@@ -5866,7 +5605,7 @@
       "overheated": true,
       "crowded_warning": false,
       "crowded_broker_cnt": 1,
-      "score": -22.0
+      "score": -22.5
     },
     {
       "code": "688796",
@@ -5876,7 +5615,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-18",
-      "days_ago": 14,
+      "days_ago": 15,
       "signals": [
         {
           "type": "首次覆盖",
@@ -5895,7 +5634,7 @@
       "overheated": true,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": -25.0
+      "score": -25.5
     },
     {
       "code": "603080",
@@ -5905,7 +5644,7 @@
       ],
       "is_resonance": false,
       "latest_sig_date": "2026-12-08",
-      "days_ago": 24,
+      "days_ago": 25,
       "signals": [
         {
           "type": "首次覆盖",
@@ -5924,7 +5663,7 @@
       "overheated": true,
       "crowded_warning": false,
       "crowded_broker_cnt": 0,
-      "score": -30.0
+      "score": -30.5
     }
   ],
   "cbs": [
@@ -5941,7 +5680,7 @@
       "stock_code": "002459",
       "stock_name": "晶澳科技",
       "expire_date": "2029-07-18",
-      "days_left": 928,
+      "days_left": 927,
       "redeem_alert": false,
       "near_expire": false,
       "rank": 1,
@@ -5960,7 +5699,7 @@
       "stock_code": "000723",
       "stock_name": "美锦能源",
       "expire_date": "2028-04-20",
-      "days_left": 474,
+      "days_left": 473,
       "redeem_alert": false,
       "near_expire": false,
       "rank": 2,
@@ -5979,7 +5718,7 @@
       "stock_code": "688599",
       "stock_name": "天合光能",
       "expire_date": "2029-02-13",
-      "days_left": 773,
+      "days_left": 772,
       "redeem_alert": false,
       "near_expire": false,
       "rank": 3,
@@ -5998,7 +5737,7 @@
       "stock_code": "688148",
       "stock_name": "芳源股份",
       "expire_date": "2028-09-23",
-      "days_left": 630,
+      "days_left": 629,
       "redeem_alert": false,
       "near_expire": false,
       "rank": 4,
@@ -6017,7 +5756,7 @@
       "stock_code": "600853",
       "stock_name": "龙建股份",
       "expire_date": "2032-01-22",
-      "days_left": 1846,
+      "days_left": 1845,
       "redeem_alert": false,
       "near_expire": false,
       "rank": 5,
@@ -6036,7 +5775,7 @@
       "stock_code": "600438",
       "stock_name": "通威股份",
       "expire_date": "2028-02-24",
-      "days_left": 418,
+      "days_left": 417,
       "redeem_alert": false,
       "near_expire": false,
       "rank": 6,
@@ -6055,7 +5794,7 @@
       "stock_code": "688223",
       "stock_name": "晶科能源",
       "expire_date": "2029-04-20",
-      "days_left": 839,
+      "days_left": 838,
       "redeem_alert": false,
       "near_expire": false,
       "rank": 7,
@@ -6074,7 +5813,7 @@
       "stock_code": "300614",
       "stock_name": "百川畅银",
       "expire_date": "2029-02-22",
-      "days_left": 782,
+      "days_left": 781,
       "redeem_alert": false,
       "near_expire": false,
       "rank": 8,
@@ -6093,7 +5832,7 @@
       "stock_code": "002996",
       "stock_name": "顺博合金",
       "expire_date": "2028-08-12",
-      "days_left": 588,
+      "days_left": 587,
       "redeem_alert": false,
       "near_expire": false,
       "rank": 9,
@@ -6112,7 +5851,7 @@
       "stock_code": "300737",
       "stock_name": "科顺股份",
       "expire_date": "2029-08-04",
-      "days_left": 945,
+      "days_left": 944,
       "redeem_alert": false,
       "near_expire": false,
       "rank": 10,
@@ -6131,7 +5870,7 @@
       "stock_code": "000876",
       "stock_name": "新希望",
       "expire_date": "2027-11-02",
-      "days_left": 304,
+      "days_left": 303,
       "redeem_alert": false,
       "near_expire": false,
       "rank": 11,
@@ -6150,7 +5889,7 @@
       "stock_code": "600075",
       "stock_name": "新疆天业",
       "expire_date": "2028-06-23",
-      "days_left": 538,
+      "days_left": 537,
       "redeem_alert": false,
       "near_expire": false,
       "rank": 12,
@@ -6169,7 +5908,7 @@
       "stock_code": "001269",
       "stock_name": "欧晶科技",
       "expire_date": "2029-11-24",
-      "days_left": 1057,
+      "days_left": 1056,
       "redeem_alert": false,
       "near_expire": false,
       "rank": 13,
@@ -6188,7 +5927,7 @@
       "stock_code": "600810",
       "stock_name": "神马股份",
       "expire_date": "2029-03-16",
-      "days_left": 804,
+      "days_left": 803,
       "redeem_alert": false,
       "near_expire": false,
       "rank": 14,
@@ -6207,7 +5946,7 @@
       "stock_code": "605138",
       "stock_name": "盛泰集团",
       "expire_date": "2028-11-07",
-      "days_left": 675,
+      "days_left": 674,
       "redeem_alert": false,
       "near_expire": false,
       "rank": 15,
@@ -6226,7 +5965,7 @@
       "stock_code": "603180",
       "stock_name": "金牌家居",
       "expire_date": "2029-04-17",
-      "days_left": 836,
+      "days_left": 835,
       "redeem_alert": false,
       "near_expire": false,
       "rank": 16,
@@ -6245,7 +5984,7 @@
       "stock_code": "301036",
       "stock_name": "双乐股份",
       "expire_date": "2031-12-26",
-      "days_left": 1819,
+      "days_left": 1818,
       "redeem_alert": false,
       "near_expire": false,
       "rank": 17,
@@ -6264,7 +6003,7 @@
       "stock_code": "601633",
       "stock_name": "长城汽车",
       "expire_date": "2027-06-10",
-      "days_left": 159,
+      "days_left": 158,
       "redeem_alert": false,
       "near_expire": false,
       "rank": 18,
@@ -6283,7 +6022,7 @@
       "stock_code": "300305",
       "stock_name": "裕兴股份",
       "expire_date": "2028-04-11",
-      "days_left": 465,
+      "days_left": 464,
       "redeem_alert": false,
       "near_expire": false,
       "rank": 19,
@@ -6302,7 +6041,7 @@
       "stock_code": "600496",
       "stock_name": "精工钢构",
       "expire_date": "2028-04-22",
-      "days_left": 476,
+      "days_left": 475,
       "redeem_alert": false,
       "near_expire": false,
       "rank": 20,
@@ -6321,7 +6060,7 @@
       "stock_code": "601865",
       "stock_name": "福莱特",
       "expire_date": "2028-05-20",
-      "days_left": 504,
+      "days_left": 503,
       "redeem_alert": false,
       "near_expire": false,
       "rank": 21,
@@ -6340,7 +6079,7 @@
       "stock_code": "603801",
       "stock_name": "志邦家居",
       "expire_date": "2031-03-18",
-      "days_left": 1536,
+      "days_left": 1535,
       "redeem_alert": false,
       "near_expire": false,
       "rank": 22,
@@ -6359,7 +6098,7 @@
       "stock_code": "002761",
       "stock_name": "浙江建投",
       "expire_date": "2029-12-25",
-      "days_left": 1088,
+      "days_left": 1087,
       "redeem_alert": false,
       "near_expire": false,
       "rank": 23,
@@ -6378,7 +6117,7 @@
       "stock_code": "605177",
       "stock_name": "东亚药业",
       "expire_date": "2029-07-06",
-      "days_left": 916,
+      "days_left": 915,
       "redeem_alert": false,
       "near_expire": false,
       "rank": 24,
@@ -6397,7 +6136,7 @@
       "stock_code": "688779",
       "stock_name": "五矿新能",
       "expire_date": "2028-10-11",
-      "days_left": 648,
+      "days_left": 647,
       "redeem_alert": false,
       "near_expire": false,
       "rank": 25,
@@ -6416,7 +6155,7 @@
       "stock_code": "603877",
       "stock_name": "太平鸟",
       "expire_date": "2027-07-15",
-      "days_left": 194,
+      "days_left": 193,
       "redeem_alert": false,
       "near_expire": false,
       "rank": 26,
@@ -6435,7 +6174,7 @@
       "stock_code": "603486",
       "stock_name": "科沃斯",
       "expire_date": "2027-11-30",
-      "days_left": 332,
+      "days_left": 331,
       "redeem_alert": false,
       "near_expire": false,
       "rank": 27,
@@ -6454,7 +6193,7 @@
       "stock_code": "002120",
       "stock_name": "韵达股份",
       "expire_date": "2029-04-11",
-      "days_left": 830,
+      "days_left": 829,
       "redeem_alert": false,
       "near_expire": false,
       "rank": 28,
@@ -6473,7 +6212,7 @@
       "stock_code": "300529",
       "stock_name": "健帆生物",
       "expire_date": "2027-06-23",
-      "days_left": 172,
+      "days_left": 171,
       "redeem_alert": false,
       "near_expire": false,
       "rank": 29,
@@ -6492,7 +6231,7 @@
       "stock_code": "603535",
       "stock_name": "嘉诚国际",
       "expire_date": "2028-09-01",
-      "days_left": 608,
+      "days_left": 607,
       "redeem_alert": false,
       "near_expire": false,
       "rank": 30,
